@@ -1,0 +1,58 @@
+name: Publish the web AI stories
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-web-ai
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out the personal website
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: master
+          path: website
+
+      - name: Read the private editing repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: thmccormick/web-ai-stories
+          ref: main
+          ssh-key: ${{ secrets.WEB_AI_STORIES_READ_KEY }}
+          persist-credentials: false
+          path: stories
+
+      - name: Copy the published files
+        run: python3 website/.github/scripts/copy-web-ai.py stories website
+
+      - name: Commit changed files and request a Pages build
+        working-directory: website
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- draft/webai draft/webaiv2
+          if ! git diff --cached --quiet -- draft/webai draft/webaiv2; then
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Publish updates to the web AI stories'
+            git push origin HEAD:master
+          fi
+
+          revision=$(cat draft/webai/revision.txt)
+          published=$(curl --fail --silent --show-error --max-time 20 \
+            "https://thmccormick.github.io/draft/webai/revision.txt?revision=${revision}" || true)
+          if [ "$published" != "$revision" ]; then
+            gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --jq .status
+          fi
