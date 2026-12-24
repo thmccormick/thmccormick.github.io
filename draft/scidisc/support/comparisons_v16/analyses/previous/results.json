@@ -1,0 +1,414 @@
+{
+  "1": {
+    "i": 1,
+    "label": "Tiny pieces of RNA",
+    "status": "partial",
+    "match": true,
+    "setup": "We compared 32,839 pairs of adjacent lengths in three species. Each column gives the square root of the share of matches in one species. The first two axes retain 77% of the variation.",
+    "rule": "We ask whether the same two lengths come first, in either order. To check repetition we also compare runs of six pieces in DNA.",
+    "featured": "Pieces one and two letters long alternate in long strings. The RNA records support this pair 14,516 times, including 14,515 in Epistylis.",
+    "alternative": "Lengths 207 and 331 come next. All 11,877 records for that pair come from Campanella.",
+    "next": "In DNA, three repeats of lengths 23 and 23 came second. The three samples contain 277, 332 and 51 such records, against 342, 286 and 500 for lengths one and two.",
+    "direct": "Adding the counts across species gives 14,516 for lengths one and two, then 11,877 for 207 and 331. They also lead when we split the records by alternating rows.",
+    "pca": "Two axes put one and two first, then 207 and 331. Keeping all three axes gives the same order.",
+    "varimax": "Lengths one and two win on two or three rotated axes. Without Epistylis, 207 and 331 win and the short pair ties for places 9,152 to 13,919 among 25,283.",
+    "question": "Could joining pieces shorter than a codon let the cell assemble a protein one codon at a time?",
+    "otherQuestion": "Why does one much longer pair dominate the Campanella sample? Does a single abundant message account for most of those readings?",
+    "timing": "While looking for highly variable messages in 2,774 RNA datasets, the team noticed regularly spaced repeats. It then examined joins and the relative scarcity of stop codons in one reading frame. The report leaves the first file unidentified.",
+    "limits": "We used the first two million readings from one file per species in a named study. The map of joins that we used already puts the short pair first. We need longer strings to see whether the lengths alternate. These counts cannot tell us whether the cell makes a protein from them.",
+    "checks": "Ignoring the map, we compared 465 possible pairs in the first 15,000 long DNA readings per species. On two rotated axes the short pair ranked 306th for one occurrence, second for two repeats and first for three or four. Counts and ordinary PCA also put it first at three repeats.",
+    "links": [
+      [
+        "Published account",
+        "https://conjectures.claude.com/c/1"
+      ],
+      [
+        "Edition 7",
+        "https://conjectures.claude.com/data/c/1/v7/page.json"
+      ],
+      [
+        "Paper on the original search",
+        "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=15"
+      ],
+      [
+        "Three species",
+        "https://www.ebi.ac.uk/ena/browser/view/PRJNA1288714"
+      ],
+      [
+        "Source annotations",
+        "https://doi.org/10.6084/m9.figshare.32132794"
+      ],
+      [
+        "RNA counts",
+        "../comparisons_v15/ciliates/rna.json"
+      ],
+      [
+        "DNA counts",
+        "../comparisons_v15/ciliates/ranks.json"
+      ],
+      [
+        "How the records were counted",
+        "../comparisons_v15/details.html#ciliates"
+      ]
+    ],
+    "counts": [
+      1,
+      0,
+      0,
+      32838
+    ],
+    "trace": "analyses/previous/1.json",
+    "evidence": [
+      "sum",
+      "ev-splicing",
+      "ev-outside",
+      "ev-frame"
+    ],
+    "released": "2026-12-17T16:18:39Z",
+    "id": 1,
+    "blind": false,
+    "fullInitialInputs": false,
+    "axes": 2,
+    "rank": [
+      1,
+      1
+    ],
+    "unit": "length pair"
+  },
+  "17": {
+    "i": 17,
+    "label": "Paddle worms",
+    "status": "unscored",
+    "match": null,
+    "setup": "We used the first two million pairs of readings from each of the two discovery samples. After removing readings that matched laboratory adapters, we compared 622,568 and 681,649 recurring stretches on seven measures of abundance and neighboring pieces.",
+    "rule": "A match requires identifying the same donor and its joins. The saved counts do not identify which genes supplied the neighboring pieces.",
+    "featured": "The team found two pieces of RNA joined to 45 receiving pieces. Of those receivers, 40 lie on a different chromosome from their donor.",
+    "alternative": "In one worm the leading stretch had 595 recurring neighbors on one side and 88 on the other. In the other worm the counts were 110 and 213.",
+    "next": "The next stretches had 120 and 55 neighbors in the first sample, then 105 and 194 in the second.",
+    "direct": "Weighting common neighbors more heavily, we looked for the greatest imbalance between sides. The leading counts were 595 and 88 in one worm, then three and 61 in the other. The next counts were 495 and 77, then three and 57.",
+    "pca": "Three axes picked the same two leaders and runners up as varimax. The most uneven stretch in the second worm came 44th.",
+    "varimax": "Three rotated axes picked out the most uneven stretch in the first worm. In the second worm it came 23rd. The leading stretches occurred 3,533 and 1,265 times.",
+    "question": "Can many different messages borrow the same instructions for sending a protein out of the cell?",
+    "otherQuestion": "How much of the apparent variety comes from common lab material or repeated observations of the same message?",
+    "timing": "Most joins came from samples ERR15381756 and ERR12653962. A third sample supplied one more receiver and helped check the result. In the separate test, the proposed beginnings dominated at two of six receivers with enough evidence.",
+    "limits": "The public account describes individual joins but we found no list linking the rows we scored to the proposed donors and receivers. These counts cannot settle whether either donor came first.",
+    "checks": "Before excluding adapter matches, all ten leaders in each sample matched adapters. With two, three and five rotated axes, the most uneven stretch in the second worm ranked 6,816th, 23rd and 2,182nd.",
+    "links": [
+      [
+        "Published account",
+        "https://conjectures.claude.com/c/17"
+      ],
+      [
+        "Edition 6",
+        "https://conjectures.claude.com/data/c/17/v6/page.json"
+      ],
+      [
+        "First sample",
+        "https://www.ebi.ac.uk/ena/browser/view/ERR15381756"
+      ],
+      [
+        "Second sample",
+        "https://www.ebi.ac.uk/ena/browser/view/ERR12653962"
+      ],
+      [
+        "Further sample",
+        "https://www.ebi.ac.uk/ena/browser/view/SRR2016923"
+      ],
+      [
+        "Adapter counts",
+        "../comparisons_v15/technical.json"
+      ],
+      [
+        "Measurements",
+        "../comparisons_v15/details.html#worms"
+      ]
+    ],
+    "counts": null,
+    "trace": "analyses/previous/17.json",
+    "evidence": [
+      "sum",
+      "ev-starts",
+      "ev-joins"
+    ],
+    "released": "2026-12-17T16:18:52Z",
+    "id": 17,
+    "blind": false,
+    "fullInitialInputs": false,
+    "axes": 3
+  },
+  "24": {
+    "i": 24,
+    "label": "The six messages in culture 10D",
+    "status": "unscored",
+    "match": null,
+    "setup": "Among the first two million pairs of readings from culture 10D we compared 353,085 recurring stretches after removing readings that matched laboratory adapters.",
+    "rule": "We would have to compare the same messages with the DNA evidence for each one. Counts of RNA neighbors alone cannot distinguish the six.",
+    "featured": "At least six mitochondrial messages, including cox1, appeared to lack the expected DNA source. The researchers found many short partial matches instead.",
+    "alternative": "A stretch observed 110 times had 25 recurring neighbors on either side.",
+    "next": "The next stretch appeared 161 times with 30 neighbors on one side and 29 on the other.",
+    "direct": "The most uneven stretch had 46 neighbors on one side and four on the other. The next had 45 and four.",
+    "pca": "With three axes the stretch with 30 and 29 neighbors led, ahead of the one with 25 on each side.",
+    "varimax": "Rotation switched the first two places. The most uneven stretch came 41st with rotation and 105th without it.",
+    "question": "If the usual source in DNA is missing, where do these messages get their instructions?",
+    "otherQuestion": "Do the same short pieces recur in many messages, or are we seeing many readings of one common message?",
+    "timing": "The paper traces the clue to a survey of RNA editing. After failing to find the usual genes the team looked for partial DNA matches. It later examined unfinished messages in relatives. The paper names culture 10D without identifying the first file inspected.",
+    "limits": "The RNA sample is one the account cites. The saved comparison lacks counts for each message against all five seawater DNA collections. The account reports two possible exceptions, a short nad7 fragment and one pair of readings matching ordinary cox1.",
+    "checks": "All ten leaders before exclusion matched adapters. Removing 613,940 of four million readings changed the leading examples. Neither ranking tells us which messages lack a DNA source.",
+    "links": [
+      [
+        "Published account",
+        "https://conjectures.claude.com/c/24"
+      ],
+      [
+        "Edition 5",
+        "https://conjectures.claude.com/data/c/24/v5/page.json"
+      ],
+      [
+        "Paper on the first observation",
+        "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=14"
+      ],
+      [
+        "Six messages and five DNA collections",
+        "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=39"
+      ],
+      [
+        "Culture 10D",
+        "https://www.ebi.ac.uk/ena/browser/view/SRR35609890"
+      ],
+      [
+        "RNA measurements",
+        "../comparisons_v15/details.html#marine"
+      ],
+      [
+        "Adapter counts",
+        "../comparisons_v15/technical.json"
+      ]
+    ],
+    "counts": null,
+    "trace": "analyses/previous/24.json",
+    "evidence": [
+      "sum",
+      "ev-absence",
+      "ev-transcripts",
+      "ev-guides"
+    ],
+    "released": "2026-12-17T16:18:57Z",
+    "id": 24,
+    "blind": false,
+    "fullInitialInputs": false,
+    "axes": 3
+  },
+  "75": {
+    "i": 75,
+    "label": "Chromosome order in Trichoplax",
+    "status": "unscored",
+    "match": null,
+    "setup": "In two Hawaii samples we compared 38 cell groups. The six columns describe how often a cell showed two versions at the same position, separately by sample and by the number of molecules observed.",
+    "rule": "A match would require evidence about the same chromosome junctions within the same cells. A cell group with few mixed observations cannot identify those junctions.",
+    "featured": "The team found 40 crossovers in 950 comparisons across the proposed joins, against 222 in 879 comparisons across the usual joins.",
+    "alternative": "In the group labeled meiotic_4, 44 of 425 observations with two molecules showed both versions. Rates at the same positions across all groups predicted about 99.",
+    "next": "In trans_lipophil_1_gland mixed observations were more common than expected. Both versions appeared in 257 of 681 observations, against about 219 expected.",
+    "direct": "We divided each shortfall by the square root of the number of observations. That put meiotic_4 first and lipophil second. The latter had 1,292 mixed observations among 4,426, against about 1,377 expected.",
+    "pca": "With three axes, meiotic_4 led and trans_lipophil_1_gland followed. The axes retain 85% of the variation.",
+    "varimax": "The order stayed the same after rotation. The shortfall in meiotic_4 appeared in both samples, with 11 versus 33 expected and 33 versus 66 expected.",
+    "question": "Do cells involved in reproduction carry chromosome segments in a different order from body cells?",
+    "otherQuestion": "Are some cells using only one of two copies, or do they actually carry just one set of chromosomes?",
+    "timing": "The team used about 415 cells from the Hawaii clone to infer which pieces belong together. It then checked predictions against separate measurements of which pieces were in contact. We used the first nine million pairs of readings in each of two samples from Hawaii.",
+    "limits": "The 425 observations came from 217 cells. We could not match those cells individually to the team’s list. Within 250,000 letters on either side, no cell in this group covered both ends of either of the first two proposed joins.",
+    "checks": "With a window twice as wide, two cells covered both ends of the first join and none covered the second. Giving small cell groups more influence by using average differences moved meiotic_4 to sixth place.",
+    "links": [
+      [
+        "Published account",
+        "https://conjectures.claude.com/c/75"
+      ],
+      [
+        "Edition 3",
+        "https://conjectures.claude.com/data/c/75/v3/page.json"
+      ],
+      [
+        "First Hawaii sample",
+        "https://www.ebi.ac.uk/ena/browser/view/SRR24886407"
+      ],
+      [
+        "Second Hawaii sample",
+        "https://www.ebi.ac.uk/ena/browser/view/SRR24886411"
+      ],
+      [
+        "Cell labels",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234601"
+      ],
+      [
+        "Cell counts",
+        "../comparisons_v15/hawaii/paired.tsv"
+      ],
+      [
+        "Which cells covered each join",
+        "../comparisons_v15/hawaii/result.json"
+      ]
+    ],
+    "counts": null,
+    "trace": "analyses/previous/75.json",
+    "evidence": [
+      "sum",
+      "ev-crossovers",
+      "ev-microc",
+      "ev-molecules"
+    ],
+    "released": "2026-12-17T16:19:36Z",
+    "id": 75,
+    "blind": false,
+    "fullInitialInputs": false,
+    "axes": 3
+  },
+  "152": {
+    "i": 152,
+    "label": "Changes in human DNA",
+    "status": "partial",
+    "match": false,
+    "setup": "We counted 28 kinds of rare changes in 35,785 stretches of 1,000 letters on chromosome 21. Across 378 pairs we ranked how strongly both members stood out together on one side of an axis.",
+    "rule": "The same pair must come first. We can compare which changes cluster in the same regions. The family question requires different records.",
+    "featured": "Copies of three or four neighboring letters cluster in particular places. We counted 6,932 copies of three letters and 8,242 of four in the records used to fit the axes.",
+    "alternative": "Both kinds of insertion five letters long stood out together. We counted 3,758 apparent copies of nearby DNA and 4,466 other insertions.",
+    "next": "The next two pairs tied. Each paired one of those insertion classes with deletions of five letters, which occurred 16,651 times.",
+    "direct": "Among insertions that did not look like copies, counts for lengths four and eight had the strongest correlation at 0.575. Two and four letters came next at 0.505. The featured pair ranked 85th at 0.269.",
+    "pca": "Three axes put the two kinds of insertion five letters long first. Copies of three and four letters tied for places 244 to 264. With seven axes those copies came first.",
+    "varimax": "On three rotated axes the same two kinds of insertion won. The featured pair tied for places 138 to 150. It came first with seven axes, a choice we made after seeing preliminary results. Taking logs of the counts moved it to 31st with seven axes.",
+    "question": "Why do copies of three or four letters cluster in particular places? Do new copies there tend to come from mothers?",
+    "otherQuestion": "Why do the same regions attract insertions of five letters whether or not they copy nearby DNA?",
+    "timing": "The team made its map with 605,354 sites and set aside 107,657 found only in the East or South Asian ancestry groups. In the Icelandic family records, 41 of 78 new copies inside those regions came from mothers and at most four from fathers. We can date the population map relative to the family study. We can’t date the first idea about inheritance.",
+    "limits": "We approximated the definition of a copy and used fixed regions on one chromosome. The team used overlapping regions across all autosomes. The account discusses deletions but does not single out the two kinds of insertion five letters long together.",
+    "checks": "Only 50 of the 358 regions on each list overlapped. We then checked the 308 exclusive to each list using variants set aside. We saw both kinds of insertion five letters long in 24 regions chosen with three axes and one chosen with seven. Copies of three and four letters occurred together in 15 regions chosen with seven axes and one chosen with three. Fourteen of the 24 lie in one stretch of a million letters.",
+    "links": [
+      [
+        "Published account",
+        "https://conjectures.claude.com/c/152"
+      ],
+      [
+        "Edition 4",
+        "https://conjectures.claude.com/data/c/152/v4/page.json"
+      ],
+      [
+        "Population data",
+        "https://gnomad.broadinstitute.org/downloads"
+      ],
+      [
+        "Icelandic study",
+        "https://doi.org/10.5281/zenodo.14025565"
+      ],
+      [
+        "All 378 pairs",
+        "../comparisons_v15/human/pairs.tsv"
+      ],
+      [
+        "Records set aside",
+        "../comparisons_v15/human/checks.json"
+      ],
+      [
+        "Study design",
+        "../comparisons_v15/human/index.html"
+      ]
+    ],
+    "counts": [
+      0,
+      1,
+      1,
+      376
+    ],
+    "trace": "analyses/previous/152.json",
+    "evidence": [
+      "sum",
+      "ev-map",
+      "ev-pileup",
+      "ev-parents",
+      "ev-korea"
+    ],
+    "released": "2026-12-17T16:42:06Z",
+    "id": 152,
+    "blind": false,
+    "fullInitialInputs": false,
+    "axes": 3,
+    "rank": [
+      138,
+      150
+    ],
+    "unit": "pair of mutation classes"
+  },
+  "273": {
+    "i": 273,
+    "label": "Genes lost together in mammals",
+    "status": "substitute",
+    "match": false,
+    "setup": "We compared 13,561 genes across 314 mammals in a separate survey. We took the six strongest genes on each side of each axis and chose the side where the sixth gene stood out most.",
+    "rule": "We compare the six genes from the original search with the six selected together on the axes. We also checked the five in the title separately. Neither list overlapped its counterpart.",
+    "featured": "Kif28, Ofcc1, E230025N22Rik, Lrrc77 and Gm32742 often disappeared together. Tmem274 was a weaker sixth. Among mammals with clear calls for both groups, at least four were lost in six of ten primates and ten of 56 other mammals.",
+    "alternative": "The group containing Tmprss11b, Tmem198b, 2700097O09Rik, Dynap, Slc23a4 and Tmprss11c had at least four losses in five of those primates and none of the 56 other mammals.",
+    "next": "Replacing any one of the six leaders with 1300017J02Rik gives six groups tied for places two through seven. That gene was lost in 97 of 270 mammals with clear records.",
+    "direct": "Using all 314 columns, each of the five core genes listed all four others among its five nearest neighbors. They formed one of 35 groups with Gm9195, which the account discusses later. Ranking the 35 groups by their least similar pair put this one 33rd. Just two of 298 mammals with clear calls had lost at least four genes from the leading group, which included Bad and Cks1b.",
+    "pca": "Three axes favored Mcts2, Hus1b, Reg2, Prss30, Eid2b and Reg1. At least four were missing in 111 of 217 mammals with clear calls. The next group contained Cutal, Slc23a4, Tmprss11b, Tssk1, Tmem198b and 2700097O09Rik, with 69 of 226.",
+    "varimax": "Three rotated axes retained 21% of the variation. The six published genes shared their strongest direction with 3,641 others. The best placed came 156th on that side.",
+    "question": "Why did mammals in several unrelated groups lose the same genes that mice use in the inner ear?",
+    "otherQuestion": "Why did only primates lose four or more of these six genes in the samples we could compare?",
+    "timing": "The team found six candidates in a comparison of 447 mammals before using measurements of gene activity. It later linked five to the inner ear. The account says Gm9195 was absent from the original scoring.",
+    "limits": "The team inferred losses on branches of a tree using a human reference. We lack the team’s table, so we used a separate survey that counted species using a mouse reference. Related species can share one ancestral loss. For humans the second survey calls two genes lost, one intact and three uncertain.",
+    "checks": "With five axes each group had at least four losses in 12 of 62 other mammals with clear records. We still found the five core genes with Gm9195 when we dropped primates or weighted families equally. On just three axes none of the five named any of the other four among its nearest neighbors, even before rotation.",
+    "links": [
+      [
+        "Published account",
+        "https://conjectures.claude.com/c/273"
+      ],
+      [
+        "Edition 3",
+        "https://conjectures.claude.com/data/c/273/v3/page.json"
+      ],
+      [
+        "Mammal tree",
+        "https://cgl.gi.ucsc.edu/data/cactus/447-mammalian-2022v1.nh"
+      ],
+      [
+        "TOGA2 classifications",
+        "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/"
+      ],
+      [
+        "Complete species comparison",
+        "../comparisons_v15/hearing/comparison.tsv"
+      ],
+      [
+        "Neighbor lists",
+        "../comparisons_v15/hearing/neighbors.json"
+      ],
+      [
+        "Study design",
+        "../comparisons_v15/hearing/README.html"
+      ]
+    ],
+    "counts": [
+      0,
+      6,
+      6,
+      13549
+    ],
+    "trace": "analyses/previous/273.json",
+    "evidence": [
+      "sum",
+      "ev-coloss",
+      "ev-expression",
+      "ev-sequence"
+    ],
+    "released": "2026-12-17T16:21:44Z",
+    "id": 273,
+    "blind": false,
+    "fullInitialInputs": false,
+    "axes": 3,
+    "groupCounts": [
+      0,
+      1,
+      1,
+      "8628540771927398348570"
+    ],
+    "groupRank": [
+      "1036902504087473870",
+      "1036914635480964085"
+    ],
+    "unit": "gene"
+  }
+}

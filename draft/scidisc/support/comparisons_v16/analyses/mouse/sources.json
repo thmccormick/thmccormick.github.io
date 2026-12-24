@@ -1,0 +1,122 @@
+[
+  {
+    "name": "PMC6941261.files",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6941261.",
+    "bytes": 5396,
+    "sha256": "a842eb79e78315a2bfcf82b510c2c465c1cc62a0fbbd12be028b484bbfbed308"
+  },
+  {
+    "name": "PMC10030996.files",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10030996.",
+    "bytes": 4633,
+    "sha256": "5419eff16bac663a05aa3944c737067386a5d4968f254bd25ada151e340e5476"
+  },
+  {
+    "name": "PMC7843235.files",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7843235.",
+    "bytes": 3729,
+    "sha256": "64934ee3f1ebc33876e7ac17ba735621d93c0ccc5c9b64a044a740a4aa0e06b0"
+  },
+  {
+    "name": "12864_2019_6344_MOESM1_ESM.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6941261.1/12864_2019_6344_MOESM1_ESM.xlsx",
+    "bytes": 3022282,
+    "sha256": "6b70e882a8285a46eb0ef55cf50cae55893a89f6a6a915e0cf5b2c999af544f9"
+  },
+  {
+    "name": "12864_2019_6344_MOESM3_ESM.xls",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6941261.1/12864_2019_6344_MOESM3_ESM.xls",
+    "bytes": 55296,
+    "sha256": "9fd612ad8328bc9fb3ade044a7c2528815ee8d69d587f665154d1bb8bcfad522"
+  },
+  {
+    "name": "12864_2019_6344_MOESM4_ESM.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6941261.1/12864_2019_6344_MOESM4_ESM.xlsx",
+    "bytes": 7226470,
+    "sha256": "23138c4e78faee71076976e12d60fd55916dd1fbbee89c1088ebe04afe9bc6ca"
+  },
+  {
+    "name": "12864_2019_6344_MOESM5_ESM.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6941261.1/12864_2019_6344_MOESM5_ESM.xlsx",
+    "bytes": 9877,
+    "sha256": "d3b79c1eb98b19218fdee4b2d4f2c52f0bd549d3931b0194801c5738c9b32db7"
+  },
+  {
+    "name": "12864_2019_6344_MOESM6_ESM.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6941261.1/12864_2019_6344_MOESM6_ESM.xlsx",
+    "bytes": 7802748,
+    "sha256": "6cf4fbe2390dc014a60759a5be18db2e257bc178ed9a5b2b328e017ecc2e7b3f"
+  },
+  {
+    "name": "PMC6941261.1.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6941261.1/PMC6941261.1.xml",
+    "bytes": 141758,
+    "sha256": "f3d91535ddc742d768b95bf98a92a9fbc95320a0461531b8da315ea6d02d89ac"
+  },
+  {
+    "name": "PMC10030996.1.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/PMC10030996.1.xml",
+    "bytes": 115164,
+    "sha256": "1eef5184fe6e0a8a77a6397284b6c87ab37b3a95971193a90d0c934e15ca0b2f"
+  },
+  {
+    "name": "Table_1.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/Table_1.xlsx",
+    "bytes": 4194754,
+    "sha256": "bdc5b69a30bb35225aee51a12a72379def0a22b0e379224c4c4f39f6240db7bd"
+  },
+  {
+    "name": "Table_2.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/Table_2.xlsx",
+    "bytes": 659243,
+    "sha256": "7f52e2e84204f1248e13ecead31d2c36c590ef9ccf8ab6024848f5d43bb175be"
+  },
+  {
+    "name": "Table_3.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/Table_3.xlsx",
+    "bytes": 20430,
+    "sha256": "f5a3e2e137cc6ca5de82ea2a6148a2067cc6b9e9fa2a868556edd54996e78e95"
+  },
+  {
+    "name": "Table_4.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/Table_4.xlsx",
+    "bytes": 9368,
+    "sha256": "9d9635da73a980e9cce2802742d13d36d6bc35384b1ad7601490fcb854207e6d"
+  },
+  {
+    "name": "Table_5.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/Table_5.xlsx",
+    "bytes": 2642900,
+    "sha256": "f820d81186d55dc2740dd3bf630dd6143336e1f9804b806e88c55d1fbfeb1fa3"
+  },
+  {
+    "name": "Table_6.xlsx",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10030996.1/Table_6.xlsx",
+    "bytes": 2477649,
+    "sha256": "18d3b9622b86c6aaa27bb4ea6d3117fa6192dab1dfb44e31d3013c7800972e74"
+  },
+  {
+    "name": "PMC7843235.1.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7843235.1/PMC7843235.1.xml",
+    "bytes": 126358,
+    "sha256": "43e080f7503b8ffc295d0230233807fc720bb68fe8d5e656b77c020fdc6ddb61"
+  },
+  {
+    "name": "jci-131-142823-s111.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7843235.1/jci-131-142823-s111.pdf",
+    "bytes": 2730508,
+    "sha256": "5159c8c873bbf970bab4fdf91e19615f196d15d6c518412115b8a8608f9b5ee7"
+  },
+  {
+    "name": "PRJNA1378553.tsv",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1378553&result=read_run&fields=run_accession,study_accession,sample_title,library_name,fastq_bytes,scientific_name&format=tsv",
+    "bytes": 7412,
+    "sha256": "a57bf58fe4fe8539021f3de65ae500c2abefc7a0a7780f9eb3d451153ac2dbd4"
+  },
+  {
+    "name": "PRJNA698537.tsv",
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA698537&result=read_run&fields=run_accession,study_accession,sample_title,library_name,fastq_bytes,scientific_name&format=tsv",
+    "bytes": 807,
+    "sha256": "4c7c30413be17ce24937bfadb8206831ce26f5d51f0db3ebeed2272c6d233f59"
+  }
+]

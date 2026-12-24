@@ -1,0 +1,261 @@
+{
+  "source": {
+    "account": "https://conjectures.claude.com/data/c/24/v5/page.json",
+    "version": 5,
+    "date": "2026-12-17T16:18:57Z",
+    "sha256": "bdc93afdb77061dacb7d930336806769079ff19732cd011ef7059506b1f0c87c",
+    "blocks": [
+      "sum",
+      "ev-absence",
+      "ev-transcripts",
+      "ev-guides"
+    ]
+  },
+  "runs": {
+    "SRR35609890": {
+      "direct": {
+        "firstAndNext": [
+          {
+            "row": 253532,
+            "places": [
+              1,
+              1
+            ],
+            "score": 31.401907781834698,
+            "observations": 154,
+            "neighbors": [
+              46,
+              4
+            ],
+            "effective": [
+              39.826629638671875,
+              1.268286943435669
+            ],
+            "halves": [
+              [
+                29,
+                2
+              ],
+              [
+                23,
+                2
+              ]
+            ]
+          },
+          {
+            "row": 259348,
+            "places": [
+              2,
+              2
+            ],
+            "score": 30.726196198784535,
+            "observations": 158,
+            "neighbors": [
+              45,
+              4
+            ],
+            "effective": [
+              38.68600082397461,
+              1.2590559720993042
+            ],
+            "halves": [
+              [
+                29,
+                2
+              ],
+              [
+                23,
+                2
+              ]
+            ]
+          }
+        ],
+        "size": 353085
+      },
+      "PCA3": {
+        "firstAndNext": [
+          {
+            "row": 98727,
+            "places": [
+              1,
+              1
+            ],
+            "score": 0.01696265047181121,
+            "observations": 161,
+            "neighbors": [
+              30,
+              29
+            ],
+            "effective": [
+              23.604389190673828,
+              19.555429458618164
+            ],
+            "halves": [
+              [
+                19,
+                19
+              ],
+              [
+                16,
+                16
+              ]
+            ]
+          },
+          {
+            "row": 35352,
+            "places": [
+              2,
+              2
+            ],
+            "score": 0.016659305324185136,
+            "observations": 110,
+            "neighbors": [
+              25,
+              25
+            ],
+            "effective": [
+              21.880889892578125,
+              19.652250289916992
+            ],
+            "halves": [
+              [
+                15,
+                13
+              ],
+              [
+                12,
+                11
+              ]
+            ]
+          }
+        ],
+        "size": 353085,
+        "directRank": [
+          105,
+          105
+        ]
+      },
+      "varimax3": {
+        "firstAndNext": [
+          {
+            "row": 35352,
+            "places": [
+              1,
+              1
+            ],
+            "score": 0.01785790249520265,
+            "observations": 110,
+            "neighbors": [
+              25,
+              25
+            ],
+            "effective": [
+              21.880889892578125,
+              19.652250289916992
+            ],
+            "halves": [
+              [
+                15,
+                13
+              ],
+              [
+                12,
+                11
+              ]
+            ]
+          },
+          {
+            "row": 98727,
+            "places": [
+              2,
+              2
+            ],
+            "score": 0.01752361081697779,
+            "observations": 161,
+            "neighbors": [
+              30,
+              29
+            ],
+            "effective": [
+              23.604389190673828,
+              19.555429458618164
+            ],
+            "halves": [
+              [
+                19,
+                19
+              ],
+              [
+                16,
+                16
+              ]
+            ]
+          }
+        ],
+        "size": 353085,
+        "directRank": [
+          41,
+          41
+        ]
+      },
+      "retained": 0.916517687787293,
+      "directRankByAxes": {
+        "PCA2": [
+          105,
+          105
+        ],
+        "varimax2": [
+          51,
+          51
+        ],
+        "PCA3": [
+          105,
+          105
+        ],
+        "varimax3": [
+          41,
+          41
+        ],
+        "PCA5": [
+          106,
+          106
+        ],
+        "varimax5": [
+          514,
+          514
+        ]
+      },
+      "original": {
+        "retained": 398332,
+        "top10_adapter": 10,
+        "top10_shared": 10,
+        "first": 392399,
+        "known": "TruSeq_Universal_Adapter",
+        "shared": true,
+        "count": 44899,
+        "repeated": [
+          38,
+          9920
+        ],
+        "three": [
+          31,
+          5169
+        ],
+        "effective": [
+          1.11,
+          8450.74
+        ],
+        "half": [
+          [
+            24,
+            4680
+          ],
+          [
+            30,
+            4699
+          ]
+        ]
+      }
+    }
+  }
+}

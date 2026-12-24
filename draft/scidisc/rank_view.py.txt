@@ -1,0 +1,72 @@
+"""Report fixed scores within two sets of alternatives chosen after reading the studies."""
+from figures import D,S,J
+import pandas as pd, numpy as np, json
+from html import escape
+def ranks():
+    g=pd.read_csv(J/'gaps.csv.gz',index_col=[0,1],keep_default_na=False)
+    g=g.loc[g.gt(0).mean(axis=1)>=.8]
+    g.index=g.index.map(lambda t:' / '.join(t))
+    j=pd.read_csv(J/'rankings.csv.gz',index_col='pair',keep_default_na=False)
+    assert g.index.equals(j.index)
+    short=g.iloc[:,0]<g.iloc[:,1:].where(g.iloc[:,1:]>0).min(axis=1)
+    assert short.equals(j.jerboa_shortest)
+    for pair,gap,median,n in [('AMPH / STARD3NL',18764,174798,144),('ARL5B / NSUN6',17382,6693,161)]:
+        row=g.loc[pair]
+        other=row.iloc[1:].loc[lambda series:series>0]
+        assert row.iloc[0]==gap and other.median()==median and len(other)==n
+    f=S/'analyses/fish'
+    species=pd.read_csv(f/'fish.csv')
+    r=pd.read_csv(f/'rankings.csv.gz',index_col='GeneID',keep_default_na=False)
+    links=pd.read_csv(f/'links.csv.gz',index_col='GeneID',keep_default_na=False).loc[r.index]
+    def missing(who):return (links[species.loc[species.fish==who,'organism_name']]==0).sum(axis=1)
+    lantern=missing('lanternfish')
+    elsewhere=missing('comparison')
+    assert lantern.eq(r.unlinked_lanternfish).all() and elsewhere.eq(r.unlinked_comparators).all()
+    same=(lantern==6)&(elsewhere==8)
+    assert int((lantern==6).sum())==621 and len(j)==11910 and short.sum()==120 and len(r)==15052 and same.sum()==49
+    cases={
+     'Mammals':(j,short,'AMPH / STARD3NL'),
+     'Fish':(r,same,402917)}
+    output={}
+    for name,(df,mask,key) in cases.items():
+        subset=df.loc[mask]
+        assert key in subset.index
+        info=output[name]={'total':len(df),'matched':len(subset),'ranks':{}}
+        for method in ('pca','varimax'):
+            for k in (2,3,5,10):
+                field=method+str(k)
+                score=df.loc[key,field]
+                def place(t):
+                    lo=int((t[field]>score+1e-10).sum()+1)
+                    hi=int((t[field]>=score-1e-10).sum())
+                    assert lo==hi
+                    return lo
+                info['ranks'][field]=[place(df),place(subset)]
+        cols=['varimax3','varimax3_from','pca3_from']
+        out=subset[(['Symbol','unlinked_lanternfish','unlinked_comparators']if name=='Fish' else ['count','jerboa','others_median'])+cols].copy()
+        out.sort_values('varimax3_from',inplace=True)
+        out['within_subset']=np.arange(1,len(out)+1)
+        out.to_csv(D/(name.lower()+'_comparison.csv'))
+    assert output['Mammals']['ranks']['varimax3']==[192,1] and output['Fish']['ranks']['varimax3']==[134,2]
+    assert all(output['Mammals']['ranks']['varimax'+str(k)][1]==1 for k in (2,3,5,10))
+    (D/'ranks.json').write_text(json.dumps(output,indent=2)+'\n')
+    return output
+def make():
+    d=ranks()
+    markup='''<figure class="rankpanel measure" id="rankings">
+    <div class="over">The rank of the observation in each conjecture</div>
+    <div class="choose"><label>Method <select id="rmethod"><option value="varimax" selected>PCA with varimax</option><option value="pca">PCA</option></select></label>
+    <label>Axes <select id="raxes"><option>2</option><option selected>3</option><option>5</option><option>10</option></select></label></div>
+    <table aria-live="polite"><thead><tr><th>Observation</th><th>Overall</th><th>Within group</th></tr></thead><tbody>'''
+    for name,label,group in [('Mammals','Jerboa gene pair','Pairs with their smallest measured gap in the jerboa'),('Fish','Lanternfish hormone gene','Genes with missing matches in all six lanternfishes and eight of the other 37 fish')]:
+        info=d[name];a,b=info['ranks']['varimax3']
+        markup+=f'''<tr id="rank{name}"><td><a href="{name.lower()}_comparison.csv">{label}</a><small>{group}</small></td>
+        <td><b>{a:,}</b> of {info['total']:,}</td><td><b>{b:,}</b> of {info['matched']:,}</td></tr>'''
+    return markup+'''</tbody></table>
+    <figcaption>We chose the groups after reading the conjectures. Both columns use the same scores for each method and number of axes. The groups differ in size, so the ranks correspond to different percentiles. <a href="methods.html#ranking">Details and data</a></figcaption>
+    <noscript><style>.choose{display:none}</style>Three axes with varimax.</noscript>
+    <script>(()=>{const data='''+json.dumps(d)+''';
+    const method=document.getElementById('rmethod'),axes=document.getElementById('raxes');
+    function show(){for(const key of Object.keys(data)){const cells=document.querySelectorAll('#rank'+key+' td b');
+    data[key].ranks[method.value+axes.value].forEach((v,i)=>cells[i].textContent=v.toLocaleString('en-US'))}}
+    method.onchange=axes.onchange=show;show()})();</script></figure>'''

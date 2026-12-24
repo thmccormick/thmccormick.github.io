@@ -1,0 +1,3248 @@
+{
+ "all": {
+  "support": {
+   "MC38-K": 14452,
+   "MC38-L": 17336,
+   "Z-4T1": 245,
+   "Z-A20": 1050,
+   "Z-B16F10": 1822,
+   "Z-CT26": 3192,
+   "Z-EL4": 3918,
+   "Z-EMT6": 640,
+   "Z-F9": 849,
+   "Z-LLCsr": 5557,
+   "Z-MC38": 3722,
+   "Z-RENCA": 2122
+  },
+  "eigenvalues": [
+   1.5734042874370737,
+   1.158382320218484,
+   1.0267205552636496,
+   0.9998391640001014,
+   0.9943219151182806,
+   0.9888156554355337,
+   0.9788774931205062,
+   0.9230561418227282,
+   0.8235792157316516,
+   0.7198526709886652,
+   0.5445112927867951,
+   3.129068281943261e-14
+  ],
+  "three_share": 0.35023584276159586,
+  "three_shared": 1871,
+  "results": {
+   "Jaccard": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.28748,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.13587,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15551,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.28748,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15551,
+      "shared": 2834
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.13587,
+      "shared": 2174
+     }
+    ]
+   },
+   "cosine": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.44843,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.29642,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.35281,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.44843,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.35281,
+      "shared": 2834
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.29642,
+      "shared": 2174
+     }
+    ]
+   },
+   "pca2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51071,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44801,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44801,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.58687,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51071,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44801,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44801,
+      "shared": 2834
+     }
+    ]
+   },
+   "varimax2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.50188,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44297,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44297,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.61293,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.50188,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44297,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44297,
+      "shared": 2834
+     }
+    ]
+   },
+   "pca3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51071,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44801,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44801,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.58687,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51071,
+      "shared": 7098
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.50341,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49742,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.4398,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.4398,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63664,
+      "shared": 822
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5039,
+      "shared": 0
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49742,
+      "shared": 7098
+     }
+    ]
+   },
+   "pca5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51071,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44801,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44801,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.58687,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51071,
+      "shared": 7098
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.50341,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.45672,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40735,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40735,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63062,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.45672,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40735,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40735,
+      "shared": 2834
+     }
+    ]
+   }
+  }
+ },
+ "unscaled": {
+  "support": {
+   "MC38-K": 14452,
+   "MC38-L": 17336,
+   "Z-4T1": 245,
+   "Z-A20": 1050,
+   "Z-B16F10": 1822,
+   "Z-CT26": 3192,
+   "Z-EL4": 3918,
+   "Z-EMT6": 640,
+   "Z-F9": 849,
+   "Z-LLCsr": 5557,
+   "Z-MC38": 3722,
+   "Z-RENCA": 2122
+  },
+  "eigenvalues": [
+   19470.845240739494,
+   8642.825511995787,
+   5160.229632333268,
+   3524.5007820907886,
+   3122.751486272092,
+   2716.9897305423233,
+   1973.4684125120957,
+   1476.8272419244481,
+   949.9174573292905,
+   721.0336278607361,
+   330.027543066891,
+   -5.834436591277167e-10
+  ],
+  "three_share": 0.6919173217614113,
+  "three_shared": 1871,
+  "results": {
+   "Jaccard": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.28748,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.13587,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15551,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.28748,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15551,
+      "shared": 2834
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.13587,
+      "shared": 2174
+     }
+    ]
+   },
+   "cosine": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.44843,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.29642,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.35281,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.44843,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.35281,
+      "shared": 2834
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.29642,
+      "shared": 2174
+     }
+    ]
+   },
+   "pca2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54248,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       38,
+       39
+      ],
+      "score": 0.04716,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       38,
+       39
+      ],
+      "score": 0.04716,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54248,
+      "shared": 7098
+     },
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.166,
+      "shared": 822
+     },
+     {
+      "name": "Z-CT26 / Z-LLCsr",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.15099,
+      "shared": 0
+     },
+     {
+      "name": "Z-CT26 / Z-EL4",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.15099,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       57,
+       66
+      ],
+      "score": 0.0,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       56,
+       56
+      ],
+      "score": 0.00664,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       37,
+       37
+      ],
+      "score": 0.05454,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.11952,
+      "shared": 822
+     },
+     {
+      "name": "Z-CT26 / Z-LLCsr",
+      "rank": [
+       2,
+       3
+      ],
+      "score": 0.11028,
+      "shared": 0
+     },
+     {
+      "name": "Z-CT26 / Z-EL4",
+      "rank": [
+       2,
+       3
+      ],
+      "score": 0.11028,
+      "shared": 0
+     }
+    ]
+   },
+   "pca3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54248,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       47,
+       48
+      ],
+      "score": 0.04716,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       47,
+       48
+      ],
+      "score": 0.04716,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54248,
+      "shared": 7098
+     },
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.18058,
+      "shared": 822
+     },
+     {
+      "name": "Z-CT26 / Z-RENCA",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.16546,
+      "shared": 20
+     }
+    ]
+   },
+   "varimax3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       64,
+       64
+      ],
+      "score": 0.03806,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       63,
+       63
+      ],
+      "score": 0.03868,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       62,
+       62
+      ],
+      "score": 0.04027,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.20177,
+      "shared": 822
+     },
+     {
+      "name": "Z-CT26 / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15827,
+      "shared": 0
+     },
+     {
+      "name": "Z-MC38 / Z-RENCA",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.14454,
+      "shared": 0
+     },
+     {
+      "name": "Z-CT26 / Z-RENCA",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.14454,
+      "shared": 20
+     }
+    ]
+   },
+   "pca5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54248,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       51,
+       52
+      ],
+      "score": 0.04716,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       51,
+       52
+      ],
+      "score": 0.04716,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54248,
+      "shared": 7098
+     },
+     {
+      "name": "Z-CT26 / Z-LLCsr",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.27052,
+      "shared": 0
+     },
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.18058,
+      "shared": 822
+     }
+    ]
+   },
+   "varimax5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       65,
+       65
+      ],
+      "score": 0.04449,
+      "shared": 7098
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       50,
+       57
+      ],
+      "score": 0.04664,
+      "shared": 2174
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       42,
+       49
+      ],
+      "score": 0.04698,
+      "shared": 2834
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-CT26 / Z-MC38",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.21158,
+      "shared": 0
+     },
+     {
+      "name": "Z-B16F10 / Z-RENCA",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.12121,
+      "shared": 1
+     },
+     {
+      "name": "Z-MC38 / Z-RENCA",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.11926,
+      "shared": 0
+     },
+     {
+      "name": "Z-CT26 / Z-RENCA",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.11926,
+      "shared": 20
+     }
+    ]
+   }
+  }
+ },
+ "odd": {
+  "support": {
+   "MC38-K": 7468,
+   "MC38-L": 9550,
+   "Z-4T1": 131,
+   "Z-A20": 560,
+   "Z-B16F10": 1020,
+   "Z-CT26": 1710,
+   "Z-EL4": 1837,
+   "Z-EMT6": 338,
+   "Z-F9": 509,
+   "Z-LLCsr": 2927,
+   "Z-MC38": 2030,
+   "Z-RENCA": 1051
+  },
+  "eigenvalues": [
+   1.5350373736914649,
+   1.1780470449896097,
+   1.0218388679448012,
+   1.0009109650206107,
+   0.99957698081204,
+   0.9985386743170643,
+   0.9970574106370211,
+   0.9619553741658899,
+   0.758704309292549,
+   0.7399995221497755,
+   0.5675582428373167,
+   -7.812221405236045e-15
+  ],
+  "three_share": 0.3471368400516899,
+  "three_shared": 881,
+  "results": {
+   "Jaccard": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.26022,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       4
+      ],
+      "score": 0.12283,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15339,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.26022,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15339,
+      "shared": 1540
+     },
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.13267,
+      "shared": 558
+     }
+    ]
+   },
+   "cosine": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.4161,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.26685,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.34976,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.4161,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.34976,
+      "shared": 1540
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.26685,
+      "shared": 1039
+     }
+    ]
+   },
+   "pca2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49941,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44827,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44827,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.58827,
+      "shared": 558
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49941,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44827,
+      "shared": 1540
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44827,
+      "shared": 1039
+     }
+    ]
+   },
+   "varimax2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49299,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44664,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44664,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63269,
+      "shared": 558
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49299,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44664,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44664,
+      "shared": 1540
+     }
+    ]
+   },
+   "pca3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49941,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44827,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44827,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.58827,
+      "shared": 558
+     },
+     {
+      "name": "Z-4T1 / Z-EMT6",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.56155,
+      "shared": 8
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49941,
+      "shared": 3514
+     }
+    ]
+   },
+   "varimax3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.48069,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.43257,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.43257,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-4T1 / Z-EMT6",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.633,
+      "shared": 8
+     },
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.63014,
+      "shared": 558
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.48069,
+      "shared": 3514
+     }
+    ]
+   },
+   "pca5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49941,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44827,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44827,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.58827,
+      "shared": 558
+     },
+     {
+      "name": "Z-4T1 / Z-EMT6",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.56155,
+      "shared": 8
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49941,
+      "shared": 3514
+     }
+    ]
+   },
+   "varimax5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       4,
+       4
+      ],
+      "score": 0.38976,
+      "shared": 3514
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       5,
+       6
+      ],
+      "score": 0.34591,
+      "shared": 1039
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       5,
+       6
+      ],
+      "score": 0.34591,
+      "shared": 1540
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-4T1 / Z-EMT6",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.62726,
+      "shared": 8
+     },
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.62592,
+      "shared": 558
+     },
+     {
+      "name": "Z-A20 / Z-RENCA",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.43961,
+      "shared": 2
+     }
+    ]
+   }
+  }
+ },
+ "even": {
+  "support": {
+   "MC38-K": 6984,
+   "MC38-L": 7786,
+   "Z-4T1": 114,
+   "Z-A20": 490,
+   "Z-B16F10": 802,
+   "Z-CT26": 1482,
+   "Z-EL4": 2081,
+   "Z-EMT6": 302,
+   "Z-F9": 340,
+   "Z-LLCsr": 2630,
+   "Z-MC38": 1692,
+   "Z-RENCA": 1071
+  },
+  "eigenvalues": [
+   1.6243499457974737,
+   1.1490408574659674,
+   1.0339481854701227,
+   0.999528877177937,
+   0.9876408795463858,
+   0.9770078627559621,
+   0.9515127221620437,
+   0.887153200513394,
+   0.874175664116754,
+   0.701485308097294,
+   0.5125840187759341,
+   5.970988820981557e-14
+  ],
+  "three_share": 0.35587837380280274,
+  "three_shared": 990,
+  "results": {
+   "Jaccard": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.3204,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.15051,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15811,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.3204,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.15811,
+      "shared": 1294
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.15051,
+      "shared": 1135
+     }
+    ]
+   },
+   "cosine": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.48603,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.33017,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.35651,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.48603,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.35651,
+      "shared": 1294
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.33017,
+      "shared": 1135
+     }
+    ]
+   },
+   "pca2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51784,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44439,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44439,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.53662,
+      "shared": 264
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51784,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44439,
+      "shared": 1294
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44439,
+      "shared": 1135
+     }
+    ]
+   },
+   "varimax2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51418,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44221,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44221,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.54526,
+      "shared": 264
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51418,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44221,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44221,
+      "shared": 1294
+     }
+    ]
+   },
+   "pca3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51784,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44439,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44439,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.53662,
+      "shared": 264
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51784,
+      "shared": 3584
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.50583,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49874,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.43118,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.43118,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63731,
+      "shared": 264
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.54222,
+      "shared": 0
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49874,
+      "shared": 3584
+     }
+    ]
+   },
+   "pca5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51784,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44439,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44439,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.53662,
+      "shared": 264
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.51784,
+      "shared": 3584
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.50583,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.4695,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40798,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40798,
+      "shared": 1294
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63128,
+      "shared": 264
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.4695,
+      "shared": 3584
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40798,
+      "shared": 1135
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.40798,
+      "shared": 1294
+     }
+    ]
+   }
+  }
+ },
+ "replicated": {
+  "support": {
+   "MC38-K": 9370,
+   "MC38-L": 14271,
+   "Z-4T1": 245,
+   "Z-A20": 1050,
+   "Z-B16F10": 1822,
+   "Z-CT26": 3192,
+   "Z-EL4": 3918,
+   "Z-EMT6": 640,
+   "Z-F9": 849,
+   "Z-LLCsr": 5557,
+   "Z-MC38": 3722,
+   "Z-RENCA": 2122
+  },
+  "eigenvalues": [
+   1.6207363224742826,
+   1.1584092340487622,
+   1.0268313348479445,
+   0.9998157363668025,
+   0.9943198801631719,
+   0.9888143036850637,
+   0.9788780796145801,
+   0.9230595740650738,
+   0.8235784185261827,
+   0.6835172084089399,
+   0.5169352886523545,
+   -2.2916388475054014e-15
+  ],
+  "three_share": 0.3552042979506856,
+  "three_shared": 1678,
+  "results": {
+   "Jaccard": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.3044,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.17691,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.1843,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.3044,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.1843,
+      "shared": 2800
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.17691,
+      "shared": 1968
+     }
+    ]
+   },
+   "cosine": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.4771,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.33325,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.38419,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.4771,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.38419,
+      "shared": 2800
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.33325,
+      "shared": 1968
+     }
+    ]
+   },
+   "pca2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5097,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.45473,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.45473,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.5876,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5097,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.45473,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.45473,
+      "shared": 2800
+     }
+    ]
+   },
+   "varimax2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.50107,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44936,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44936,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.61287,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.50107,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44936,
+      "shared": 2800
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.44936,
+      "shared": 1968
+     }
+    ]
+   },
+   "pca3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5097,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.45473,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.45473,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.5876,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5097,
+      "shared": 5517
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.50268,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49636,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44587,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.44587,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63669,
+      "shared": 822
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5038,
+      "shared": 0
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.49636,
+      "shared": 5517
+     }
+    ]
+   },
+   "pca5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5097,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.45473,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.45473,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.5876,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.5097,
+      "shared": 5517
+     },
+     {
+      "name": "Z-B16F10 / Z-F9",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.50268,
+      "shared": 0
+     }
+    ]
+   },
+   "varimax5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.45581,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.41239,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.41239,
+      "shared": 2800
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63066,
+      "shared": 822
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.45581,
+      "shared": 5517
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.41239,
+      "shared": 1968
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.41239,
+      "shared": 2800
+     }
+    ]
+   }
+  }
+ },
+ "coding": {
+  "support": {
+   "MC38-K": 4671,
+   "MC38-L": 6270,
+   "Z-4T1": 193,
+   "Z-A20": 815,
+   "Z-B16F10": 1459,
+   "Z-CT26": 2530,
+   "Z-EL4": 3062,
+   "Z-EMT6": 502,
+   "Z-F9": 656,
+   "Z-LLCsr": 4366,
+   "Z-MC38": 3077,
+   "Z-RENCA": 1707
+  },
+  "eigenvalues": [
+   1.7747580315010216,
+   1.1395191951727452,
+   1.0198196328340432,
+   0.9997619453697357,
+   0.9980268692483292,
+   0.9964143143222483,
+   0.9918189889613724,
+   0.9509085064956256,
+   0.8280883518714137,
+   0.5188055141952822,
+   0.4619232030012335,
+   2.3115253892209203e-14
+  ],
+  "three_share": 0.3683664907288027,
+  "three_shared": 1568,
+  "results": {
+   "Jaccard": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.34642,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.30812,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.32902,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.34642,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.32902,
+      "shared": 2314
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.30812,
+      "shared": 1825
+     }
+    ]
+   },
+   "cosine": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.52016,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.48139,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.52682,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.52682,
+      "shared": 2314
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.52016,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.48139,
+      "shared": 1825
+     }
+    ]
+   },
+   "pca2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49396,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.60024,
+      "shared": 628
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49396,
+      "shared": 2314
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 1825
+     }
+    ]
+   },
+   "varimax2": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.48531,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.48531,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.48764,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.62619,
+      "shared": 628
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.48764,
+      "shared": 2314
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.48531,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.48531,
+      "shared": 1825
+     }
+    ]
+   },
+   "pca3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49396,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.60024,
+      "shared": 628
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49396,
+      "shared": 2314
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 1825
+     }
+    ]
+   },
+   "varimax3": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.48161,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.48161,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.483,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63516,
+      "shared": 628
+     },
+     {
+      "name": "Z-4T1 / Z-EMT6",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.54938,
+      "shared": 15
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.483,
+      "shared": 2314
+     }
+    ]
+   },
+   "pca5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49396,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.60024,
+      "shared": 628
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.49396,
+      "shared": 2314
+     },
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       3,
+       4
+      ],
+      "score": 0.49363,
+      "shared": 1825
+     }
+    ]
+   },
+   "varimax5": {
+    "MC38": [
+     {
+      "name": "MC38-K / MC38-L",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.41638,
+      "shared": 2815
+     },
+     {
+      "name": "MC38-K / Z-MC38",
+      "rank": [
+       4,
+       5
+      ],
+      "score": 0.41638,
+      "shared": 1825
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.42092,
+      "shared": 2314
+     }
+    ],
+    "leading": [
+     {
+      "name": "Z-EL4 / Z-LLCsr",
+      "rank": [
+       1,
+       1
+      ],
+      "score": 0.63316,
+      "shared": 628
+     },
+     {
+      "name": "Z-4T1 / Z-EMT6",
+      "rank": [
+       2,
+       2
+      ],
+      "score": 0.43925,
+      "shared": 15
+     },
+     {
+      "name": "MC38-L / Z-MC38",
+      "rank": [
+       3,
+       3
+      ],
+      "score": 0.42092,
+      "shared": 2314
+     }
+    ]
+   }
+  }
+ }
+}

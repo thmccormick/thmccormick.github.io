@@ -1,0 +1,4106 @@
+{
+ "all_pca3": {
+  "names": [
+   "Mcts2",
+   "Hus1b",
+   "Reg2",
+   "Prss30",
+   "Eid2b",
+   "Reg1"
+  ],
+  "certain": {
+   "primates": {
+    "n": 7,
+    "published": {
+     "n": 3,
+     "families": {
+      "Cebidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 57,
+    "published": {
+     "n": 8,
+     "families": {
+      "Megalonychidae": 1,
+      "Gliridae": 2,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Vespertilionidae": 2
+     }
+    },
+    "rotated": {
+     "n": 42,
+     "families": {
+      "Bovidae": 6,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 2,
+      "Balaenopteridae": 1,
+      "Camelidae": 2,
+      "Canidae": 5,
+      "Tayassuidae": 1,
+      "Caviidae": 1,
+      "Megalonychidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Dasypodidae": 1,
+      "Equidae": 2,
+      "Bathyergidae": 1,
+      "Hipposideridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Vespertilionidae": 2,
+      "Noctilionidae": 1,
+      "Cervidae": 2,
+      "Heteromyidae": 1,
+      "Pteropodidae": 1,
+      "Molossidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 96,
+    "published": {
+     "n": 28,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 3,
+      "Cebidae": 7,
+      "Pitheciidae": 7,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 1,
+     "families": {
+      "Lemuridae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 148,
+    "published": {
+     "n": 13,
+     "families": {
+      "Megalonychidae": 2,
+      "Vespertilionidae": 4,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 114,
+     "families": {
+      "Felidae": 5,
+      "Ursidae": 2,
+      "Ailuridae": 1,
+      "Bovidae": 11,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Cricetidae": 1,
+      "Camelidae": 3,
+      "Canidae": 5,
+      "Castoridae": 1,
+      "Tayassuidae": 1,
+      "Caviidae": 2,
+      "Rhinocerotidae": 3,
+      "Chinchillidae": 1,
+      "Megalonychidae": 2,
+      "Talpidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Ctenodactylidae": 1,
+      "Dasyproctidae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 5,
+      "Cervidae": 3,
+      "Mustelidae": 3,
+      "Vespertilionidae": 4,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Bathyergidae": 2,
+      "Giraffidae": 2,
+      "Herpestidae": 2,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Hyaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Myocastoridae": 1,
+      "Myrmecophagidae": 2,
+      "Noctilionidae": 1,
+      "Octodontidae": 1,
+      "Odobenidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Heteromyidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Soricidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 2,
+      "Tragulidae": 1,
+      "Trichechidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 1,
+     "families": {
+      "Lemuridae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 131,
+     "families": {
+      "Felidae": 7,
+      "Ursidae": 2,
+      "Ailuridae": 1,
+      "Bovidae": 13,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Cricetidae": 1,
+      "Camelidae": 4,
+      "Canidae": 5,
+      "Castoridae": 1,
+      "Tayassuidae": 1,
+      "Caviidae": 2,
+      "Rhinocerotidae": 3,
+      "Chinchillidae": 1,
+      "Megalonychidae": 2,
+      "Talpidae": 2,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Ctenodactylidae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 5,
+      "Cervidae": 3,
+      "Macroscelididae": 1,
+      "Mustelidae": 4,
+      "Vespertilionidae": 6,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Bathyergidae": 2,
+      "Giraffidae": 2,
+      "Herpestidae": 3,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Hyaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Lipotidae": 1,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Myocastoridae": 1,
+      "Myrmecophagidae": 2,
+      "Noctilionidae": 1,
+      "Octodontidae": 1,
+      "Odobenidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Heteromyidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Solenodontidae": 1,
+      "Soricidae": 1,
+      "Mephitidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 2,
+      "Thryonomyidae": 1,
+      "Tragulidae": 1,
+      "Trichechidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_varimax3": {
+  "names": [
+   "Tmprss11b",
+   "Tmem198b",
+   "2700097O09Rik",
+   "Dynap",
+   "Slc23a4",
+   "Tmprss11c"
+  ],
+  "certain": {
+   "primates": {
+    "n": 10,
+    "published": {
+     "n": 6,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 2,
+      "Cebidae": 2,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 5,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 2,
+      "Cebidae": 2
+     }
+    }
+   },
+   "other": {
+    "n": 56,
+    "published": {
+     "n": 10,
+     "families": {
+      "Megalonychidae": 1,
+      "Heteromyidae": 2,
+      "Gliridae": 2,
+      "Elephantidae": 1,
+      "Manidae": 1,
+      "Vespertilionidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 116,
+    "published": {
+     "n": 35,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 4,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 91,
+     "families": {
+      "Atelidae": 9,
+      "Aotidae": 1,
+      "Pitheciidae": 23,
+      "Cebidae": 13,
+      "Cercopithecidae": 34,
+      "Hominidae": 7,
+      "Hylobatidae": 4
+     }
+    }
+   },
+   "other": {
+    "n": 185,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 96,
+     "families": {
+      "Cercopithecidae": 37,
+      "Atelidae": 9,
+      "Aotidae": 1,
+      "Pitheciidae": 23,
+      "Cebidae": 14,
+      "Hominidae": 7,
+      "Hylobatidae": 5
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  }
+ },
+ "all_pca2": {
+  "names": [
+   "Mcts2",
+   "Hus1b",
+   "Reg2",
+   "Prss30",
+   "Eid2b",
+   "Reg1"
+  ],
+  "certain": {
+   "primates": {
+    "n": 7,
+    "published": {
+     "n": 3,
+     "families": {
+      "Cebidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 57,
+    "published": {
+     "n": 8,
+     "families": {
+      "Megalonychidae": 1,
+      "Gliridae": 2,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Vespertilionidae": 2
+     }
+    },
+    "rotated": {
+     "n": 42,
+     "families": {
+      "Bovidae": 6,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 2,
+      "Balaenopteridae": 1,
+      "Camelidae": 2,
+      "Canidae": 5,
+      "Tayassuidae": 1,
+      "Caviidae": 1,
+      "Megalonychidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Dasypodidae": 1,
+      "Equidae": 2,
+      "Bathyergidae": 1,
+      "Hipposideridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Vespertilionidae": 2,
+      "Noctilionidae": 1,
+      "Cervidae": 2,
+      "Heteromyidae": 1,
+      "Pteropodidae": 1,
+      "Molossidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 96,
+    "published": {
+     "n": 28,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 3,
+      "Cebidae": 7,
+      "Pitheciidae": 7,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 1,
+     "families": {
+      "Lemuridae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 148,
+    "published": {
+     "n": 13,
+     "families": {
+      "Megalonychidae": 2,
+      "Vespertilionidae": 4,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 114,
+     "families": {
+      "Felidae": 5,
+      "Ursidae": 2,
+      "Ailuridae": 1,
+      "Bovidae": 11,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Cricetidae": 1,
+      "Camelidae": 3,
+      "Canidae": 5,
+      "Castoridae": 1,
+      "Tayassuidae": 1,
+      "Caviidae": 2,
+      "Rhinocerotidae": 3,
+      "Chinchillidae": 1,
+      "Megalonychidae": 2,
+      "Talpidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Ctenodactylidae": 1,
+      "Dasyproctidae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 5,
+      "Cervidae": 3,
+      "Mustelidae": 3,
+      "Vespertilionidae": 4,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Bathyergidae": 2,
+      "Giraffidae": 2,
+      "Herpestidae": 2,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Hyaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Myocastoridae": 1,
+      "Myrmecophagidae": 2,
+      "Noctilionidae": 1,
+      "Octodontidae": 1,
+      "Odobenidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Heteromyidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Soricidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 2,
+      "Tragulidae": 1,
+      "Trichechidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 1,
+     "families": {
+      "Lemuridae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 131,
+     "families": {
+      "Felidae": 7,
+      "Ursidae": 2,
+      "Ailuridae": 1,
+      "Bovidae": 13,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Cricetidae": 1,
+      "Camelidae": 4,
+      "Canidae": 5,
+      "Castoridae": 1,
+      "Tayassuidae": 1,
+      "Caviidae": 2,
+      "Rhinocerotidae": 3,
+      "Chinchillidae": 1,
+      "Megalonychidae": 2,
+      "Talpidae": 2,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Ctenodactylidae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 5,
+      "Cervidae": 3,
+      "Macroscelididae": 1,
+      "Mustelidae": 4,
+      "Vespertilionidae": 6,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Bathyergidae": 2,
+      "Giraffidae": 2,
+      "Herpestidae": 3,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Hyaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Lipotidae": 1,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Myocastoridae": 1,
+      "Myrmecophagidae": 2,
+      "Noctilionidae": 1,
+      "Octodontidae": 1,
+      "Odobenidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Heteromyidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Solenodontidae": 1,
+      "Soricidae": 1,
+      "Mephitidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 2,
+      "Thryonomyidae": 1,
+      "Tragulidae": 1,
+      "Trichechidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_varimax2": {
+  "names": [
+   "Mcts2",
+   "Hus1b",
+   "Reg2",
+   "Prss30",
+   "Eid2b",
+   "Gm572"
+  ],
+  "certain": {
+   "primates": {
+    "n": 6,
+    "published": {
+     "n": 2,
+     "families": {
+      "Cebidae": 2
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 56,
+    "published": {
+     "n": 7,
+     "families": {
+      "Megalonychidae": 1,
+      "Gliridae": 2,
+      "Manidae": 2,
+      "Vespertilionidae": 2
+     }
+    },
+    "rotated": {
+     "n": 40,
+     "families": {
+      "Bovidae": 6,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 2,
+      "Balaenopteridae": 1,
+      "Camelidae": 2,
+      "Canidae": 5,
+      "Tayassuidae": 1,
+      "Caviidae": 1,
+      "Megalonychidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Dasypodidae": 1,
+      "Equidae": 2,
+      "Hipposideridae": 1,
+      "Manidae": 2,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Vespertilionidae": 2,
+      "Noctilionidae": 1,
+      "Cervidae": 2,
+      "Pteropodidae": 1,
+      "Molossidae": 1,
+      "Tupaiidae": 1,
+      "Otariidae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 96,
+    "published": {
+     "n": 28,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 3,
+      "Cebidae": 7,
+      "Pitheciidae": 7,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 148,
+    "published": {
+     "n": 13,
+     "families": {
+      "Megalonychidae": 2,
+      "Vespertilionidae": 4,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 108,
+     "families": {
+      "Felidae": 5,
+      "Ursidae": 2,
+      "Ailuridae": 1,
+      "Bovidae": 11,
+      "Antilocapridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Camelidae": 3,
+      "Canidae": 5,
+      "Tayassuidae": 1,
+      "Caviidae": 2,
+      "Rhinocerotidae": 3,
+      "Megalonychidae": 2,
+      "Talpidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 5,
+      "Cervidae": 3,
+      "Mustelidae": 3,
+      "Vespertilionidae": 4,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Giraffidae": 2,
+      "Herpestidae": 2,
+      "Procaviidae": 1,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Hyaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Myocastoridae": 1,
+      "Myrmecophagidae": 2,
+      "Noctilionidae": 1,
+      "Odobenidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Soricidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 2,
+      "Tragulidae": 1,
+      "Trichechidae": 1,
+      "Tupaiidae": 2,
+      "Otariidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 125,
+     "families": {
+      "Felidae": 7,
+      "Ursidae": 2,
+      "Ailuridae": 1,
+      "Bovidae": 13,
+      "Phyllostomidae": 4,
+      "Antilocapridae": 1,
+      "Balaenopteridae": 1,
+      "Camelidae": 4,
+      "Canidae": 5,
+      "Tayassuidae": 1,
+      "Caviidae": 2,
+      "Rhinocerotidae": 3,
+      "Megalonychidae": 2,
+      "Talpidae": 2,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 5,
+      "Cervidae": 3,
+      "Mustelidae": 4,
+      "Vespertilionidae": 6,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Giraffidae": 2,
+      "Herpestidae": 3,
+      "Procaviidae": 1,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Hyaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Lipotidae": 1,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Moschidae": 1,
+      "Myocastoridae": 1,
+      "Myrmecophagidae": 2,
+      "Noctilionidae": 1,
+      "Odobenidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Solenodontidae": 1,
+      "Soricidae": 1,
+      "Mephitidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 2,
+      "Thryonomyidae": 1,
+      "Tragulidae": 1,
+      "Trichechidae": 1,
+      "Tupaiidae": 2,
+      "Otariidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_pca5": {
+  "names": [
+   "Hist1h2af",
+   "Pcdhb20",
+   "Pcdhb21",
+   "Hist1h2ae",
+   "Hist1h2bg",
+   "Pcdhb13"
+  ],
+  "certain": {
+   "primates": {
+    "n": 8,
+    "published": {
+     "n": 7,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Hylobatidae": 1,
+      "Cebidae": 2,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 4,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Cebidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 51,
+    "published": {
+     "n": 6,
+     "families": {
+      "Heteromyidae": 1,
+      "Gliridae": 2,
+      "Vespertilionidae": 2,
+      "Elephantidae": 1
+     }
+    },
+    "rotated": {
+     "n": 7,
+     "families": {
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Heteromyidae": 1,
+      "Vespertilionidae": 1,
+      "Chlamyphoridae": 1,
+      "Sciuridae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 114,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 37,
+     "families": {
+      "Atelidae": 4,
+      "Pitheciidae": 19,
+      "Cebidae": 5,
+      "Cercopithecidae": 2,
+      "Lemuridae": 3,
+      "Galagidae": 1,
+      "Hominidae": 1,
+      "Indriidae": 1,
+      "Cheirogaleidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 179,
+    "published": {
+     "n": 19,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 7,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 40,
+     "families": {
+      "Aplodontiidae": 1,
+      "Balaenopteridae": 1,
+      "Caviidae": 1,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Pteropodidae": 2,
+      "Cricetidae": 1,
+      "Felidae": 1,
+      "Gliridae": 1,
+      "Herpestidae": 3,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Vespertilionidae": 1,
+      "Phocidae": 2,
+      "Mustelidae": 2,
+      "Phyllostomidae": 1,
+      "Dipodidae": 2,
+      "Viverridae": 1,
+      "Petromuridae": 1,
+      "Bovidae": 1,
+      "Talpidae": 2,
+      "Solenodontidae": 1,
+      "Mephitidae": 1,
+      "Tapiridae": 1,
+      "Thryonomyidae": 1,
+      "Chlamyphoridae": 1,
+      "Tragulidae": 1,
+      "Sciuridae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 41,
+     "families": {
+      "Atelidae": 4,
+      "Pitheciidae": 21,
+      "Cebidae": 6,
+      "Cercopithecidae": 2,
+      "Lemuridae": 4,
+      "Galagidae": 1,
+      "Hominidae": 1,
+      "Indriidae": 1,
+      "Cheirogaleidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 47,
+     "families": {
+      "Phyllostomidae": 2,
+      "Aplodontiidae": 1,
+      "Balaenopteridae": 1,
+      "Bovidae": 2,
+      "Caviidae": 2,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Pteropodidae": 2,
+      "Cricetidae": 1,
+      "Felidae": 1,
+      "Gliridae": 1,
+      "Herpestidae": 3,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Vespertilionidae": 2,
+      "Phocidae": 2,
+      "Mustelidae": 2,
+      "Mormoopidae": 1,
+      "Tenrecidae": 1,
+      "Dipodidae": 2,
+      "Viverridae": 1,
+      "Petromuridae": 1,
+      "Talpidae": 2,
+      "Solenodontidae": 1,
+      "Mephitidae": 1,
+      "Tapiridae": 1,
+      "Thryonomyidae": 1,
+      "Chlamyphoridae": 1,
+      "Tragulidae": 1,
+      "Sciuridae": 1,
+      "Ziphiidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_varimax5": {
+  "names": [
+   "Hist1h2ao",
+   "Hist1h2bq",
+   "Hist1h4m",
+   "Pcdhb20",
+   "Hist1h2ai",
+   "Hist1h2ae"
+  ],
+  "certain": {
+   "primates": {
+    "n": 13,
+    "published": {
+     "n": 9,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Hylobatidae": 2,
+      "Cebidae": 3,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 4,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Cebidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 62,
+    "published": {
+     "n": 12,
+     "families": {
+      "Megalonychidae": 1,
+      "Heteromyidae": 2,
+      "Gliridae": 2,
+      "Vespertilionidae": 4,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 12,
+     "families": {
+      "Craseonycteridae": 1,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Heteromyidae": 1,
+      "Vespertilionidae": 2,
+      "Noctilionidae": 1,
+      "Ochotonidae": 1,
+      "Cricetidae": 1,
+      "Chlamyphoridae": 1,
+      "Sciuridae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 117,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 36,
+     "families": {
+      "Atelidae": 5,
+      "Pitheciidae": 20,
+      "Cebidae": 6,
+      "Cercopithecidae": 2,
+      "Lemuridae": 2,
+      "Hominidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 187,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 56,
+     "families": {
+      "Aplodontiidae": 1,
+      "Balaenopteridae": 1,
+      "Bovidae": 3,
+      "Caviidae": 2,
+      "Talpidae": 3,
+      "Craseonycteridae": 1,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Tenrecidae": 1,
+      "Pteropodidae": 4,
+      "Cricetidae": 2,
+      "Mustelidae": 3,
+      "Vespertilionidae": 5,
+      "Felidae": 1,
+      "Gliridae": 1,
+      "Herpestidae": 3,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Phocidae": 2,
+      "Phyllostomidae": 1,
+      "Mormoopidae": 1,
+      "Noctilionidae": 1,
+      "Ochotonidae": 1,
+      "Dipodidae": 2,
+      "Viverridae": 1,
+      "Petromuridae": 1,
+      "Solenodontidae": 1,
+      "Mephitidae": 1,
+      "Tapiridae": 1,
+      "Thryonomyidae": 1,
+      "Chlamyphoridae": 1,
+      "Sciuridae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 38,
+     "families": {
+      "Atelidae": 5,
+      "Pitheciidae": 21,
+      "Cebidae": 7,
+      "Cercopithecidae": 2,
+      "Lemuridae": 2,
+      "Hominidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 60,
+     "families": {
+      "Phyllostomidae": 2,
+      "Aplodontiidae": 1,
+      "Balaenopteridae": 1,
+      "Bovidae": 3,
+      "Caviidae": 3,
+      "Talpidae": 3,
+      "Craseonycteridae": 1,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Tenrecidae": 2,
+      "Pteropodidae": 4,
+      "Cricetidae": 2,
+      "Mustelidae": 3,
+      "Vespertilionidae": 5,
+      "Felidae": 1,
+      "Gliridae": 1,
+      "Herpestidae": 3,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Phocidae": 2,
+      "Mormoopidae": 1,
+      "Noctilionidae": 1,
+      "Ochotonidae": 1,
+      "Dipodidae": 2,
+      "Viverridae": 1,
+      "Petromuridae": 1,
+      "Solenodontidae": 1,
+      "Mephitidae": 1,
+      "Tapiridae": 1,
+      "Thryonomyidae": 1,
+      "Chlamyphoridae": 1,
+      "Sciuridae": 1,
+      "Ziphiidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_pca10": {
+  "names": [
+   "Hist1h2af",
+   "Pcdhb20",
+   "Pcdhb21",
+   "Hist1h2ae",
+   "Hist1h2bg",
+   "Pcdhb13"
+  ],
+  "certain": {
+   "primates": {
+    "n": 8,
+    "published": {
+     "n": 7,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Hylobatidae": 1,
+      "Cebidae": 2,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 4,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Cebidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 51,
+    "published": {
+     "n": 6,
+     "families": {
+      "Heteromyidae": 1,
+      "Gliridae": 2,
+      "Vespertilionidae": 2,
+      "Elephantidae": 1
+     }
+    },
+    "rotated": {
+     "n": 7,
+     "families": {
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Heteromyidae": 1,
+      "Vespertilionidae": 1,
+      "Chlamyphoridae": 1,
+      "Sciuridae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 114,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 37,
+     "families": {
+      "Atelidae": 4,
+      "Pitheciidae": 19,
+      "Cebidae": 5,
+      "Cercopithecidae": 2,
+      "Lemuridae": 3,
+      "Galagidae": 1,
+      "Hominidae": 1,
+      "Indriidae": 1,
+      "Cheirogaleidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 179,
+    "published": {
+     "n": 19,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 7,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 40,
+     "families": {
+      "Aplodontiidae": 1,
+      "Balaenopteridae": 1,
+      "Caviidae": 1,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Pteropodidae": 2,
+      "Cricetidae": 1,
+      "Felidae": 1,
+      "Gliridae": 1,
+      "Herpestidae": 3,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Vespertilionidae": 1,
+      "Phocidae": 2,
+      "Mustelidae": 2,
+      "Phyllostomidae": 1,
+      "Dipodidae": 2,
+      "Viverridae": 1,
+      "Petromuridae": 1,
+      "Bovidae": 1,
+      "Talpidae": 2,
+      "Solenodontidae": 1,
+      "Mephitidae": 1,
+      "Tapiridae": 1,
+      "Thryonomyidae": 1,
+      "Chlamyphoridae": 1,
+      "Tragulidae": 1,
+      "Sciuridae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 41,
+     "families": {
+      "Atelidae": 4,
+      "Pitheciidae": 21,
+      "Cebidae": 6,
+      "Cercopithecidae": 2,
+      "Lemuridae": 4,
+      "Galagidae": 1,
+      "Hominidae": 1,
+      "Indriidae": 1,
+      "Cheirogaleidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 47,
+     "families": {
+      "Phyllostomidae": 2,
+      "Aplodontiidae": 1,
+      "Balaenopteridae": 1,
+      "Bovidae": 2,
+      "Caviidae": 2,
+      "Nesomyidae": 1,
+      "Eupleridae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Pteropodidae": 2,
+      "Cricetidae": 1,
+      "Felidae": 1,
+      "Gliridae": 1,
+      "Herpestidae": 3,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Vespertilionidae": 2,
+      "Phocidae": 2,
+      "Mustelidae": 2,
+      "Mormoopidae": 1,
+      "Tenrecidae": 1,
+      "Dipodidae": 2,
+      "Viverridae": 1,
+      "Petromuridae": 1,
+      "Talpidae": 2,
+      "Solenodontidae": 1,
+      "Mephitidae": 1,
+      "Tapiridae": 1,
+      "Thryonomyidae": 1,
+      "Chlamyphoridae": 1,
+      "Tragulidae": 1,
+      "Sciuridae": 1,
+      "Ziphiidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_varimax10": {
+  "names": [
+   "Gm14393",
+   "Zfp931",
+   "Zfp965",
+   "XM_030247024",
+   "XM_017319365",
+   "Gm11009"
+  ],
+  "certain": {
+   "primates": {
+    "n": 9,
+    "published": {
+     "n": 4,
+     "families": {
+      "Hylobatidae": 1,
+      "Cebidae": 2,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 7,
+     "families": {
+      "Cheirogaleidae": 2,
+      "Hylobatidae": 1,
+      "Lemuridae": 1,
+      "Cebidae": 2,
+      "Lorisidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 44,
+    "published": {
+     "n": 5,
+     "families": {
+      "Megalonychidae": 1,
+      "Gliridae": 1,
+      "Vespertilionidae": 3
+     }
+    },
+    "rotated": {
+     "n": 18,
+     "families": {
+      "Phyllostomidae": 2,
+      "Balaenopteridae": 1,
+      "Bovidae": 3,
+      "Camelidae": 1,
+      "Eupleridae": 1,
+      "Equidae": 2,
+      "Gliridae": 1,
+      "Sciuridae": 1,
+      "Muridae": 1,
+      "Leporidae": 1,
+      "Pteropodidae": 1,
+      "Molossidae": 1,
+      "Tupaiidae": 1,
+      "Canidae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 81,
+    "published": {
+     "n": 19,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 2,
+      "Cebidae": 6,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 4,
+      "Lorisidae": 4,
+      "Pitheciidae": 1
+     }
+    },
+    "rotated": {
+     "n": 50,
+     "families": {
+      "Atelidae": 2,
+      "Cebidae": 6,
+      "Cercopithecidae": 21,
+      "Cheirogaleidae": 2,
+      "Lemuridae": 5,
+      "Hominidae": 5,
+      "Hylobatidae": 3,
+      "Lorisidae": 4,
+      "Pitheciidae": 2
+     }
+    }
+   },
+   "other": {
+    "n": 166,
+    "published": {
+     "n": 18,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 7,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 47,
+     "families": {
+      "Ailuridae": 1,
+      "Phyllostomidae": 2,
+      "Balaenopteridae": 1,
+      "Bovidae": 4,
+      "Camelidae": 1,
+      "Castoridae": 1,
+      "Caviidae": 1,
+      "Rhinocerotidae": 2,
+      "Megalonychidae": 1,
+      "Eupleridae": 1,
+      "Dasypodidae": 1,
+      "Pteropodidae": 2,
+      "Equidae": 3,
+      "Eschrichtiidae": 1,
+      "Felidae": 2,
+      "Gliridae": 1,
+      "Bathyergidae": 1,
+      "Hippopotamidae": 1,
+      "Sciuridae": 1,
+      "Iniidae": 1,
+      "Phocidae": 2,
+      "Megadermatidae": 1,
+      "Muridae": 1,
+      "Cricetidae": 2,
+      "Vespertilionidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Leporidae": 1,
+      "Platanistidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 1,
+      "Tupaiidae": 2,
+      "Canidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 57,
+     "families": {
+      "Cercopithecidae": 23,
+      "Atelidae": 2,
+      "Cebidae": 7,
+      "Tarsiidae": 1,
+      "Cheirogaleidae": 2,
+      "Lemuridae": 6,
+      "Hominidae": 5,
+      "Hylobatidae": 4,
+      "Lorisidae": 4,
+      "Galagidae": 1,
+      "Pitheciidae": 2
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 64,
+     "families": {
+      "Felidae": 4,
+      "Ailuridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Bovidae": 4,
+      "Camelidae": 1,
+      "Castoridae": 1,
+      "Caviidae": 1,
+      "Rhinocerotidae": 2,
+      "Megalonychidae": 1,
+      "Craseonycteridae": 1,
+      "Eupleridae": 1,
+      "Dasypodidae": 1,
+      "Pteropodidae": 2,
+      "Equidae": 3,
+      "Erinaceidae": 1,
+      "Eschrichtiidae": 1,
+      "Gliridae": 2,
+      "Bathyergidae": 1,
+      "Hippopotamidae": 1,
+      "Sciuridae": 1,
+      "Iniidae": 1,
+      "Dipodidae": 1,
+      "Phocidae": 2,
+      "Leporidae": 2,
+      "Megadermatidae": 1,
+      "Muridae": 1,
+      "Cricetidae": 2,
+      "Miniopteridae": 2,
+      "Myocastoridae": 1,
+      "Vespertilionidae": 1,
+      "Ochotonidae": 1,
+      "Delphinidae": 2,
+      "Orycteropodidae": 1,
+      "Canidae": 2,
+      "Platanistidae": 1,
+      "Cervidae": 1,
+      "Soricidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 1,
+      "Chlamyphoridae": 1,
+      "Trichechidae": 1,
+      "Tupaiidae": 2
+     }
+    }
+   }
+  }
+ },
+ "nonprimates_pca3": {
+  "names": [
+   "Cpa2",
+   "Slc25a18",
+   "Nlrp10",
+   "Gm29776",
+   "Dand5",
+   "Ctse"
+  ],
+  "certain": {
+   "primates": {
+    "n": 7,
+    "published": {
+     "n": 4,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 1,
+      "Cebidae": 1,
+      "Pitheciidae": 1
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 55,
+    "published": {
+     "n": 10,
+     "families": {
+      "Megalonychidae": 1,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 3,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Gliridae": 1
+     }
+    },
+    "rotated": {
+     "n": 11,
+     "families": {
+      "Bovidae": 6,
+      "Antilocapridae": 1,
+      "Balaenopteridae": 1,
+      "Moschidae": 1,
+      "Cervidae": 2
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 108,
+    "published": {
+     "n": 32,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 4,
+      "Cebidae": 7,
+      "Pitheciidae": 10,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 180,
+    "published": {
+     "n": 19,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 40,
+     "families": {
+      "Bovidae": 13,
+      "Antilocapridae": 1,
+      "Balaenopteridae": 1,
+      "Camelidae": 4,
+      "Monodontidae": 2,
+      "Cervidae": 3,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Giraffidae": 2,
+      "Hippopotamidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Lipotidae": 1,
+      "Ziphiidae": 1,
+      "Moschidae": 1,
+      "Delphinidae": 2,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Suidae": 1,
+      "Tragulidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 43,
+     "families": {
+      "Bovidae": 13,
+      "Antilocapridae": 1,
+      "Balaenopteridae": 2,
+      "Camelidae": 4,
+      "Tayassuidae": 1,
+      "Monodontidae": 2,
+      "Cervidae": 3,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Giraffidae": 2,
+      "Hippopotamidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Lipotidae": 1,
+      "Ziphiidae": 2,
+      "Moschidae": 1,
+      "Delphinidae": 2,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Suidae": 1,
+      "Tragulidae": 1
+     }
+    }
+   }
+  }
+ },
+ "nonprimates_varimax3": {
+  "names": [
+   "Haghl",
+   "CAAA01077340.1",
+   "Fmo3",
+   "Olfr424",
+   "ENSMUSG00000080712",
+   "Fcrl6"
+  ],
+  "certain": {
+   "primates": {
+    "n": 5,
+    "published": {
+     "n": 2,
+     "families": {
+      "Pitheciidae": 1,
+      "Cebidae": 1
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 51,
+    "published": {
+     "n": 8,
+     "families": {
+      "Gliridae": 2,
+      "Vespertilionidae": 3,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 11,
+     "families": {
+      "Phyllostomidae": 1,
+      "Craseonycteridae": 1,
+      "Hipposideridae": 1,
+      "Vespertilionidae": 3,
+      "Miniopteridae": 2,
+      "Noctilionidae": 1,
+      "Pteropodidae": 1,
+      "Molossidae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 102,
+    "published": {
+     "n": 30,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 5,
+      "Pitheciidae": 10,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 171,
+    "published": {
+     "n": 18,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 7,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 31,
+     "families": {
+      "Phyllostomidae": 4,
+      "Talpidae": 2,
+      "Craseonycteridae": 1,
+      "Pteropodidae": 4,
+      "Vespertilionidae": 7,
+      "Erinaceidae": 1,
+      "Hipposideridae": 2,
+      "Megadermatidae": 1,
+      "Miniopteridae": 2,
+      "Phocidae": 1,
+      "Noctilionidae": 1,
+      "Orycteropodidae": 1,
+      "Rhinolophidae": 1,
+      "Solenodontidae": 1,
+      "Soricidae": 1,
+      "Molossidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 37,
+     "families": {
+      "Phyllostomidae": 5,
+      "Chrysochloridae": 1,
+      "Talpidae": 3,
+      "Craseonycteridae": 1,
+      "Pteropodidae": 5,
+      "Vespertilionidae": 8,
+      "Erinaceidae": 1,
+      "Hipposideridae": 2,
+      "Megadermatidae": 1,
+      "Miniopteridae": 2,
+      "Mormoopidae": 1,
+      "Phocidae": 1,
+      "Noctilionidae": 1,
+      "Orycteropodidae": 1,
+      "Rhinolophidae": 1,
+      "Solenodontidae": 1,
+      "Soricidae": 1,
+      "Molossidae": 1
+     }
+    }
+   }
+  }
+ },
+ "family_pca3": {
+  "names": [
+   "Zscan12",
+   "Nkapl",
+   "Agmo",
+   "ENSMUSG00000109032",
+   "Zfp819",
+   "Crygf"
+  ],
+  "certain": {
+   "primates": {
+    "n": 6,
+    "published": {
+     "n": 1,
+     "families": {
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 32,
+    "published": {
+     "n": 3,
+     "families": {
+      "Megalonychidae": 1,
+      "Gliridae": 1,
+      "Vespertilionidae": 1
+     }
+    },
+    "rotated": {
+     "n": 4,
+     "families": {
+      "Caviidae": 1,
+      "Ctenomyidae": 1,
+      "Bathyergidae": 1,
+      "Vespertilionidae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 113,
+    "published": {
+     "n": 35,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 4,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 140,
+    "published": {
+     "n": 11,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 1,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Vespertilionidae": 3
+     }
+    },
+    "rotated": {
+     "n": 18,
+     "families": {
+      "Caviidae": 2,
+      "Chinchillidae": 1,
+      "Talpidae": 1,
+      "Ctenodactylidae": 1,
+      "Ctenomyidae": 1,
+      "Dinomyidae": 1,
+      "Bathyergidae": 2,
+      "Procaviidae": 1,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Myocastoridae": 1,
+      "Vespertilionidae": 3,
+      "Octodontidae": 1,
+      "Petromuridae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 30,
+     "families": {
+      "Caviidae": 4,
+      "Chinchillidae": 1,
+      "Chrysochloridae": 1,
+      "Talpidae": 2,
+      "Ctenodactylidae": 1,
+      "Ctenomyidae": 1,
+      "Dasyproctidae": 1,
+      "Dinomyidae": 1,
+      "Heteromyidae": 1,
+      "Tenrecidae": 2,
+      "Bathyergidae": 2,
+      "Procaviidae": 2,
+      "Hipposideridae": 1,
+      "Hydrochaeridae": 1,
+      "Hystricidae": 1,
+      "Myocastoridae": 1,
+      "Vespertilionidae": 3,
+      "Octodontidae": 1,
+      "Petromuridae": 1,
+      "Soricidae": 1,
+      "Thryonomyidae": 1
+     }
+    }
+   }
+  }
+ },
+ "family_varimax3": {
+  "names": [
+   "Olfr206",
+   "Zfp300",
+   "Olfr1085",
+   "Rnf113a2",
+   "XM_006523135",
+   "Olfr1450"
+  ],
+  "certain": {
+   "primates": {
+    "n": 7,
+    "published": {
+     "n": 3,
+     "families": {
+      "Hylobatidae": 1,
+      "Cebidae": 1,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 2,
+     "families": {
+      "Lorisidae": 1,
+      "Cheirogaleidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 45,
+    "published": {
+     "n": 9,
+     "families": {
+      "Megalonychidae": 1,
+      "Heteromyidae": 2,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Gliridae": 1,
+      "Vespertilionidae": 2
+     }
+    },
+    "rotated": {
+     "n": 23,
+     "families": {
+      "Phyllostomidae": 1,
+      "Camelidae": 1,
+      "Canidae": 2,
+      "Bovidae": 3,
+      "Craseonycteridae": 1,
+      "Dasypodidae": 1,
+      "Equidae": 1,
+      "Hipposideridae": 1,
+      "Leporidae": 2,
+      "Elephantidae": 1,
+      "Manidae": 2,
+      "Miniopteridae": 1,
+      "Vespertilionidae": 2,
+      "Noctilionidae": 1,
+      "Cervidae": 1,
+      "Molossidae": 1,
+      "Chlamyphoridae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 49,
+    "published": {
+     "n": 11,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 1,
+      "Hylobatidae": 3,
+      "Cebidae": 2,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 26,
+     "families": {
+      "Cercopithecidae": 11,
+      "Daubentoniidae": 1,
+      "Lemuridae": 4,
+      "Galagidae": 2,
+      "Lorisidae": 4,
+      "Cheirogaleidae": 1,
+      "Hylobatidae": 1,
+      "Hominidae": 2
+     }
+    }
+   },
+   "other": {
+    "n": 149,
+    "published": {
+     "n": 15,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 4,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 66,
+     "families": {
+      "Ailuridae": 1,
+      "Phyllostomidae": 1,
+      "Bovidae": 6,
+      "Camelidae": 2,
+      "Canidae": 2,
+      "Rhinocerotidae": 2,
+      "Megalonychidae": 1,
+      "Talpidae": 1,
+      "Craseonycteridae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Vespertilionidae": 4,
+      "Equidae": 1,
+      "Felidae": 4,
+      "Giraffidae": 2,
+      "Procaviidae": 1,
+      "Hipposideridae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Leporidae": 2,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Miniopteridae": 1,
+      "Mormoopidae": 1,
+      "Mustelidae": 2,
+      "Myrmecophagidae": 1,
+      "Noctilionidae": 1,
+      "Odobenidae": 1,
+      "Cervidae": 1,
+      "Orycteropodidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Pteropodidae": 2,
+      "Rhinolophidae": 1,
+      "Soricidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 1,
+      "Chlamyphoridae": 1,
+      "Trichechidae": 1,
+      "Tupaiidae": 1,
+      "Delphinidae": 1,
+      "Ursidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 84,
+     "families": {
+      "Cercopithecidae": 30,
+      "Atelidae": 5,
+      "Pitheciidae": 18,
+      "Cebidae": 11,
+      "Tarsiidae": 1,
+      "Daubentoniidae": 1,
+      "Lemuridae": 4,
+      "Galagidae": 2,
+      "Hominidae": 4,
+      "Hylobatidae": 3,
+      "Lorisidae": 4,
+      "Cheirogaleidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 81,
+     "families": {
+      "Ailuridae": 1,
+      "Phyllostomidae": 3,
+      "Balaenopteridae": 1,
+      "Bovidae": 7,
+      "Camelidae": 3,
+      "Canidae": 4,
+      "Rhinocerotidae": 2,
+      "Megalonychidae": 1,
+      "Talpidae": 1,
+      "Craseonycteridae": 1,
+      "Dasypodidae": 1,
+      "Monodontidae": 2,
+      "Pteropodidae": 3,
+      "Vespertilionidae": 4,
+      "Equidae": 1,
+      "Felidae": 6,
+      "Giraffidae": 2,
+      "Procaviidae": 1,
+      "Hippopotamidae": 1,
+      "Hipposideridae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Phocidae": 3,
+      "Leporidae": 2,
+      "Elephantidae": 1,
+      "Megadermatidae": 1,
+      "Manidae": 2,
+      "Ziphiidae": 1,
+      "Miniopteridae": 2,
+      "Mormoopidae": 1,
+      "Mustelidae": 2,
+      "Myrmecophagidae": 1,
+      "Noctilionidae": 1,
+      "Ochotonidae": 1,
+      "Odobenidae": 1,
+      "Cervidae": 1,
+      "Orycteropodidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1,
+      "Rhinolophidae": 1,
+      "Soricidae": 1,
+      "Suidae": 1,
+      "Molossidae": 1,
+      "Tapiridae": 1,
+      "Chlamyphoridae": 1,
+      "Trichechidae": 1,
+      "Tupaiidae": 1,
+      "Delphinidae": 1,
+      "Ursidae": 1
+     }
+    }
+   }
+  }
+ },
+ "uncertain_retained_pca3": {
+  "names": [
+   "2700097O09Rik",
+   "Tmem198b",
+   "Cutal",
+   "1300017J02Rik",
+   "Tmprss11b",
+   "Slc23a4"
+  ],
+  "certain": {
+   "primates": {
+    "n": 11,
+    "published": {
+     "n": 6,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 2,
+      "Cebidae": 2,
+      "Lorisidae": 1
+     }
+    },
+    "rotated": {
+     "n": 5,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 2,
+      "Cebidae": 2
+     }
+    }
+   },
+   "other": {
+    "n": 51,
+    "published": {
+     "n": 6,
+     "families": {
+      "Heteromyidae": 1,
+      "Gliridae": 2,
+      "Vespertilionidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 117,
+    "published": {
+     "n": 35,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 4,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 92,
+     "families": {
+      "Atelidae": 9,
+      "Aotidae": 1,
+      "Pitheciidae": 23,
+      "Cebidae": 13,
+      "Cercopithecidae": 35,
+      "Hominidae": 7,
+      "Hylobatidae": 4
+     }
+    }
+   },
+   "other": {
+    "n": 183,
+    "published": {
+     "n": 19,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 1,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 96,
+     "families": {
+      "Cercopithecidae": 37,
+      "Atelidae": 9,
+      "Aotidae": 1,
+      "Pitheciidae": 23,
+      "Cebidae": 14,
+      "Hominidae": 7,
+      "Hylobatidae": 5
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  }
+ },
+ "uncertain_retained_varimax3": {
+  "names": [
+   "Tmprss11b",
+   "2700097O09Rik",
+   "Dynap",
+   "Tmem198b",
+   "Tmprss11c",
+   "Krt90"
+  ],
+  "certain": {
+   "primates": {
+    "n": 11,
+    "published": {
+     "n": 7,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 2,
+      "Cebidae": 2,
+      "Lorisidae": 1,
+      "Pitheciidae": 1
+     }
+    },
+    "rotated": {
+     "n": 6,
+     "families": {
+      "Atelidae": 1,
+      "Hylobatidae": 2,
+      "Cebidae": 2,
+      "Pitheciidae": 1
+     }
+    }
+   },
+   "other": {
+    "n": 55,
+    "published": {
+     "n": 10,
+     "families": {
+      "Megalonychidae": 1,
+      "Heteromyidae": 2,
+      "Gliridae": 2,
+      "Manidae": 2,
+      "Vespertilionidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 116,
+    "published": {
+     "n": 35,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 4,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 91,
+     "families": {
+      "Atelidae": 9,
+      "Aotidae": 1,
+      "Pitheciidae": 23,
+      "Cebidae": 13,
+      "Cercopithecidae": 34,
+      "Hominidae": 7,
+      "Hylobatidae": 4
+     }
+    }
+   },
+   "other": {
+    "n": 187,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 5,
+     "families": {
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Ziphiidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 96,
+     "families": {
+      "Cercopithecidae": 37,
+      "Atelidae": 9,
+      "Aotidae": 1,
+      "Pitheciidae": 23,
+      "Cebidae": 14,
+      "Hominidae": 7,
+      "Hylobatidae": 5
+     }
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 5,
+     "families": {
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Ziphiidae": 1,
+      "Phocoenidae": 1,
+      "Platanistidae": 1
+     }
+    }
+   }
+  }
+ },
+ "standardized_pca3": {
+  "names": [
+   "Atp13a5",
+   "Sec14l3",
+   "Tgm6",
+   "Krt10",
+   "Krt39",
+   "Casp14"
+  ],
+  "certain": {
+   "primates": {
+    "n": 10,
+    "published": {
+     "n": 6,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Cebidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 58,
+    "published": {
+     "n": 7,
+     "families": {
+      "Gliridae": 2,
+      "Vespertilionidae": 3,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 1,
+     "families": {
+      "Balaenopteridae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 117,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 181,
+    "published": {
+     "n": 17,
+     "families": {
+      "Megalonychidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 12,
+     "families": {
+      "Balaenopteridae": 1,
+      "Monodontidae": 2,
+      "Eschrichtiidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Lipotidae": 1,
+      "Ziphiidae": 1,
+      "Delphinidae": 2,
+      "Phocoenidae": 1,
+      "Platanistidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 15,
+     "families": {
+      "Balaenopteridae": 2,
+      "Monodontidae": 2,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Lipotidae": 1,
+      "Ziphiidae": 2,
+      "Delphinidae": 2,
+      "Phocoenidae": 1,
+      "Platanistidae": 1
+     }
+    }
+   }
+  }
+ },
+ "standardized_varimax3": {
+  "names": [
+   "Atp13a5",
+   "Sec14l3",
+   "Tgm6",
+   "Krt10",
+   "Krt39",
+   "Casp14"
+  ],
+  "certain": {
+   "primates": {
+    "n": 10,
+    "published": {
+     "n": 6,
+     "families": {
+      "Atelidae": 1,
+      "Pitheciidae": 2,
+      "Cebidae": 3
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 58,
+    "published": {
+     "n": 7,
+     "families": {
+      "Gliridae": 2,
+      "Vespertilionidae": 3,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 1,
+     "families": {
+      "Balaenopteridae": 1
+     }
+    }
+   }
+  },
+  "broad": {
+   "primates": {
+    "n": 117,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 181,
+    "published": {
+     "n": 17,
+     "families": {
+      "Megalonychidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 2,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 12,
+     "families": {
+      "Balaenopteridae": 1,
+      "Monodontidae": 2,
+      "Eschrichtiidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Lipotidae": 1,
+      "Ziphiidae": 1,
+      "Delphinidae": 2,
+      "Phocoenidae": 1,
+      "Platanistidae": 1
+     }
+    }
+   }
+  },
+  "four_recorded_losses": {
+   "primates": {
+    "n": 122,
+    "published": {
+     "n": 36,
+     "families": {
+      "Aotidae": 1,
+      "Atelidae": 5,
+      "Cebidae": 8,
+      "Pitheciidae": 12,
+      "Cercopithecidae": 1,
+      "Hylobatidae": 5,
+      "Lorisidae": 4
+     }
+    },
+    "rotated": {
+     "n": 0,
+     "families": {}
+    }
+   },
+   "other": {
+    "n": 192,
+    "published": {
+     "n": 20,
+     "families": {
+      "Megalonychidae": 2,
+      "Heteromyidae": 2,
+      "Vespertilionidae": 8,
+      "Cynocephalidae": 1,
+      "Gliridae": 3,
+      "Physeteridae": 1,
+      "Elephantidae": 1,
+      "Manidae": 2
+     }
+    },
+    "rotated": {
+     "n": 15,
+     "families": {
+      "Balaenopteridae": 2,
+      "Monodontidae": 2,
+      "Eschrichtiidae": 1,
+      "Balaenidae": 1,
+      "Iniidae": 1,
+      "Physeteridae": 1,
+      "Lipotidae": 1,
+      "Ziphiidae": 2,
+      "Delphinidae": 2,
+      "Phocoenidae": 1,
+      "Platanistidae": 1
+     }
+    }
+   }
+  }
+ },
+ "all_six_directions": [
+  {
+   "side": 0,
+   "genes": [
+    "Hus1b",
+    "Mcts2",
+    "Reg2",
+    "Prss30",
+    "Reg1",
+    "Pate4"
+   ],
+   "sixth": 0.04962850254138213,
+   "certain": {
+    "primates": {
+     "n": 8,
+     "published": {
+      "n": 4,
+      "families": {
+       "Cebidae": 3,
+       "Pitheciidae": 1
+      }
+     },
+     "rotated": {
+      "n": 1,
+      "families": {
+       "Lemuridae": 1
+      }
+     }
+    },
+    "other": {
+     "n": 58,
+     "published": {
+      "n": 10,
+      "families": {
+       "Megalonychidae": 1,
+       "Heteromyidae": 2,
+       "Gliridae": 2,
+       "Elephantidae": 1,
+       "Manidae": 2,
+       "Vespertilionidae": 2
+      }
+     },
+     "rotated": {
+      "n": 41,
+      "families": {
+       "Bovidae": 6,
+       "Antilocapridae": 1,
+       "Phyllostomidae": 2,
+       "Balaenopteridae": 1,
+       "Camelidae": 2,
+       "Canidae": 5,
+       "Tayassuidae": 1,
+       "Caviidae": 1,
+       "Megalonychidae": 1,
+       "Craseonycteridae": 1,
+       "Eupleridae": 1,
+       "Dasypodidae": 1,
+       "Equidae": 2,
+       "Hipposideridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2,
+       "Miniopteridae": 2,
+       "Moschidae": 1,
+       "Vespertilionidae": 2,
+       "Noctilionidae": 1,
+       "Cervidae": 2,
+       "Heteromyidae": 1,
+       "Pteropodidae": 1,
+       "Molossidae": 1,
+       "Otariidae": 1
+      }
+     }
+    }
+   },
+   "four_recorded_losses": {
+    "primates": {
+     "n": 122,
+     "published": {
+      "n": 36,
+      "families": {
+       "Aotidae": 1,
+       "Atelidae": 5,
+       "Cebidae": 8,
+       "Pitheciidae": 12,
+       "Cercopithecidae": 1,
+       "Hylobatidae": 5,
+       "Lorisidae": 4
+      }
+     },
+     "rotated": {
+      "n": 4,
+      "families": {
+       "Lemuridae": 4
+      }
+     }
+    },
+    "other": {
+     "n": 192,
+     "published": {
+      "n": 20,
+      "families": {
+       "Megalonychidae": 2,
+       "Heteromyidae": 2,
+       "Vespertilionidae": 8,
+       "Cynocephalidae": 1,
+       "Gliridae": 3,
+       "Physeteridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 132,
+      "families": {
+       "Felidae": 7,
+       "Ursidae": 2,
+       "Ailuridae": 1,
+       "Bovidae": 13,
+       "Antilocapridae": 1,
+       "Phyllostomidae": 3,
+       "Balaenopteridae": 1,
+       "Camelidae": 4,
+       "Canidae": 5,
+       "Castoridae": 1,
+       "Tayassuidae": 1,
+       "Caviidae": 2,
+       "Rhinocerotidae": 3,
+       "Chinchillidae": 1,
+       "Megalonychidae": 2,
+       "Talpidae": 2,
+       "Craseonycteridae": 1,
+       "Eupleridae": 1,
+       "Ctenomyidae": 1,
+       "Dasyproctidae": 1,
+       "Dasypodidae": 1,
+       "Monodontidae": 2,
+       "Pteropodidae": 5,
+       "Cervidae": 3,
+       "Macroscelididae": 1,
+       "Mustelidae": 4,
+       "Vespertilionidae": 8,
+       "Equidae": 3,
+       "Erinaceidae": 1,
+       "Eschrichtiidae": 1,
+       "Balaenidae": 1,
+       "Bathyergidae": 2,
+       "Giraffidae": 2,
+       "Herpestidae": 3,
+       "Hippopotamidae": 1,
+       "Hipposideridae": 2,
+       "Hyaenidae": 1,
+       "Iniidae": 1,
+       "Physeteridae": 1,
+       "Phocidae": 3,
+       "Lipotidae": 1,
+       "Elephantidae": 1,
+       "Megadermatidae": 1,
+       "Manidae": 2,
+       "Ziphiidae": 1,
+       "Miniopteridae": 2,
+       "Moschidae": 1,
+       "Myocastoridae": 1,
+       "Myrmecophagidae": 2,
+       "Noctilionidae": 1,
+       "Octodontidae": 1,
+       "Odobenidae": 1,
+       "Delphinidae": 2,
+       "Orycteropodidae": 1,
+       "Heteromyidae": 1,
+       "Phocoenidae": 1,
+       "Platanistidae": 1,
+       "Rhinolophidae": 1,
+       "Solenodontidae": 1,
+       "Soricidae": 1,
+       "Mephitidae": 1,
+       "Suidae": 1,
+       "Molossidae": 1,
+       "Tapiridae": 2,
+       "Thryonomyidae": 1,
+       "Tragulidae": 1,
+       "Trichechidae": 1,
+       "Otariidae": 1
+      }
+     }
+    }
+   }
+  },
+  {
+   "side": 1,
+   "genes": [
+    "Pate9",
+    "Sult3a1",
+    "Msx3",
+    "Cyp2c23",
+    "Zfp663",
+    "Cutal"
+   ],
+   "sixth": 0.023519925971752342,
+   "certain": {
+    "primates": {
+     "n": 6,
+     "published": {
+      "n": 4,
+      "families": {
+       "Hylobatidae": 2,
+       "Cebidae": 2
+      }
+     },
+     "rotated": {
+      "n": 6,
+      "families": {
+       "Cheirogaleidae": 2,
+       "Hylobatidae": 2,
+       "Cebidae": 2
+      }
+     }
+    },
+    "other": {
+     "n": 35,
+     "published": {
+      "n": 4,
+      "families": {
+       "Heteromyidae": 1,
+       "Gliridae": 1,
+       "Vespertilionidae": 2
+      }
+     },
+     "rotated": {
+      "n": 2,
+      "families": {
+       "Heteromyidae": 2
+      }
+     }
+    }
+   },
+   "four_recorded_losses": {
+    "primates": {
+     "n": 122,
+     "published": {
+      "n": 36,
+      "families": {
+       "Aotidae": 1,
+       "Atelidae": 5,
+       "Cebidae": 8,
+       "Pitheciidae": 12,
+       "Cercopithecidae": 1,
+       "Hylobatidae": 5,
+       "Lorisidae": 4
+      }
+     },
+     "rotated": {
+      "n": 73,
+      "families": {
+       "Cercopithecidae": 36,
+       "Atelidae": 4,
+       "Cebidae": 8,
+       "Tarsiidae": 1,
+       "Cheirogaleidae": 2,
+       "Lemuridae": 4,
+       "Hominidae": 6,
+       "Hylobatidae": 5,
+       "Lorisidae": 3,
+       "Galagidae": 2,
+       "Pitheciidae": 2
+      }
+     }
+    },
+    "other": {
+     "n": 192,
+     "published": {
+      "n": 20,
+      "families": {
+       "Megalonychidae": 2,
+       "Heteromyidae": 2,
+       "Vespertilionidae": 8,
+       "Cynocephalidae": 1,
+       "Gliridae": 3,
+       "Physeteridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 8,
+      "families": {
+       "Felidae": 1,
+       "Dasypodidae": 1,
+       "Heteromyidae": 2,
+       "Erinaceidae": 1,
+       "Bovidae": 1,
+       "Chlamyphoridae": 1,
+       "Tragulidae": 1
+      }
+     }
+    }
+   }
+  },
+  {
+   "side": 2,
+   "genes": [
+    "Dlx4",
+    "Defb18",
+    "Spag11b",
+    "Ly6g5c",
+    "Abca8b",
+    "ENSMUSG00000081859"
+   ],
+   "sixth": 0.013802839726676432,
+   "certain": {
+    "primates": {
+     "n": 9,
+     "published": {
+      "n": 4,
+      "families": {
+       "Cebidae": 3,
+       "Pitheciidae": 1
+      }
+     },
+     "rotated": {
+      "n": 0,
+      "families": {}
+     }
+    },
+    "other": {
+     "n": 47,
+     "published": {
+      "n": 8,
+      "families": {
+       "Megalonychidae": 1,
+       "Heteromyidae": 1,
+       "Gliridae": 2,
+       "Elephantidae": 1,
+       "Vespertilionidae": 3
+      }
+     },
+     "rotated": {
+      "n": 1,
+      "families": {
+       "Muridae": 1
+      }
+     }
+    }
+   },
+   "four_recorded_losses": {
+    "primates": {
+     "n": 122,
+     "published": {
+      "n": 36,
+      "families": {
+       "Aotidae": 1,
+       "Atelidae": 5,
+       "Cebidae": 8,
+       "Pitheciidae": 12,
+       "Cercopithecidae": 1,
+       "Hylobatidae": 5,
+       "Lorisidae": 4
+      }
+     },
+     "rotated": {
+      "n": 0,
+      "families": {}
+     }
+    },
+    "other": {
+     "n": 192,
+     "published": {
+      "n": 20,
+      "families": {
+       "Megalonychidae": 2,
+       "Heteromyidae": 2,
+       "Vespertilionidae": 8,
+       "Cynocephalidae": 1,
+       "Gliridae": 3,
+       "Physeteridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 16,
+      "families": {
+       "Cricetidae": 8,
+       "Ctenodactylidae": 1,
+       "Bathyergidae": 1,
+       "Iniidae": 1,
+       "Muridae": 2,
+       "Ziphiidae": 1,
+       "Soricidae": 1,
+       "Talpidae": 1
+      }
+     }
+    }
+   }
+  },
+  {
+   "side": 3,
+   "genes": [
+    "Tmprss11b",
+    "Tmem198b",
+    "2700097O09Rik",
+    "Dynap",
+    "Slc23a4",
+    "Tmprss11c"
+   ],
+   "sixth": 0.05340952762167607,
+   "certain": {
+    "primates": {
+     "n": 10,
+     "published": {
+      "n": 6,
+      "families": {
+       "Atelidae": 1,
+       "Hylobatidae": 2,
+       "Cebidae": 2,
+       "Lorisidae": 1
+      }
+     },
+     "rotated": {
+      "n": 5,
+      "families": {
+       "Atelidae": 1,
+       "Hylobatidae": 2,
+       "Cebidae": 2
+      }
+     }
+    },
+    "other": {
+     "n": 56,
+     "published": {
+      "n": 10,
+      "families": {
+       "Megalonychidae": 1,
+       "Heteromyidae": 2,
+       "Gliridae": 2,
+       "Elephantidae": 1,
+       "Manidae": 1,
+       "Vespertilionidae": 3
+      }
+     },
+     "rotated": {
+      "n": 0,
+      "families": {}
+     }
+    }
+   },
+   "four_recorded_losses": {
+    "primates": {
+     "n": 122,
+     "published": {
+      "n": 36,
+      "families": {
+       "Aotidae": 1,
+       "Atelidae": 5,
+       "Cebidae": 8,
+       "Pitheciidae": 12,
+       "Cercopithecidae": 1,
+       "Hylobatidae": 5,
+       "Lorisidae": 4
+      }
+     },
+     "rotated": {
+      "n": 96,
+      "families": {
+       "Cercopithecidae": 37,
+       "Atelidae": 9,
+       "Aotidae": 1,
+       "Pitheciidae": 23,
+       "Cebidae": 14,
+       "Hominidae": 7,
+       "Hylobatidae": 5
+      }
+     }
+    },
+    "other": {
+     "n": 192,
+     "published": {
+      "n": 20,
+      "families": {
+       "Megalonychidae": 2,
+       "Heteromyidae": 2,
+       "Vespertilionidae": 8,
+       "Cynocephalidae": 1,
+       "Gliridae": 3,
+       "Physeteridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 0,
+      "families": {}
+     }
+    }
+   }
+  },
+  {
+   "side": 4,
+   "genes": [
+    "Hyal6",
+    "Olfr420",
+    "Tas1r1",
+    "Olfr827",
+    "Pkd1l2",
+    "Olfr479"
+   ],
+   "sixth": 0.03888694125116863,
+   "certain": {
+    "primates": {
+     "n": 6,
+     "published": {
+      "n": 2,
+      "families": {
+       "Cebidae": 2
+      }
+     },
+     "rotated": {
+      "n": 0,
+      "families": {}
+     }
+    },
+    "other": {
+     "n": 56,
+     "published": {
+      "n": 10,
+      "families": {
+       "Megalonychidae": 1,
+       "Heteromyidae": 1,
+       "Gliridae": 2,
+       "Vespertilionidae": 4,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 11,
+      "families": {
+       "Phyllostomidae": 2,
+       "Hipposideridae": 1,
+       "Vespertilionidae": 4,
+       "Miniopteridae": 2,
+       "Noctilionidae": 1,
+       "Pteropodidae": 1
+      }
+     }
+    }
+   },
+   "four_recorded_losses": {
+    "primates": {
+     "n": 122,
+     "published": {
+      "n": 36,
+      "families": {
+       "Aotidae": 1,
+       "Atelidae": 5,
+       "Cebidae": 8,
+       "Pitheciidae": 12,
+       "Cercopithecidae": 1,
+       "Hylobatidae": 5,
+       "Lorisidae": 4
+      }
+     },
+     "rotated": {
+      "n": 0,
+      "families": {}
+     }
+    },
+    "other": {
+     "n": 192,
+     "published": {
+      "n": 20,
+      "families": {
+       "Megalonychidae": 2,
+       "Heteromyidae": 2,
+       "Vespertilionidae": 8,
+       "Cynocephalidae": 1,
+       "Gliridae": 3,
+       "Physeteridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 44,
+      "families": {
+       "Phyllostomidae": 5,
+       "Balaenopteridae": 2,
+       "Craseonycteridae": 1,
+       "Monodontidae": 2,
+       "Pteropodidae": 5,
+       "Vespertilionidae": 8,
+       "Eschrichtiidae": 1,
+       "Balaenidae": 1,
+       "Hipposideridae": 2,
+       "Iniidae": 1,
+       "Physeteridae": 1,
+       "Lipotidae": 1,
+       "Megadermatidae": 1,
+       "Ziphiidae": 1,
+       "Miniopteridae": 2,
+       "Mormoopidae": 2,
+       "Noctilionidae": 1,
+       "Delphinidae": 2,
+       "Phocoenidae": 1,
+       "Platanistidae": 1,
+       "Rhinolophidae": 1,
+       "Soricidae": 1,
+       "Molossidae": 1
+      }
+     }
+    }
+   }
+  },
+  {
+   "side": 5,
+   "genes": [
+    "Pate9",
+    "Rnf113a2",
+    "Rpl39l",
+    "Gm4847",
+    "Gm14403",
+    "2310079G19Rik"
+   ],
+   "sixth": 0.02750560702244243,
+   "certain": {
+    "primates": {
+     "n": 7,
+     "published": {
+      "n": 4,
+      "families": {
+       "Hylobatidae": 1,
+       "Cebidae": 3
+      }
+     },
+     "rotated": {
+      "n": 7,
+      "families": {
+       "Cheirogaleidae": 2,
+       "Hylobatidae": 1,
+       "Cebidae": 3,
+       "Lemuridae": 1
+      }
+     }
+    },
+    "other": {
+     "n": 39,
+     "published": {
+      "n": 5,
+      "families": {
+       "Heteromyidae": 1,
+       "Gliridae": 2,
+       "Vespertilionidae": 2
+      }
+     },
+     "rotated": {
+      "n": 23,
+      "families": {
+       "Antilocapridae": 1,
+       "Phyllostomidae": 1,
+       "Balaenopteridae": 1,
+       "Bovidae": 4,
+       "Camelidae": 3,
+       "Tayassuidae": 1,
+       "Dasypodidae": 1,
+       "Hipposideridae": 1,
+       "Miniopteridae": 2,
+       "Moschidae": 1,
+       "Vespertilionidae": 2,
+       "Noctilionidae": 1,
+       "Cervidae": 2,
+       "Molossidae": 1,
+       "Chlamyphoridae": 1
+      }
+     }
+    }
+   },
+   "four_recorded_losses": {
+    "primates": {
+     "n": 122,
+     "published": {
+      "n": 36,
+      "families": {
+       "Aotidae": 1,
+       "Atelidae": 5,
+       "Cebidae": 8,
+       "Pitheciidae": 12,
+       "Cercopithecidae": 1,
+       "Hylobatidae": 5,
+       "Lorisidae": 4
+      }
+     },
+     "rotated": {
+      "n": 80,
+      "families": {
+       "Cercopithecidae": 35,
+       "Atelidae": 5,
+       "Aotidae": 1,
+       "Cebidae": 10,
+       "Cheirogaleidae": 2,
+       "Daubentoniidae": 1,
+       "Lemuridae": 8,
+       "Hominidae": 6,
+       "Hylobatidae": 5,
+       "Lorisidae": 4,
+       "Galagidae": 1,
+       "Pitheciidae": 2
+      }
+     }
+    },
+    "other": {
+     "n": 192,
+     "published": {
+      "n": 20,
+      "families": {
+       "Megalonychidae": 2,
+       "Heteromyidae": 2,
+       "Vespertilionidae": 8,
+       "Cynocephalidae": 1,
+       "Gliridae": 3,
+       "Physeteridae": 1,
+       "Elephantidae": 1,
+       "Manidae": 2
+      }
+     },
+     "rotated": {
+      "n": 119,
+      "families": {
+       "Felidae": 7,
+       "Ursidae": 2,
+       "Ailuridae": 1,
+       "Antilocapridae": 1,
+       "Phyllostomidae": 4,
+       "Balaenopteridae": 1,
+       "Bovidae": 10,
+       "Camelidae": 4,
+       "Canidae": 5,
+       "Tayassuidae": 1,
+       "Rhinocerotidae": 3,
+       "Megalonychidae": 2,
+       "Talpidae": 2,
+       "Craseonycteridae": 1,
+       "Eupleridae": 1,
+       "Dasypodidae": 1,
+       "Monodontidae": 2,
+       "Tenrecidae": 1,
+       "Pteropodidae": 5,
+       "Cervidae": 3,
+       "Macroscelididae": 1,
+       "Mustelidae": 3,
+       "Vespertilionidae": 6,
+       "Equidae": 3,
+       "Erinaceidae": 1,
+       "Eschrichtiidae": 1,
+       "Cynocephalidae": 1,
+       "Giraffidae": 2,
+       "Herpestidae": 3,
+       "Procaviidae": 2,
+       "Hippopotamidae": 1,
+       "Hipposideridae": 1,
+       "Hyaenidae": 1,
+       "Iniidae": 1,
+       "Physeteridae": 1,
+       "Phocidae": 3,
+       "Leporidae": 1,
+       "Elephantidae": 1,
+       "Megadermatidae": 1,
+       "Manidae": 2,
+       "Ziphiidae": 1,
+       "Miniopteridae": 2,
+       "Moschidae": 1,
+       "Myocastoridae": 1,
+       "Myrmecophagidae": 1,
+       "Noctilionidae": 1,
+       "Ochotonidae": 1,
+       "Odobenidae": 1,
+       "Delphinidae": 2,
+       "Orycteropodidae": 1,
+       "Viverridae": 1,
+       "Phocoenidae": 1,
+       "Platanistidae": 1,
+       "Rhinolophidae": 1,
+       "Soricidae": 1,
+       "Suidae": 1,
+       "Molossidae": 1,
+       "Tapiridae": 1,
+       "Chlamyphoridae": 1,
+       "Tragulidae": 1,
+       "Trichechidae": 1,
+       "Tupaiidae": 2,
+       "Otariidae": 1
+      }
+     }
+    }
+   }
+  }
+ ]
+}

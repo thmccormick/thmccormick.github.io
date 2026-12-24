@@ -1,0 +1,1441 @@
+{
+  "source": {
+    "account": "https://conjectures.claude.com/data/c/273/v3/page.json",
+    "version": 3,
+    "date": "2026-12-17T16:21:44Z",
+    "sha256": "f3631461c20f962235e3642dbb94cbd1d697f89d339df56a738649821bf5cbc0",
+    "blocks": [
+      "sum",
+      "ev-coloss",
+      "ev-expression",
+      "ev-sequence"
+    ]
+  },
+  "rows": 13561,
+  "species": 314,
+  "retained": 0.2062271712957871,
+  "PCA": {
+    "5": {
+      "size": "3819064962493684722",
+      "featured": {
+        "names": [
+          "Kif28",
+          "Ofcc1",
+          "E230025N22Rik",
+          "Lrrc77",
+          "Gm32742"
+        ],
+        "score": 0.01109077618106235,
+        "losses": [
+          86,
+          87,
+          67,
+          66,
+          68
+        ],
+        "known": [
+          225,
+          228,
+          217,
+          265,
+          223
+        ],
+        "complete": 96,
+        "fourOrMore": 33
+      },
+      "featuredRank": [
+        "1763200721676437",
+        "1763209709403206"
+      ],
+      "first": {
+        "names": [
+          "Reg2",
+          "Prss30",
+          "Mcts2",
+          "Eid2b",
+          "Hus1b"
+        ],
+        "score": 0.053574756624067986,
+        "losses": [
+          135,
+          142,
+          139,
+          126,
+          180
+        ],
+        "known": [
+          288,
+          273,
+          310,
+          265,
+          294
+        ],
+        "complete": 220,
+        "fourOrMore": 103
+      },
+      "firstRank": [
+        "1",
+        "1"
+      ],
+      "next": [
+        {
+          "names": [
+            "Cutal",
+            "Slc23a4",
+            "Tmprss11b",
+            "Tmem198b",
+            "2700097O09Rik"
+          ],
+          "score": 0.05341033066211342,
+          "losses": [
+            123,
+            84,
+            104,
+            90,
+            94
+          ],
+          "known": [
+            292,
+            283,
+            301,
+            301,
+            295
+          ],
+          "complete": 235,
+          "fourOrMore": 70
+        }
+      ],
+      "nextRank": [
+        "2",
+        "2"
+      ],
+      "counts": [
+        0,
+        1,
+        1,
+        "3819064962493684720"
+      ],
+      "geneCounts": [
+        0,
+        5,
+        5,
+        13551
+      ],
+      "matchedSpecies": {
+        "primates": {
+          "observed": 15,
+          "published": 10,
+          "other": 0
+        },
+        "others": {
+          "observed": 59,
+          "published": 9,
+          "other": 41
+        }
+      }
+    },
+    "6": {
+      "size": "8628540771927398348572",
+      "featured": {
+        "names": [
+          "Kif28",
+          "Ofcc1",
+          "E230025N22Rik",
+          "Lrrc77",
+          "Gm32742",
+          "Tmem274"
+        ],
+        "score": 0.008313793998850719,
+        "losses": [
+          86,
+          87,
+          67,
+          66,
+          68,
+          42
+        ],
+        "known": [
+          225,
+          228,
+          217,
+          265,
+          223,
+          258
+        ],
+        "complete": 83,
+        "fourOrMore": 22
+      },
+      "featuredRank": [
+        "2986676539976637649",
+        "2986680789821477448"
+      ],
+      "first": {
+        "names": [
+          "Reg2",
+          "Prss30",
+          "Mcts2",
+          "Reg1",
+          "Eid2b",
+          "Hus1b"
+        ],
+        "score": 0.052850238119982317,
+        "losses": [
+          135,
+          142,
+          139,
+          144,
+          126,
+          180
+        ],
+        "known": [
+          288,
+          273,
+          310,
+          292,
+          265,
+          294
+        ],
+        "complete": 217,
+        "fourOrMore": 111
+      },
+      "firstRank": [
+        "1",
+        "1"
+      ],
+      "next": [
+        {
+          "names": [
+            "Cutal",
+            "Slc23a4",
+            "Tmprss11b",
+            "Tssk1",
+            "Tmem198b",
+            "2700097O09Rik"
+          ],
+          "score": 0.052815942366966226,
+          "losses": [
+            123,
+            84,
+            104,
+            110,
+            90,
+            94
+          ],
+          "known": [
+            292,
+            283,
+            301,
+            299,
+            301,
+            295
+          ],
+          "complete": 226,
+          "fourOrMore": 69
+        }
+      ],
+      "nextRank": [
+        "2",
+        "2"
+      ],
+      "counts": [
+        0,
+        1,
+        1,
+        "8628540771927398348570"
+      ],
+      "geneCounts": [
+        0,
+        6,
+        6,
+        13549
+      ],
+      "matchedSpecies": {
+        "primates": {
+          "observed": 7,
+          "published": 3,
+          "other": 0
+        },
+        "others": {
+          "observed": 57,
+          "published": 8,
+          "other": 42
+        }
+      }
+    }
+  },
+  "varimax": {
+    "5": {
+      "size": "3819064962493684722",
+      "featured": {
+        "names": [
+          "Kif28",
+          "Ofcc1",
+          "E230025N22Rik",
+          "Lrrc77",
+          "Gm32742"
+        ],
+        "score": 0.012572788442145693,
+        "losses": [
+          86,
+          87,
+          67,
+          66,
+          68
+        ],
+        "known": [
+          225,
+          228,
+          217,
+          265,
+          223
+        ],
+        "complete": 96,
+        "fourOrMore": 33
+      },
+      "featuredRank": [
+        "655099874186141",
+        "655116476271575"
+      ],
+      "first": {
+        "names": [
+          "Dynap",
+          "Slc23a4",
+          "Tmprss11b",
+          "Tmem198b",
+          "2700097O09Rik"
+        ],
+        "score": 0.053747274241428215,
+        "losses": [
+          107,
+          84,
+          104,
+          90,
+          94
+        ],
+        "known": [
+          288,
+          283,
+          301,
+          301,
+          295
+        ],
+        "complete": 227,
+        "fourOrMore": 71
+      },
+      "firstRank": [
+        "1",
+        "1"
+      ],
+      "next": [
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "Tmprss11b",
+            "Tmem198b",
+            "Tmprss11c"
+          ],
+          "score": 0.053409527621676084,
+          "losses": [
+            107,
+            84,
+            104,
+            90,
+            136
+          ],
+          "known": [
+            288,
+            283,
+            301,
+            301,
+            304
+          ],
+          "complete": 234,
+          "fourOrMore": 73
+        },
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "Tmprss11b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.053409527621676084,
+          "losses": [
+            107,
+            84,
+            104,
+            136,
+            94
+          ],
+          "known": [
+            288,
+            283,
+            301,
+            304,
+            295
+          ],
+          "complete": 230,
+          "fourOrMore": 75
+        },
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "Tmem198b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.053409527621676084,
+          "losses": [
+            107,
+            84,
+            90,
+            136,
+            94
+          ],
+          "known": [
+            288,
+            283,
+            301,
+            304,
+            295
+          ],
+          "complete": 230,
+          "fourOrMore": 72
+        },
+        {
+          "names": [
+            "Dynap",
+            "Tmprss11b",
+            "Tmem198b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.053409527621676084,
+          "losses": [
+            107,
+            104,
+            90,
+            136,
+            94
+          ],
+          "known": [
+            288,
+            301,
+            301,
+            304,
+            295
+          ],
+          "complete": 241,
+          "fourOrMore": 82
+        },
+        {
+          "names": [
+            "Slc23a4",
+            "Tmprss11b",
+            "Tmem198b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.053409527621676084,
+          "losses": [
+            84,
+            104,
+            90,
+            136,
+            94
+          ],
+          "known": [
+            283,
+            301,
+            301,
+            304,
+            295
+          ],
+          "complete": 239,
+          "fourOrMore": 74
+        }
+      ],
+      "nextRank": [
+        "2",
+        "6"
+      ],
+      "counts": [
+        0,
+        1,
+        1,
+        "3819064962493684720"
+      ],
+      "geneCounts": [
+        0,
+        5,
+        5,
+        13551
+      ],
+      "matchedSpecies": {
+        "primates": {
+          "observed": 12,
+          "published": 7,
+          "other": 5
+        },
+        "others": {
+          "observed": 58,
+          "published": 12,
+          "other": 0
+        }
+      }
+    },
+    "6": {
+      "size": "8628540771927398348572",
+      "featured": {
+        "names": [
+          "Kif28",
+          "Ofcc1",
+          "E230025N22Rik",
+          "Lrrc77",
+          "Gm32742",
+          "Tmem274"
+        ],
+        "score": 0.008986429036869035,
+        "losses": [
+          86,
+          87,
+          67,
+          66,
+          68,
+          42
+        ],
+        "known": [
+          225,
+          228,
+          217,
+          265,
+          223,
+          258
+        ],
+        "complete": 83,
+        "fourOrMore": 22
+      },
+      "featuredRank": [
+        "1036902504087473870",
+        "1036914635480964085"
+      ],
+      "first": {
+        "names": [
+          "Dynap",
+          "Slc23a4",
+          "Tmprss11b",
+          "Tmem198b",
+          "Tmprss11c",
+          "2700097O09Rik"
+        ],
+        "score": 0.053409527621676084,
+        "losses": [
+          107,
+          84,
+          104,
+          90,
+          136,
+          94
+        ],
+        "known": [
+          288,
+          283,
+          301,
+          301,
+          304,
+          295
+        ],
+        "complete": 221,
+        "fourOrMore": 71
+      },
+      "firstRank": [
+        "1",
+        "1"
+      ],
+      "next": [
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "1300017J02Rik",
+            "Tmprss11b",
+            "Tmem198b",
+            "Tmprss11c"
+          ],
+          "score": 0.05300317836760784,
+          "losses": [
+            107,
+            84,
+            97,
+            104,
+            90,
+            136
+          ],
+          "known": [
+            288,
+            283,
+            270,
+            301,
+            301,
+            304
+          ],
+          "complete": 204,
+          "fourOrMore": 70
+        },
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "1300017J02Rik",
+            "Tmprss11b",
+            "Tmem198b",
+            "2700097O09Rik"
+          ],
+          "score": 0.05300317836760784,
+          "losses": [
+            107,
+            84,
+            97,
+            104,
+            90,
+            94
+          ],
+          "known": [
+            288,
+            283,
+            270,
+            301,
+            301,
+            295
+          ],
+          "complete": 199,
+          "fourOrMore": 68
+        },
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "1300017J02Rik",
+            "Tmprss11b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.05300317836760784,
+          "losses": [
+            107,
+            84,
+            97,
+            104,
+            136,
+            94
+          ],
+          "known": [
+            288,
+            283,
+            270,
+            301,
+            304,
+            295
+          ],
+          "complete": 204,
+          "fourOrMore": 72
+        },
+        {
+          "names": [
+            "Dynap",
+            "Slc23a4",
+            "1300017J02Rik",
+            "Tmem198b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.05300317836760784,
+          "losses": [
+            107,
+            84,
+            97,
+            90,
+            136,
+            94
+          ],
+          "known": [
+            288,
+            283,
+            270,
+            301,
+            304,
+            295
+          ],
+          "complete": 203,
+          "fourOrMore": 69
+        },
+        {
+          "names": [
+            "Dynap",
+            "1300017J02Rik",
+            "Tmprss11b",
+            "Tmem198b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.05300317836760784,
+          "losses": [
+            107,
+            97,
+            104,
+            90,
+            136,
+            94
+          ],
+          "known": [
+            288,
+            270,
+            301,
+            301,
+            304,
+            295
+          ],
+          "complete": 211,
+          "fourOrMore": 77
+        },
+        {
+          "names": [
+            "Slc23a4",
+            "1300017J02Rik",
+            "Tmprss11b",
+            "Tmem198b",
+            "Tmprss11c",
+            "2700097O09Rik"
+          ],
+          "score": 0.05300317836760784,
+          "losses": [
+            84,
+            97,
+            104,
+            90,
+            136,
+            94
+          ],
+          "known": [
+            283,
+            270,
+            301,
+            301,
+            304,
+            295
+          ],
+          "complete": 210,
+          "fourOrMore": 70
+        }
+      ],
+      "nextRank": [
+        "2",
+        "7"
+      ],
+      "counts": [
+        0,
+        1,
+        1,
+        "8628540771927398348570"
+      ],
+      "geneCounts": [
+        0,
+        6,
+        6,
+        13549
+      ],
+      "matchedSpecies": {
+        "primates": {
+          "observed": 10,
+          "published": 6,
+          "other": 5
+        },
+        "others": {
+          "observed": 56,
+          "published": 10,
+          "other": 0
+        }
+      }
+    }
+  },
+  "direct": {
+    "groups": [
+      {
+        "names": [
+          "Bad",
+          "Cks1b",
+          "Dpm3",
+          "Bola2",
+          "Naa38",
+          "1110065P20Rik"
+        ],
+        "minCosine": 0.9998945812661568,
+        "medianCosine": 0.9999478019941751,
+        "observed": 298,
+        "fourOrMore": 2,
+        "rank": [
+          1,
+          1
+        ]
+      },
+      {
+        "names": [
+          "Gm21293",
+          "Gm21312",
+          "Gm20765",
+          "Gm6763",
+          "Gm21304",
+          "Gm8764"
+        ],
+        "minCosine": 0.9998825550156307,
+        "medianCosine": 0.9999417257906545,
+        "observed": 261,
+        "fourOrMore": 257,
+        "rank": [
+          2,
+          2
+        ]
+      },
+      {
+        "names": [
+          "Hoxb6",
+          "Hoxd12",
+          "Lratd1",
+          "Otp",
+          "Adm",
+          "Gm30191"
+        ],
+        "minCosine": 0.9998166398973226,
+        "medianCosine": 0.9998821353757387,
+        "observed": 288,
+        "fourOrMore": 2,
+        "rank": [
+          3,
+          3
+        ]
+      },
+      {
+        "names": [
+          "Rbm8a2",
+          "ENSMUSG00000083820",
+          "ENSMUSG00000111661",
+          "XM_030252076",
+          "XM_036158273",
+          "XM_036161357"
+        ],
+        "minCosine": 0.9997689519028369,
+        "medianCosine": 0.9998494332227874,
+        "observed": 282,
+        "fourOrMore": 280,
+        "rank": [
+          4,
+          4
+        ]
+      },
+      {
+        "names": [
+          "Ilf2",
+          "Chtop",
+          "Snapin",
+          "S100a13",
+          "Gatad2b",
+          "S100a1"
+        ],
+        "minCosine": 0.9997331972118183,
+        "medianCosine": 0.999839269353977,
+        "observed": 276,
+        "fourOrMore": 2,
+        "rank": [
+          5,
+          5
+        ]
+      },
+      {
+        "names": [
+          "Plcd1",
+          "Galk1",
+          "Peli3",
+          "Socs3",
+          "Nol4l",
+          "B3gat3"
+        ],
+        "minCosine": 0.9997315408714332,
+        "medianCosine": 0.9997923489501028,
+        "observed": 269,
+        "fourOrMore": 2,
+        "rank": [
+          6,
+          6
+        ]
+      },
+      {
+        "names": [
+          "Tsr3",
+          "Lman2",
+          "Phospho1",
+          "Ccnf",
+          "ENSMUSG00000089739",
+          "Tmem189"
+        ],
+        "minCosine": 0.9997136935343266,
+        "medianCosine": 0.9997867460605989,
+        "observed": 266,
+        "fourOrMore": 2,
+        "rank": [
+          7,
+          7
+        ]
+      },
+      {
+        "names": [
+          "Tmub1",
+          "Fosl2",
+          "Sfrp1",
+          "Acd",
+          "Sarm1",
+          "B9d2"
+        ],
+        "minCosine": 0.9997070221887749,
+        "medianCosine": 0.9997909567659776,
+        "observed": 269,
+        "fourOrMore": 2,
+        "rank": [
+          8,
+          8
+        ]
+      },
+      {
+        "names": [
+          "Tchp",
+          "Elp5",
+          "Nfatc2",
+          "Spsb1",
+          "Cldn4",
+          "Phf13"
+        ],
+        "minCosine": 0.9996907824538208,
+        "medianCosine": 0.999729727700383,
+        "observed": 258,
+        "fourOrMore": 2,
+        "rank": [
+          9,
+          9
+        ]
+      },
+      {
+        "names": [
+          "ENSMUSG00000093990",
+          "ENSMUSG00000094238",
+          "ENSMUSG00000095017",
+          "ENSMUSG00000095499",
+          "ENSMUSG00000096437",
+          "XM_036162173"
+        ],
+        "minCosine": 0.9995600312719398,
+        "medianCosine": 0.9998506188647021,
+        "observed": 217,
+        "fourOrMore": 210,
+        "rank": [
+          10,
+          10
+        ]
+      },
+      {
+        "names": [
+          "Nr5a1",
+          "Ppp1r14c",
+          "Zmiz2",
+          "Vstm2a",
+          "Lrrtm1",
+          "2310009B15Rik"
+        ],
+        "minCosine": 0.999534550873404,
+        "medianCosine": 0.9997133613237577,
+        "observed": 248,
+        "fourOrMore": 2,
+        "rank": [
+          11,
+          11
+        ]
+      },
+      {
+        "names": [
+          "Uck2",
+          "Crabp1",
+          "Spry1",
+          "Wdr61",
+          "Fgfr1op",
+          "Rnaset2a"
+        ],
+        "minCosine": 0.9995321525259127,
+        "medianCosine": 0.999679931536927,
+        "observed": 250,
+        "fourOrMore": 2,
+        "rank": [
+          12,
+          12
+        ]
+      },
+      {
+        "names": [
+          "1810013L24Rik",
+          "Tpcn1",
+          "Tent4b",
+          "Adgrg3",
+          "Fam78b",
+          "Rps7"
+        ],
+        "minCosine": 0.9993903128813038,
+        "medianCosine": 0.9995957585876734,
+        "observed": 229,
+        "fourOrMore": 2,
+        "rank": [
+          13,
+          13
+        ]
+      },
+      {
+        "names": [
+          "Homer3",
+          "Fsd1",
+          "Kif1c",
+          "Tgfb1i1",
+          "Ccdc106",
+          "Plaat3"
+        ],
+        "minCosine": 0.9993858558288174,
+        "medianCosine": 0.9996271015560787,
+        "observed": 227,
+        "fourOrMore": 2,
+        "rank": [
+          14,
+          14
+        ]
+      },
+      {
+        "names": [
+          "Pemt",
+          "Flii",
+          "Myo9b",
+          "Twf2",
+          "Wnt6",
+          "Ptp4a3"
+        ],
+        "minCosine": 0.9993825501380953,
+        "medianCosine": 0.9996010752985006,
+        "observed": 229,
+        "fourOrMore": 2,
+        "rank": [
+          15,
+          15
+        ]
+      },
+      {
+        "names": [
+          "Flt4",
+          "Adam15",
+          "Rnf19b",
+          "Dbn1",
+          "Cog7",
+          "Lrch4"
+        ],
+        "minCosine": 0.999362111784338,
+        "medianCosine": 0.9996777321513175,
+        "observed": 233,
+        "fourOrMore": 2,
+        "rank": [
+          16,
+          16
+        ]
+      },
+      {
+        "names": [
+          "Fkbp10",
+          "Mmp23",
+          "Cdk11b",
+          "Nadk",
+          "Gnb2",
+          "B4gat1"
+        ],
+        "minCosine": 0.9992945267289588,
+        "medianCosine": 0.9994700420487233,
+        "observed": 246,
+        "fourOrMore": 3,
+        "rank": [
+          17,
+          17
+        ]
+      },
+      {
+        "names": [
+          "Slc39a13",
+          "Chaf1a",
+          "Ehmt2",
+          "Fam234a",
+          "Ercc2",
+          "Bcat2"
+        ],
+        "minCosine": 0.9991637012656884,
+        "medianCosine": 0.9994789620519174,
+        "observed": 211,
+        "fourOrMore": 2,
+        "rank": [
+          18,
+          18
+        ]
+      },
+      {
+        "names": [
+          "Ifrd2",
+          "Npas3",
+          "Asic4",
+          "Jmjd4",
+          "Isl1",
+          "Sema3b"
+        ],
+        "minCosine": 0.9991372810448833,
+        "medianCosine": 0.9995663790614467,
+        "observed": 231,
+        "fourOrMore": 2,
+        "rank": [
+          19,
+          19
+        ]
+      },
+      {
+        "names": [
+          "Tcirg1",
+          "Tedc2",
+          "Plcb3",
+          "Tbc1d24",
+          "Unc93b1",
+          "Tfap2e"
+        ],
+        "minCosine": 0.99909413614971,
+        "medianCosine": 0.9994421392263488,
+        "observed": 232,
+        "fourOrMore": 3,
+        "rank": [
+          20,
+          20
+        ]
+      },
+      {
+        "names": [
+          "Vps9d1",
+          "Pnpla6",
+          "Pald1",
+          "Podn",
+          "Igsf9b",
+          "Zfp653"
+        ],
+        "minCosine": 0.9990805237794175,
+        "medianCosine": 0.9994592360032113,
+        "observed": 234,
+        "fourOrMore": 3,
+        "rank": [
+          21,
+          21
+        ]
+      },
+      {
+        "names": [
+          "Gm8334",
+          "ENSMUSG00000121937",
+          "ENSMUSG00000121938",
+          "ENSMUSG00000121939",
+          "ENSMUSG00000121940",
+          "ENSMUSG00000121947"
+        ],
+        "minCosine": 0.9988268262866786,
+        "medianCosine": 0.9992490808103112,
+        "observed": 222,
+        "fourOrMore": 218,
+        "rank": [
+          22,
+          22
+        ]
+      },
+      {
+        "names": [
+          "Map3k11",
+          "Pias4",
+          "Rhbdf1",
+          "Ulk1",
+          "Fcsk",
+          "Arhgap33"
+        ],
+        "minCosine": 0.9986422516047829,
+        "medianCosine": 0.9991423631289503,
+        "observed": 200,
+        "fourOrMore": 3,
+        "rank": [
+          23,
+          23
+        ]
+      },
+      {
+        "names": [
+          "Elobl",
+          "Usp17lb",
+          "Gm4907",
+          "Peg12",
+          "4933415F23Rik",
+          "Prps1l3"
+        ],
+        "minCosine": 0.9928433507153691,
+        "medianCosine": 0.997609048986712,
+        "observed": 143,
+        "fourOrMore": 138,
+        "rank": [
+          24,
+          24
+        ]
+      },
+      {
+        "names": [
+          "Zfp534",
+          "Zfp600",
+          "Zfp984",
+          "Zfp978",
+          "Zfp989",
+          "Gm49359"
+        ],
+        "minCosine": 0.9828494597006868,
+        "medianCosine": 0.9952191349150782,
+        "observed": 149,
+        "fourOrMore": 132,
+        "rank": [
+          25,
+          25
+        ]
+      },
+      {
+        "names": [
+          "Pigyl",
+          "Rbmxl1",
+          "Morc2b",
+          "Zfp763",
+          "Syna",
+          "ENSMUSG00000122227"
+        ],
+        "minCosine": 0.9801488854415336,
+        "medianCosine": 0.9933675482895808,
+        "observed": 178,
+        "fourOrMore": 159,
+        "rank": [
+          26,
+          26
+        ]
+      },
+      {
+        "names": [
+          "C8g",
+          "C9",
+          "C6",
+          "C8b",
+          "C8a",
+          "C7"
+        ],
+        "minCosine": 0.8300203515525351,
+        "medianCosine": 0.877246543297667,
+        "observed": 232,
+        "fourOrMore": 7,
+        "rank": [
+          27,
+          27
+        ]
+      },
+      {
+        "names": [
+          "Ces2g",
+          "Ces2e",
+          "Ces2b",
+          "Ces2a",
+          "Ces2c",
+          "Ces2h"
+        ],
+        "minCosine": 0.7481502498490952,
+        "medianCosine": 0.7791084517516552,
+        "observed": 107,
+        "fourOrMore": 28,
+        "rank": [
+          28,
+          28
+        ]
+      },
+      {
+        "names": [
+          "Ecel1",
+          "Chrnd",
+          "Chrng",
+          "Atg16l1",
+          "Sag",
+          "Dgkd"
+        ],
+        "minCosine": 0.7458918785220667,
+        "medianCosine": 0.866816418624044,
+        "observed": 249,
+        "fourOrMore": 3,
+        "rank": [
+          29,
+          29
+        ]
+      },
+      {
+        "names": [
+          "Spin2f",
+          "Gm21637",
+          "Spin2e",
+          "ENSMUSG00000114725",
+          "ENSMUSG00000114897",
+          "ENSMUSG00000121958"
+        ],
+        "minCosine": 0.6577292020873267,
+        "medianCosine": 0.8362253907730794,
+        "observed": 263,
+        "fourOrMore": 29,
+        "rank": [
+          30,
+          30
+        ]
+      },
+      {
+        "names": [
+          "Clec4b1",
+          "Clec4a2",
+          "Clec4a3",
+          "Clec4a1",
+          "Clec4a4",
+          "Clec4b2"
+        ],
+        "minCosine": 0.6099250766567664,
+        "medianCosine": 0.677932591654759,
+        "observed": 124,
+        "fourOrMore": 25,
+        "rank": [
+          31,
+          31
+        ]
+      },
+      {
+        "names": [
+          "Ctsq",
+          "Cts7",
+          "Ctsj",
+          "Ctsr",
+          "Cts8",
+          "Ctsm"
+        ],
+        "minCosine": 0.5558854827941315,
+        "medianCosine": 0.6461256709981239,
+        "observed": 236,
+        "fourOrMore": 39,
+        "rank": [
+          32,
+          32
+        ]
+      },
+      {
+        "names": [
+          "E230025N22Rik",
+          "Ofcc1",
+          "Kif28",
+          "Lrrc77",
+          "Gm9195",
+          "Gm32742"
+        ],
+        "minCosine": 0.5302704727114697,
+        "medianCosine": 0.6485955038518607,
+        "observed": 84,
+        "fourOrMore": 25,
+        "rank": [
+          33,
+          33
+        ]
+      },
+      {
+        "names": [
+          "Skint2",
+          "Skint7",
+          "Skint4",
+          "Skint11",
+          "Skint8",
+          "Skint1"
+        ],
+        "minCosine": 0.5273586513682492,
+        "medianCosine": 0.651013138377627,
+        "observed": 123,
+        "fourOrMore": 70,
+        "rank": [
+          34,
+          34
+        ]
+      },
+      {
+        "names": [
+          "Ssx9",
+          "Ssxb10",
+          "Ssxb5",
+          "Gm5751",
+          "Gm6592",
+          "Ssxb1"
+        ],
+        "minCosine": 0.4898167788442041,
+        "medianCosine": 0.6440318492725463,
+        "observed": 34,
+        "fourOrMore": 12,
+        "rank": [
+          35,
+          35
+        ]
+      }
+    ],
+    "featured": {
+      "names": [
+        "Kif28",
+        "Ofcc1",
+        "E230025N22Rik",
+        "Lrrc77",
+        "Gm32742",
+        "Tmem274"
+      ],
+      "minCosine": 0.313910236366352,
+      "medianCosine": 0.6340239230655077,
+      "observed": 83,
+      "fourOrMore": 22
+    },
+    "fiveInGroup": {
+      "names": [
+        "E230025N22Rik",
+        "Ofcc1",
+        "Kif28",
+        "Lrrc77",
+        "Gm9195",
+        "Gm32742"
+      ],
+      "minCosine": 0.5302704727114697,
+      "medianCosine": 0.6485955038518607,
+      "observed": 84,
+      "fourOrMore": 25,
+      "rank": [
+        33,
+        33
+      ]
+    },
+    "sixInGroup": false
+  },
+  "neighborhoods": {
+    "all": 20,
+    "projection2": 0,
+    "projection3": 0,
+    "projection5": 0,
+    "projection10": 12,
+    "family": 20,
+    "nonprimates": 20,
+    "uncertain_retained": 18
+  }
+}

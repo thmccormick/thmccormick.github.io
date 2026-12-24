@@ -1,0 +1,4095 @@
+[
+ {
+  "species": "Acinonyx jubatus",
+  "taxid": "32536",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Acinonyx_jubatus"
+  ],
+  "assembly": "Acinonyx_jubatus__cheetah__HLaciJub3__GCF_027475565.1",
+  "accession": "GCF_027475565.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Acinonyx_jubatus__cheetah__HLaciJub3__GCF_027475565.1/loss_summary.tsv",
+  "sha256_last_660000": "464ee3698e9a0028a2c36984ebe9f19e7aabb06af2275af41df420a0404915dc"
+ },
+ {
+  "species": "Acomys cahirinus",
+  "taxid": "10068",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Acomys_cahirinus"
+  ],
+  "assembly": "Acomys_cahirinus__Egyptian_spiny_mouse__HLacoCah2",
+  "accession": "https://zenodo.org/record/7761277#.ZEKxiRVBwsw",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Acomys_cahirinus__Egyptian_spiny_mouse__HLacoCah2/loss_summary.tsv",
+  "sha256_last_660000": "8cd329be8f2eabb9ec26bc36cfddaeba95412adcc93c8cd72cdd9580634780cf"
+ },
+ {
+  "species": "Ailuropoda melanoleuca",
+  "taxid": "9646",
+  "family": "Ursidae",
+  "primate": 0,
+  "tips": [
+   "Ailuropoda_melanoleuca"
+  ],
+  "assembly": "Ailuropoda_melanoleuca__giant_panda__HLailMel3__GCA_029963865.1",
+  "accession": "GCA_029963865.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ailuropoda_melanoleuca__giant_panda__HLailMel3__GCA_029963865.1/loss_summary.tsv",
+  "sha256_last_660000": "940429b90dde9be71d7583dbd745db1da261884c94b9cb66e0bac23262cfd2e5"
+ },
+ {
+  "species": "Ailurus fulgens",
+  "taxid": "9649",
+  "family": "Ailuridae",
+  "primate": 0,
+  "tips": [
+   "Ailurus_fulgens"
+  ],
+  "assembly": "Ailurus_fulgens__lesser_panda__HLailFul2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ailurus_fulgens__lesser_panda__HLailFul2/loss_summary.tsv",
+  "sha256_last_660000": "50d70e0033bac18b5703b28322a9587fc73f6895a8139225aa625e0d00700594"
+ },
+ {
+  "species": "Allenopithecus nigroviridis",
+  "taxid": "54135",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Allenopithecus_nigroviridis"
+  ],
+  "assembly": "Allenopithecus_nigroviridis__Allens_swamp_monkey__HLallNig1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Allenopithecus_nigroviridis__Allens_swamp_monkey__HLallNig1/loss_summary.tsv",
+  "sha256_last_660000": "7279d727d004e1e52aa797793286d211d59495c44b431da37dceaf69abf9820c"
+ },
+ {
+  "species": "Alouatta caraya",
+  "taxid": "9502",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Alouatta_caraya"
+  ],
+  "assembly": "Alouatta_caraya__Black_howler_monkey__HLaloCara1__GCA_963575295.1",
+  "accession": "GCA_963575295.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Alouatta_caraya__Black_howler_monkey__HLaloCara1__GCA_963575295.1/loss_summary.tsv",
+  "sha256_last_660000": "4a58eea48cb128bdce7bec1c671c1be0db908fdb8a6c775d31d586f6b755edce"
+ },
+ {
+  "species": "Alouatta discolor",
+  "taxid": "2905217",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Alouatta_discolor"
+  ],
+  "assembly": "Alouatta_discolor__Spixs_red-handed_howler__HLaloDisc1__GCA_059577455.1",
+  "accession": "GCA_059577455.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Alouatta_discolor__Spixs_red-handed_howler__HLaloDisc1__GCA_059577455.1/loss_summary.tsv",
+  "sha256_last_660000": "959c0d8f03e3e48d938c87ef9a0bd670ac5b695bb5affeab95cf58718edf2b1c"
+ },
+ {
+  "species": "Alouatta macconnelli",
+  "taxid": "198115",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Alouatta_macconnelli"
+  ],
+  "assembly": "Alouatta_macconnelli__red_howler_monkey__HLaloCar1",
+  "accession": "https://ngdc.cncb.ac.cn/gwh/Assembly/130756/show; Ningyawen Liu",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Alouatta_macconnelli__red_howler_monkey__HLaloCar1/loss_summary.tsv",
+  "sha256_last_660000": "b8769612ce843b10615b3c55814085c17ae5300457bb91826d317e9b5e1f9d9a"
+ },
+ {
+  "species": "Alouatta palliata",
+  "taxid": "30589",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Alouatta_palliata"
+  ],
+  "assembly": "Alouatta_palliata__mantled_howler_monkey__HLaloPal1__GCA_004027835.1",
+  "accession": "GCA_004027835.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Alouatta_palliata__mantled_howler_monkey__HLaloPal1__GCA_004027835.1/loss_summary.tsv",
+  "sha256_last_660000": "9e44cc4110061c1c6fbfed5faa7fc4516bf0e6d905f72a8d40d6b25338bcaf96"
+ },
+ {
+  "species": "Ammotragus lervia",
+  "taxid": "9899",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Ammotragus_lervia"
+  ],
+  "assembly": "Ammotragus_lervia__aoudad__HLammLer1__GCA_002201775.1",
+  "accession": "GCA_002201775.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ammotragus_lervia__aoudad__HLammLer1__GCA_002201775.1/loss_summary.tsv",
+  "sha256_last_660000": "76bba1bcc461787d15eb58cca4ebde6da729bd6b9b5984b0f6ca87a478fe7995"
+ },
+ {
+  "species": "Anoura caudifer",
+  "taxid": "27642",
+  "family": "Phyllostomidae",
+  "primate": 0,
+  "tips": [
+   "Anoura_caudifer"
+  ],
+  "assembly": "Anoura_caudifer__tailed_tailless_bat__HLanoCau1__GCA_004027475.1",
+  "accession": "GCA_004027475.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Anoura_caudifer__tailed_tailless_bat__HLanoCau1__GCA_004027475.1/loss_summary.tsv",
+  "sha256_last_660000": "3093f3a9b56062d461517bbfdbfc5dcd7bb3b813c0d768061ea20373fee45c5b"
+ },
+ {
+  "species": "Antilocapra americana",
+  "taxid": "9891",
+  "family": "Antilocapridae",
+  "primate": 0,
+  "tips": [
+   "Antilocapra_americana"
+  ],
+  "assembly": "Antilocapra_americana__Pronghorn__HLantAmer2__GCA_051176615.2",
+  "accession": "GCA_051176615.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Antilocapra_americana__Pronghorn__HLantAmer2__GCA_051176615.2/loss_summary.tsv",
+  "sha256_last_660000": "5fe1c234341c7f0fbae343a6f692e013ec7edbe3c87ebd7142871fd318c92260"
+ },
+ {
+  "species": "Aotus nancymaae",
+  "taxid": "37293",
+  "family": "Aotidae",
+  "primate": 1,
+  "tips": [
+   "Aotus_nancymaae"
+  ],
+  "assembly": "Aotus_nancymaae__Mas_night_monkey__aotNan1__GCF_000952055.2",
+  "accession": "GCF_000952055.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Aotus_nancymaae__Mas_night_monkey__aotNan1__GCF_000952055.2/loss_summary.tsv",
+  "sha256_last_660000": "2607ca87d9eec0c691606f13d7f69e908ca1db8fa7f265b50925529050ff7f63"
+ },
+ {
+  "species": "Aplodontia rufa",
+  "taxid": "51342",
+  "family": "Aplodontiidae",
+  "primate": 0,
+  "tips": [
+   "Aplodontia_rufa"
+  ],
+  "assembly": "Aplodontia_rufa__mountain_beaver__HLaplRuf1__GCA_004027875.1",
+  "accession": "GCA_004027875.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Aplodontia_rufa__mountain_beaver__HLaplRuf1__GCA_004027875.1/loss_summary.tsv",
+  "sha256_last_660000": "92117c9d4ce9035401029ba80c1d995fcc56fb7207670b43083953a15d36a736"
+ },
+ {
+  "species": "Artibeus jamaicensis",
+  "taxid": "9417",
+  "family": "Phyllostomidae",
+  "primate": 0,
+  "tips": [
+   "Artibeus_jamaicensis"
+  ],
+  "assembly": "Artibeus_jamaicensis__Jamaican_fruit-eating_bat__HLartJama6__GCA_057930005.1",
+  "accession": "GCA_057930005.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Artibeus_jamaicensis__Jamaican_fruit-eating_bat__HLartJama6__GCA_057930005.1/loss_summary.tsv",
+  "sha256_last_660000": "d32450528f57e662213d436cbdcf72d73b6241c4808bc1d1ee11393e88668247"
+ },
+ {
+  "species": "Ateles belzebuth",
+  "taxid": "9507",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Ateles_belzebuth"
+  ],
+  "assembly": "Ateles_belzebuth__White-bellied_spider_monkey__HLateBelz2__GCA_057808415.1",
+  "accession": "GCA_057808415.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ateles_belzebuth__White-bellied_spider_monkey__HLateBelz2__GCA_057808415.1/loss_summary.tsv",
+  "sha256_last_660000": "d155b65cbe3a3e718a44a96fa2bfe65a5cb47182c7a09f4a101e809440cc00f0"
+ },
+ {
+  "species": "Ateles chamek",
+  "taxid": "118643",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Ateles_chamek"
+  ],
+  "assembly": "Ateles_chamek__Black_spider_monkey__HLateCha1__GCA_963574935.1",
+  "accession": "GCA_963574935.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ateles_chamek__Black_spider_monkey__HLateCha1__GCA_963574935.1/loss_summary.tsv",
+  "sha256_last_660000": "62c0ecb21dbb8970f8aee07dfbc9fdb661c3a41d1574d9f507d60a0d1f3abcd6"
+ },
+ {
+  "species": "Ateles geoffroyi",
+  "taxid": "9509",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Ateles_geoffroyi_b",
+   "Ateles_geoffroyi_a"
+  ],
+  "assembly": "Ateles_geoffroyi__black-handed_spider_monkey__HLateGeo2__GCA_023783555.1",
+  "accession": "GCA_023783555.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ateles_geoffroyi__black-handed_spider_monkey__HLateGeo2__GCA_023783555.1/loss_summary.tsv",
+  "sha256_last_660000": "ab487cd67629dca849b9ac32fb4787e0312ffd030c44ad5828b62ab8888ae4da"
+ },
+ {
+  "species": "Ateles marginatus",
+  "taxid": "1529884",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Ateles_marginatus"
+  ],
+  "assembly": "Ateles_marginatus__White-cheeked_spider_monkey__HLateMar1__GCA_963573555.1",
+  "accession": "GCA_963573555.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ateles_marginatus__White-cheeked_spider_monkey__HLateMar1__GCA_963573555.1/loss_summary.tsv",
+  "sha256_last_660000": "93b1abd37f25a135be48e9d33334e7f74a1375f9eb63c33e1e82c4187557a1bf"
+ },
+ {
+  "species": "Ateles paniscus",
+  "taxid": "9510",
+  "family": "Atelidae",
+  "primate": 1,
+  "tips": [
+   "Ateles_paniscus"
+  ],
+  "assembly": "Ateles_paniscus__Red-faced_black_spider_monkey__HLatePan1__GCA_963573985.1",
+  "accession": "GCA_963573985.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ateles_paniscus__Red-faced_black_spider_monkey__HLatePan1__GCA_963573985.1/loss_summary.tsv",
+  "sha256_last_660000": "e48ae2a93bd95ba7f90d2fdcfc38a708f0250fcf821c481944b7d92ab7b867a6"
+ },
+ {
+  "species": "Balaenoptera acutorostrata",
+  "taxid": "9767",
+  "family": "Balaenopteridae",
+  "primate": 0,
+  "tips": [
+   "Balaenoptera_acutorostrata"
+  ],
+  "assembly": "Balaenoptera_acutorostrata__minke_whale__HLbalAcu2__GCA_949987535.1",
+  "accession": "GCA_949987535.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Balaenoptera_acutorostrata__minke_whale__HLbalAcu2__GCA_949987535.1/loss_summary.tsv",
+  "sha256_last_660000": "d47521f11351c5de3ad1cf3e6ff83fb41580b01b400aa344ae0ddbb5a3cbf243"
+ },
+ {
+  "species": "Balaenoptera bonaerensis",
+  "taxid": "33556",
+  "family": "Balaenopteridae",
+  "primate": 0,
+  "tips": [
+   "Balaenoptera_bonaerensis"
+  ],
+  "assembly": "Balaenoptera_bonaerensis__Antarctic_minke_whale__HLbalBon1__GCA_000978805.1",
+  "accession": "GCA_000978805.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Balaenoptera_bonaerensis__Antarctic_minke_whale__HLbalBon1__GCA_000978805.1/loss_summary.tsv",
+  "sha256_last_660000": "e46e2c482d41ab911b012debe9818197e8f1ce463c218383597786d4d4cbd3f4"
+ },
+ {
+  "species": "Beatragus hunteri",
+  "taxid": "59527",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Beatragus_hunteri"
+  ],
+  "assembly": "Beatragus_hunteri__Hirola__HLbeaHun1__GCA_004027495.1",
+  "accession": "GCA_004027495.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Beatragus_hunteri__Hirola__HLbeaHun1__GCA_004027495.1/loss_summary.tsv",
+  "sha256_last_660000": "d23f17a4063df57f9546e6c4b6d7274043aee9521359796208c7a41fe51544a5"
+ },
+ {
+  "species": "Bison bison bison",
+  "taxid": "43346",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Bison_bison"
+  ],
+  "assembly": "Bison_bison_bison__American_bison__HLbisBisBis2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Bison_bison_bison__American_bison__HLbisBisBis2/loss_summary.tsv",
+  "sha256_last_660000": "e403f3e3919e763f99b87fdbb59619d49e879c28d3fc1990c92b83c1de98eb53"
+ },
+ {
+  "species": "Bos indicus",
+  "taxid": "9915",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Bos_indicus"
+  ],
+  "assembly": "Bos_indicus__Zebu_cattle__HLbosIndi3__GCF_029378745.1",
+  "accession": "GCF_029378745.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Bos_indicus__Zebu_cattle__HLbosIndi3__GCF_029378745.1/loss_summary.tsv",
+  "sha256_last_660000": "31a221825f058d52e74f2be6f9dbdeee5c3a673c6d3fee970c40b0756928f1d9"
+ },
+ {
+  "species": "Bos mutus",
+  "taxid": "72004",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Bos_mutus"
+  ],
+  "assembly": "Bos_mutus__wild_yak__HLbosMut2__GCA_007646595.3",
+  "accession": "GCA_007646595.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Bos_mutus__wild_yak__HLbosMut2__GCA_007646595.3/loss_summary.tsv",
+  "sha256_last_660000": "bae758ffaa318afc72eb98465077ca7234dd8fc48690dad7d95ab91e24069fcc"
+ },
+ {
+  "species": "Bos taurus",
+  "taxid": "9913",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Bos_taurus"
+  ],
+  "assembly": "Bos_taurus__cattle__HLbosTau10__GCF_002263795.3",
+  "accession": "GCF_002263795.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Bos_taurus__cattle__HLbosTau10__GCF_002263795.3/loss_summary.tsv",
+  "sha256_last_660000": "e3b2ba5b7ae11bca069107a60a01f39c32043a1fe43e1c74a404099f41da9be7"
+ },
+ {
+  "species": "Bramus lutescens",
+  "taxid": "39086",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Ellobius_lutescens"
+  ],
+  "assembly": "Bramus_lutescens__Transcaucasian_mole_vole__HLellLut1__GCA_001685075.1",
+  "accession": "GCA_001685075.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Bramus_lutescens__Transcaucasian_mole_vole__HLellLut1__GCA_001685075.1/loss_summary.tsv",
+  "sha256_last_660000": "d33740f0ab15e94674be87c797d102c168ed72cbec6b910fb1120b3d14043e03"
+ },
+ {
+  "species": "Bubalus bubalis",
+  "taxid": "89462",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Bubalus_bubalis"
+  ],
+  "assembly": "Bubalus_bubalis__water_buffalo__HLbubBub2__GCA_003121395.1",
+  "accession": "GCA_003121395.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Bubalus_bubalis__water_buffalo__HLbubBub2__GCA_003121395.1/loss_summary.tsv",
+  "sha256_last_660000": "9eb3e8ea9b59c5f8465a7eea44f395e2c6c3c6424c93f14c83fdf3c2f7852830"
+ },
+ {
+  "species": "Cacajao ayresi",
+  "taxid": "535896",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cacajao_ayresi"
+  ],
+  "assembly": "Cacajao_ayresi__Primates__HLcacAyr1__GCA_963573425.1",
+  "accession": "GCA_963573425.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cacajao_ayresi__Primates__HLcacAyr1__GCA_963573425.1/loss_summary.tsv",
+  "sha256_last_660000": "bed28a2ac8dd7b96669c742fe3bce608ab8d9dfc0f9e5a83ce46f6b1f9584a0a"
+ },
+ {
+  "species": "Cacajao calvus",
+  "taxid": "30596",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cacajao_calvus"
+  ],
+  "assembly": "Cacajao_calvus__Bald_Uacari__HLcacCal1__GCA_963573955.1",
+  "accession": "GCA_963573955.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cacajao_calvus__Bald_Uacari__HLcacCal1__GCA_963573955.1/loss_summary.tsv",
+  "sha256_last_660000": "4f7fe5a4e178060a0f340cd7adb4785cee6a27e43d0e573001533a4414b729a6"
+ },
+ {
+  "species": "Cacajao hosomi",
+  "taxid": "535897",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cacajao_hosomi"
+  ],
+  "assembly": "Cacajao_hosomi__Primates__HLcacHos1__GCA_963573795.1",
+  "accession": "GCA_963573795.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cacajao_hosomi__Primates__HLcacHos1__GCA_963573795.1/loss_summary.tsv",
+  "sha256_last_660000": "83d559b18e797359f8160edb4fdfccc99a36aae5500f281d6e1f7c8d7dfefab8"
+ },
+ {
+  "species": "Cacajao melanocephalus",
+  "taxid": "70825",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cacajao_melanocephalus"
+  ],
+  "assembly": "Cacajao_melanocephalus__Black-headed_Uacari__HLcacMel1__GCA_963573385.1",
+  "accession": "GCA_963573385.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cacajao_melanocephalus__Black-headed_Uacari__HLcacMel1__GCA_963573385.1/loss_summary.tsv",
+  "sha256_last_660000": "e0aba8cc4aa67bbe49afa281fa8d4b88e59f1f96e7e247535864dbc9a361cfce"
+ },
+ {
+  "species": "Callimico goeldii",
+  "taxid": "9495",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Callimico_goeldii"
+  ],
+  "assembly": "Callimico_goeldii__Goeldis_marmoset__HLcalGoe1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Callimico_goeldii__Goeldis_marmoset__HLcalGoe1/loss_summary.tsv",
+  "sha256_last_660000": "bde449303ec77faf78bd6063fa3ddef36b3dd007c2a567ce162ae7969b0af710"
+ },
+ {
+  "species": "Callithrix jacchus",
+  "taxid": "9483",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Callithrix_jacchus"
+  ],
+  "assembly": "Callithrix_jacchus__White-tufted-ear_marmoset__HLcalJacc6__GCA_049354715.1",
+  "accession": "GCA_049354715.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Callithrix_jacchus__White-tufted-ear_marmoset__HLcalJacc6__GCA_049354715.1/loss_summary.tsv",
+  "sha256_last_660000": "cfeedca4bf6979b807ee28950d1f89013f155ec767db954106f64da713b14d15"
+ },
+ {
+  "species": "Camelus bactrianus",
+  "taxid": "9837",
+  "family": "Camelidae",
+  "primate": 0,
+  "tips": [
+   "Camelus_bactrianus"
+  ],
+  "assembly": "Camelus_bactrianus__Bactrian_camel__HLcamBac1__GCA_000767855.1",
+  "accession": "GCA_000767855.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Camelus_bactrianus__Bactrian_camel__HLcamBac1__GCA_000767855.1/loss_summary.tsv",
+  "sha256_last_660000": "b5b20283e9d1da77f3ce2c8de6ce83573af87e1eaf5a7f2ec1a3fc1193039622"
+ },
+ {
+  "species": "Camelus dromedarius",
+  "taxid": "9838",
+  "family": "Camelidae",
+  "primate": 0,
+  "tips": [
+   "Camelus_dromedarius"
+  ],
+  "assembly": "Camelus_dromedarius__Arabian_camel__HLcamDro3A__GCF_036321535.1",
+  "accession": "GCF_036321535.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Camelus_dromedarius__Arabian_camel__HLcamDro3A__GCF_036321535.1/loss_summary.tsv",
+  "sha256_last_660000": "4e1c3260424782bfaf5a67447e088c498800f002f31c97103c324a75df49db04"
+ },
+ {
+  "species": "Camelus ferus",
+  "taxid": "419612",
+  "family": "Camelidae",
+  "primate": 0,
+  "tips": [
+   "Camelus_ferus"
+  ],
+  "assembly": "Camelus_ferus__Wild_Bactrian_camel__HLcamFer3__GCA_009834535.1",
+  "accession": "GCA_009834535.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Camelus_ferus__Wild_Bactrian_camel__HLcamFer3__GCA_009834535.1/loss_summary.tsv",
+  "sha256_last_660000": "c0365744fb4279c77ba2ced2ea783e504e18740bffc3d06c54257e604eb984e9"
+ },
+ {
+  "species": "Canis lupus",
+  "taxid": "9612",
+  "family": "Canidae",
+  "primate": 0,
+  "tips": [
+   "Canis_lupus_VD",
+   "CanFam4",
+   "Canis_lupus_familiaris",
+   "Canis_lupus_dingo",
+   "Canis_lupus_orion"
+  ],
+  "assembly": "Canis_lupus__Gray_wolf__HLcanLup8__GCA_905319855.2",
+  "accession": "GCA_905319855.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Canis_lupus__Gray_wolf__HLcanLup8__GCA_905319855.2/loss_summary.tsv",
+  "sha256_last_660000": "2bb82e0713961bf31a739afaf62f2db5623a5eca823bbe70c9e9eb98bac1300e"
+ },
+ {
+  "species": "Capra aegagrus",
+  "taxid": "9923",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Capra_aegagrus"
+  ],
+  "assembly": "Capra_aegagrus__wild_goat__HLcapAeg1__GCA_000765075.1",
+  "accession": "GCA_000765075.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Capra_aegagrus__wild_goat__HLcapAeg1__GCA_000765075.1/loss_summary.tsv",
+  "sha256_last_660000": "f8b90527ece43b5a9a0e6d602f5547d01dd84e0de2d126dab9e0ddad6be17e29"
+ },
+ {
+  "species": "Capra hircus",
+  "taxid": "9925",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Capra_hircus"
+  ],
+  "assembly": "Capra_hircus__Goat__HLcapHirc3__GCA_041735815.1",
+  "accession": "GCA_041735815.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Capra_hircus__Goat__HLcapHirc3__GCA_041735815.1/loss_summary.tsv",
+  "sha256_last_660000": "aad8a8d01d5002eaacbf86ef51843038cf28eefb2f772efb821d062e6ea27c7c"
+ },
+ {
+  "species": "Carlito syrichta",
+  "taxid": "1868482",
+  "family": "Tarsiidae",
+  "primate": 1,
+  "tips": [
+   "Carlito_syrichta"
+  ],
+  "assembly": "Carlito_syrichta__Philippine_tarsier__tarSyr2__GCF_000164805.1",
+  "accession": "GCF_000164805.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Carlito_syrichta__Philippine_tarsier__tarSyr2__GCF_000164805.1/loss_summary.tsv",
+  "sha256_last_660000": "9386fd881f11df3763243a1ec65d5bbaea283c777e759b49ce12563b5caf1e96"
+ },
+ {
+  "species": "Carollia perspicillata",
+  "taxid": "40233",
+  "family": "Phyllostomidae",
+  "primate": 0,
+  "tips": [
+   "Carollia_perspicillata"
+  ],
+  "assembly": "Carollia_perspicillata__Sebas_short-tailed_bat__HLcarPer2__GCA_056371365.1",
+  "accession": "GCA_056371365.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Carollia_perspicillata__Sebas_short-tailed_bat__HLcarPer2__GCA_056371365.1/loss_summary.tsv",
+  "sha256_last_660000": "ce6a7600a4993d1284b4996ac01135b21d3d6160ba83e71cc531a174b4abb3f3"
+ },
+ {
+  "species": "Castor canadensis",
+  "taxid": "51338",
+  "family": "Castoridae",
+  "primate": 0,
+  "tips": [
+   "Castor_canadensis"
+  ],
+  "assembly": "Castor_canadensis__American_beaver__HLcasCana5__GCA_001984765.2",
+  "accession": "GCA_001984765.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Castor_canadensis__American_beaver__HLcasCana5__GCA_001984765.2/loss_summary.tsv",
+  "sha256_last_660000": "217ab184d27ec78fc2476156547994e43583b17ddc5f33b9eeb8af92bf4f1372"
+ },
+ {
+  "species": "Catagonus wagneri",
+  "taxid": "51154",
+  "family": "Tayassuidae",
+  "primate": 0,
+  "tips": [
+   "Catagonus_wagneri"
+  ],
+  "assembly": "Catagonus_wagneri__Chacoan_peccary__HLcatWag1__GCA_004024745.2",
+  "accession": "GCA_004024745.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Catagonus_wagneri__Chacoan_peccary__HLcatWag1__GCA_004024745.2/loss_summary.tsv",
+  "sha256_last_660000": "ad9d5831cbb9ad711b355cae19233209189e29267982da8177a3b2a1e0bf6631"
+ },
+ {
+  "species": "Cavia aperea",
+  "taxid": "37548",
+  "family": "Caviidae",
+  "primate": 0,
+  "tips": [
+   "Cavia_aperea"
+  ],
+  "assembly": "Cavia_aperea__Brazilian_guinea_pig__cavApe1__GCA_000688575.1",
+  "accession": "GCA_000688575.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cavia_aperea__Brazilian_guinea_pig__cavApe1__GCA_000688575.1/loss_summary.tsv",
+  "sha256_last_660000": "7225fa0bd09214644164bf97be009ef4f0b61f64d071be0c92a44a0a2d8fb625"
+ },
+ {
+  "species": "Cavia porcellus",
+  "taxid": "10141",
+  "family": "Caviidae",
+  "primate": 0,
+  "tips": [
+   "Cavia_porcellus"
+  ],
+  "assembly": "Cavia_porcellus__domestic_guinea_pig__HLcavPor4__GCA_034190915.1",
+  "accession": "GCA_034190915.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cavia_porcellus__domestic_guinea_pig__HLcavPor4__GCA_034190915.1/loss_summary.tsv",
+  "sha256_last_660000": "ebc6aa74357b425d05350df2a2f9577554719cecc5099b95ff6ec571b6499291"
+ },
+ {
+  "species": "Cavia tschudii",
+  "taxid": "143287",
+  "family": "Caviidae",
+  "primate": 0,
+  "tips": [
+   "Cavia_tschudii"
+  ],
+  "assembly": "Cavia_tschudii__Montane_guinea_pig__HLcavTsc1__GCA_004027695.1",
+  "accession": "GCA_004027695.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cavia_tschudii__Montane_guinea_pig__HLcavTsc1__GCA_004027695.1/loss_summary.tsv",
+  "sha256_last_660000": "b198c882a1e96ebb5def96c5e448809de060cf919837242f2885e51cfbc971ee"
+ },
+ {
+  "species": "Cebuella pygmaea",
+  "taxid": "9493",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Cebuella_pygmaea"
+  ],
+  "assembly": "Cebuella_pygmaea__pygmy_marmoset__HLcalPym1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cebuella_pygmaea__pygmy_marmoset__HLcalPym1/loss_summary.tsv",
+  "sha256_last_660000": "39f9cc9dfa8a0b92f27973347746d34fe1a540f92b3653fd5ae416ea8411f9e0"
+ },
+ {
+  "species": "Cebus albifrons",
+  "taxid": "9514",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Cebus_albifrons"
+  ],
+  "assembly": "Cebus_albifrons__white-fronted_capuchin__HLcebAlb2__GCA_023783575.1",
+  "accession": "GCA_023783575.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cebus_albifrons__white-fronted_capuchin__HLcebAlb2__GCA_023783575.1/loss_summary.tsv",
+  "sha256_last_660000": "3b19f2155c7c184466fae3b4b3de5d080fe2df4642e79e8ba7fa5c839e08b73b"
+ },
+ {
+  "species": "Cephalopachus bancanus",
+  "taxid": "9477",
+  "family": "Tarsiidae",
+  "primate": 1,
+  "tips": [
+   "Cephalopachus_bancanus"
+  ],
+  "assembly": "Cephalopachus_bancanus__Horsfields_tarsier__HLcepBan1__GCA_027257055.1",
+  "accession": "GCA_027257055.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cephalopachus_bancanus__Horsfields_tarsier__HLcepBan1__GCA_027257055.1/loss_summary.tsv",
+  "sha256_last_660000": "57d6a7beaea81daeceb5810b3680004ecbdca238afd001bde5e9dfc656775cbe"
+ },
+ {
+  "species": "Ceratotherium simum simum",
+  "taxid": "73337",
+  "family": "Rhinocerotidae",
+  "primate": 0,
+  "tips": [
+   "Ceratotherium_simum",
+   "Ceratotherium_simum_cottoni"
+  ],
+  "assembly": "Ceratotherium_simum_simum__Southern_white_rhinoceros__HLcerSimuSim3__GCA_023653735.1",
+  "accession": "GCA_023653735.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ceratotherium_simum_simum__Southern_white_rhinoceros__HLcerSimuSim3__GCA_023653735.1/loss_summary.tsv",
+  "sha256_last_660000": "e376ac58c239e5c2b297d463628cf1ada420bd2db5dbcfcac9728dfb37861afa"
+ },
+ {
+  "species": "Cercocebus atys",
+  "taxid": "9531",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Cercocebus_atys"
+  ],
+  "assembly": "Cercocebus_atys__sooty_mangabey__cerAty1__GCF_000955945.1",
+  "accession": "GCF_000955945.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cercocebus_atys__sooty_mangabey__cerAty1__GCF_000955945.1/loss_summary.tsv",
+  "sha256_last_660000": "f79943bb8ad5e3f49256b73473eb10e7cae68113b1d01b45cf3d2c2f6bf2c701"
+ },
+ {
+  "species": "Cercopithecus albogularis",
+  "taxid": "867370",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Cercopithecus_albogularis"
+  ],
+  "assembly": "Cercopithecus_albogularis__Sykes_monkey__HLcerAlb1__GCA_023783535.1",
+  "accession": "GCA_023783535.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cercopithecus_albogularis__Sykes_monkey__HLcerAlb1__GCA_023783535.1/loss_summary.tsv",
+  "sha256_last_660000": "e95955cde76d664196519035d51a28766021e86c3b5b957c4c81ad764a5c43df"
+ },
+ {
+  "species": "Cercopithecus mona",
+  "taxid": "36226",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Cercopithecus_mona"
+  ],
+  "assembly": "Cercopithecus_mona__Mona_monkey__HLcerMon1__GCA_014849445.1",
+  "accession": "GCA_014849445.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cercopithecus_mona__Mona_monkey__HLcerMon1__GCA_014849445.1/loss_summary.tsv",
+  "sha256_last_660000": "f781e84aef3f02714f37356aaaf4822ec78e19abe4aa922fb0cc44e5214b143e"
+ },
+ {
+  "species": "Cercopithecus neglectus",
+  "taxid": "36227",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Cercopithecus_neglectus"
+  ],
+  "assembly": "Cercopithecus_neglectus__De_Brazzas_monkey__HLcerNegl2__GCA_963574685.1",
+  "accession": "GCA_963574685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cercopithecus_neglectus__De_Brazzas_monkey__HLcerNegl2__GCA_963574685.1/loss_summary.tsv",
+  "sha256_last_660000": "9c83eb900e518b07863bab90a09b7cbd7d80ad8c1a566b1632699e8ad3f4d5ad"
+ },
+ {
+  "species": "Cheirogaleus medius",
+  "taxid": "9460",
+  "family": "Cheirogaleidae",
+  "primate": 1,
+  "tips": [
+   "Cheirogaleus_medius"
+  ],
+  "assembly": "Cheirogaleus_medius__Lesser_dwarf_lemur__HLcheMedi3A__GCA_060039405.1",
+  "accession": "GCA_060039405.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cheirogaleus_medius__Lesser_dwarf_lemur__HLcheMedi3A__GCA_060039405.1/loss_summary.tsv",
+  "sha256_last_660000": "2bed89f5dff4396f73daf4b50184ac0ffb62db38d49b979d0b91a418284051a6"
+ },
+ {
+  "species": "Cheracebus lucifer",
+  "taxid": "2487712",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cheracebus_lucifer"
+  ],
+  "assembly": "Cheracebus_lucifer__Primates__HLcheLuc1__GCA_963573755.1",
+  "accession": "GCA_963573755.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cheracebus_lucifer__Primates__HLcheLuc1__GCA_963573755.1/loss_summary.tsv",
+  "sha256_last_660000": "c15235fb5a24d97714895c2212bb824c0dac281325bb5840e33a4963f6f448e4"
+ },
+ {
+  "species": "Cheracebus lugens",
+  "taxid": "210166",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cheracebus_lugens"
+  ],
+  "assembly": "Cheracebus_lugens__Black_titi__HLcheLug1__GCA_963574535.1",
+  "accession": "GCA_963574535.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cheracebus_lugens__Black_titi__HLcheLug1__GCA_963574535.1/loss_summary.tsv",
+  "sha256_last_660000": "3e17cba68290e4edaaf8d0789cae63af0ad9f87718e4f242fe90cc13eb808332"
+ },
+ {
+  "species": "Cheracebus regulus",
+  "taxid": "1812110",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cheracebus_regulus"
+  ],
+  "assembly": "Cheracebus_regulus__Jurua_collared_titi__HLcheReg1__GCA_963574635.1",
+  "accession": "GCA_963574635.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cheracebus_regulus__Jurua_collared_titi__HLcheReg1__GCA_963574635.1/loss_summary.tsv",
+  "sha256_last_660000": "e8e881c2be463b49d29c0897f61eef8a5928e76c4a87d9db2e8a2721a3b97930"
+ },
+ {
+  "species": "Cheracebus torquatus",
+  "taxid": "30592",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Cheracebus_torquatus"
+  ],
+  "assembly": "Cheracebus_torquatus__Collared_titi__HLcheTor1__GCA_963574645.1",
+  "accession": "GCA_963574645.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cheracebus_torquatus__Collared_titi__HLcheTor1__GCA_963574645.1/loss_summary.tsv",
+  "sha256_last_660000": "ca4bf5ddce57a394b6be562915092977750c8f601727cc1fd61d58c31e87a639"
+ },
+ {
+  "species": "Chinchilla lanigera",
+  "taxid": "34839",
+  "family": "Chinchillidae",
+  "primate": 0,
+  "tips": [
+   "Chinchilla_lanigera"
+  ],
+  "assembly": "Chinchilla_lanigera__long-tailed_chinchilla__chiLan1__GCF_000276665.1",
+  "accession": "GCF_000276665.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Chinchilla_lanigera__long-tailed_chinchilla__chiLan1__GCF_000276665.1/loss_summary.tsv",
+  "sha256_last_660000": "ac4e25e045d71c979315d411e812c1daf1a6d2dd9fa7b425f3d66028ce04feed"
+ },
+ {
+  "species": "Chiropotes israelita",
+  "taxid": "280163",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Chiropotes_israelita"
+  ],
+  "assembly": "Chiropotes_israelita__Primates__HLchiIsr1__GCA_963573965.1",
+  "accession": "GCA_963573965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Chiropotes_israelita__Primates__HLchiIsr1__GCA_963573965.1/loss_summary.tsv",
+  "sha256_last_660000": "c2cc949faf3c354febf58067b232d9f1800e7d5cbfa46716ecd26d2c15a90aa4"
+ },
+ {
+  "species": "Chiropotes sagulatus",
+  "taxid": "3134011",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Chiropotes_sagulatus"
+  ],
+  "assembly": "Chiropotes_sagulatus__Primates__HLchiSag1__GCA_963574175.1",
+  "accession": "GCA_963574175.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Chiropotes_sagulatus__Primates__HLchiSag1__GCA_963574175.1/loss_summary.tsv",
+  "sha256_last_660000": "50f14032d32b46e9e6cfd6325fcdaafcc8572db42f7049656282b23ad4357e2e"
+ },
+ {
+  "species": "Chlorocebus aethiops",
+  "taxid": "9534",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Chlorocebus_aethiops"
+  ],
+  "assembly": "Chlorocebus_aethiops__grivet__HLchlAet1__GCA_023783515.1",
+  "accession": "GCA_023783515.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Chlorocebus_aethiops__grivet__HLchlAet1__GCA_023783515.1/loss_summary.tsv",
+  "sha256_last_660000": "1a295788a992b873cad6cff6f61042b8bfed9047a6274e41141e9238dd6b5910"
+ },
+ {
+  "species": "Chlorocebus sabaeus",
+  "taxid": "60711",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Chlorocebus_sabaeus"
+  ],
+  "assembly": "Chlorocebus_sabaeus__Green_monkey__HLchlSaba4A__GCF_047675955.1",
+  "accession": "GCF_047675955.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Chlorocebus_sabaeus__Green_monkey__HLchlSaba4A__GCF_047675955.1/loss_summary.tsv",
+  "sha256_last_660000": "9ce9113850a1d1abc3deb8f978f994472965ee95efc9e4ea10c887f18ac256d9"
+ },
+ {
+  "species": "Choloepus didactylus",
+  "taxid": "27675",
+  "family": "Megalonychidae",
+  "primate": 0,
+  "tips": [
+   "Choloepus_didactylus"
+  ],
+  "assembly": "Choloepus_didactylus__southern_two-toed_sloth__HLchoDid2__GCF_015220235.1",
+  "accession": "GCF_015220235.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Choloepus_didactylus__southern_two-toed_sloth__HLchoDid2__GCF_015220235.1/loss_summary.tsv",
+  "sha256_last_660000": "20c232ea1b913478979b250bf222b53d7b1fd288c28f82d3c7f0f6dea5b0bfc9"
+ },
+ {
+  "species": "Choloepus hoffmanni",
+  "taxid": "9358",
+  "family": "Megalonychidae",
+  "primate": 0,
+  "tips": [
+   "Choloepus_hoffmanni"
+  ],
+  "assembly": "Choloepus_hoffmanni__Hoffmanns_two-fingered_sloth__HLchoHof3",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Choloepus_hoffmanni__Hoffmanns_two-fingered_sloth__HLchoHof3/loss_summary.tsv",
+  "sha256_last_660000": "fdbdd45ccf17d340c1fb10969b96b06fb4697f89a243cc45ab6da66f8e332dca"
+ },
+ {
+  "species": "Chrysochloris asiatica",
+  "taxid": "185453",
+  "family": "Chrysochloridae",
+  "primate": 0,
+  "tips": [
+   "Chrysochloris_asiatica"
+  ],
+  "assembly": "Chrysochloris_asiatica__Cape_golden_mole__chrAsi1__GCF_000296735.1",
+  "accession": "GCF_000296735.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Chrysochloris_asiatica__Cape_golden_mole__chrAsi1__GCF_000296735.1/loss_summary.tsv",
+  "sha256_last_660000": "8fc86a3fd9ed92f42435336dbe0a7952f3eb8384ec644ae48cdd54cb5180c175"
+ },
+ {
+  "species": "Colobus angolensis",
+  "taxid": "54131",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Colobus_angolensis"
+  ],
+  "assembly": "Colobus_angolensis__Angolan_colobus__HLcolAngo2A__GCA_062120747.1",
+  "accession": "GCA_062120747.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Colobus_angolensis__Angolan_colobus__HLcolAngo2A__GCA_062120747.1/loss_summary.tsv",
+  "sha256_last_660000": "37861e8d674b43ccbd94cef90fb2c642e818c0759daa3472f0499b2c45f1fe52"
+ },
+ {
+  "species": "Colobus guereza",
+  "taxid": "33548",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Colobus_guereza"
+  ],
+  "assembly": "Colobus_guereza__Mantled_guereza__HLcolGuer2__GCA_030247045.1",
+  "accession": "GCA_030247045.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Colobus_guereza__Mantled_guereza__HLcolGuer2__GCA_030247045.1/loss_summary.tsv",
+  "sha256_last_660000": "10340379b4c146079b0c899a88a39527fdc03bc681a3ba92fbd39b5dfddbb4bc"
+ },
+ {
+  "species": "Condylura cristata",
+  "taxid": "143302",
+  "family": "Talpidae",
+  "primate": 0,
+  "tips": [
+   "Condylura_cristata"
+  ],
+  "assembly": "Condylura_cristata__star-nosed_mole__conCri1__GCF_000260355.1",
+  "accession": "GCF_000260355.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Condylura_cristata__star-nosed_mole__conCri1__GCF_000260355.1/loss_summary.tsv",
+  "sha256_last_660000": "bdb5bec902c6988d6d71dbcd419c610a2c1725950c2225bc50de3cb8fc1ffcd9"
+ },
+ {
+  "species": "Craseonycteris thonglongyai",
+  "taxid": "208972",
+  "family": "Craseonycteridae",
+  "primate": 0,
+  "tips": [
+   "Craseonycteris_thonglongyai"
+  ],
+  "assembly": "Craseonycteris_thonglongyai__hog-nosed_bat__HLcraTho2A__GCA_985607335.1",
+  "accession": "GCA_985607335.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Craseonycteris_thonglongyai__hog-nosed_bat__HLcraTho2A__GCA_985607335.1/loss_summary.tsv",
+  "sha256_last_660000": "bf17d15f0a013c6d2a50bbab0f1c4475e53c0e02e4e3ba8f5baa77443d294765"
+ },
+ {
+  "species": "Cricetomys gambianus",
+  "taxid": "10085",
+  "family": "Nesomyidae",
+  "primate": 0,
+  "tips": [
+   "Cricetomys_gambianus"
+  ],
+  "assembly": "Cricetomys_gambianus__Gambian_giant_pouched_rat__HLcriGam1__GCA_004027575.1",
+  "accession": "GCA_004027575.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cricetomys_gambianus__Gambian_giant_pouched_rat__HLcriGam1__GCA_004027575.1/loss_summary.tsv",
+  "sha256_last_660000": "2b528fdf14d4596967af4a66af5112b7a3697f9f334cf61e15eb663d5fc40a22"
+ },
+ {
+  "species": "Cricetulus griseus",
+  "taxid": "10029",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Cricetulus_griseus"
+  ],
+  "assembly": "Cricetulus_griseus__Chinese_hamster__HLcriGri3__GCA_003668045.1",
+  "accession": "GCA_003668045.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cricetulus_griseus__Chinese_hamster__HLcriGri3__GCA_003668045.1/loss_summary.tsv",
+  "sha256_last_660000": "95b849e7c0a9a364ea21b09bb4c6f70686b8e9cddabbbf0a7dbb0aaf61557352"
+ },
+ {
+  "species": "Cryptoprocta ferox",
+  "taxid": "94188",
+  "family": "Eupleridae",
+  "primate": 0,
+  "tips": [
+   "Cryptoprocta_ferox"
+  ],
+  "assembly": "Cryptoprocta_ferox__fossa__HLcryFer2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Cryptoprocta_ferox__fossa__HLcryFer2/loss_summary.tsv",
+  "sha256_last_660000": "5424b25d0337ea4e8cb3ccdcdefe8b4f162a7c7698e4b04f83e5d25d49c0882b"
+ },
+ {
+  "species": "Ctenodactylus gundi",
+  "taxid": "10166",
+  "family": "Ctenodactylidae",
+  "primate": 0,
+  "tips": [
+   "Ctenodactylus_gundi"
+  ],
+  "assembly": "Ctenodactylus_gundi__Northern_gundi__HLcteGund2A__GCA_048771875.1",
+  "accession": "GCA_048771875.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ctenodactylus_gundi__Northern_gundi__HLcteGund2A__GCA_048771875.1/loss_summary.tsv",
+  "sha256_last_660000": "d7baddfd07ee61dc1123486f2f742bac90b1708e3f859be1e021c0543b90d33d"
+ },
+ {
+  "species": "Ctenomys sociabilis",
+  "taxid": "43321",
+  "family": "Ctenomyidae",
+  "primate": 0,
+  "tips": [
+   "Ctenomys_sociabilis"
+  ],
+  "assembly": "Ctenomys_sociabilis__social_tuco-tuco__HLcteSoc1__GCA_004027165.1",
+  "accession": "GCA_004027165.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ctenomys_sociabilis__social_tuco-tuco__HLcteSoc1__GCA_004027165.1/loss_summary.tsv",
+  "sha256_last_660000": "714a80cd3aaa085217913b6bc3f2b6f7678fc88717a6e9987f45bcf7ed7800d3"
+ },
+ {
+  "species": "Dasyprocta punctata",
+  "taxid": "34846",
+  "family": "Dasyproctidae",
+  "primate": 0,
+  "tips": [
+   "Dasyprocta_punctata"
+  ],
+  "assembly": "Dasyprocta_punctata__punctate_agouti__HLdasPun1__GCA_004363535.1",
+  "accession": "GCA_004363535.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dasyprocta_punctata__punctate_agouti__HLdasPun1__GCA_004363535.1/loss_summary.tsv",
+  "sha256_last_660000": "7f6318e02516114e684fad21599b6cd781ee3215daed3feba316eb46e3a31064"
+ },
+ {
+  "species": "Dasypus novemcinctus",
+  "taxid": "9361",
+  "family": "Dasypodidae",
+  "primate": 0,
+  "tips": [
+   "Dasypus_novemcinctus"
+  ],
+  "assembly": "Dasypus_novemcinctus__nine-banded_armadillo__HLdasNov4__GCF_030445035.1",
+  "accession": "GCF_030445035.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dasypus_novemcinctus__nine-banded_armadillo__HLdasNov4__GCF_030445035.1/loss_summary.tsv",
+  "sha256_last_660000": "b4622e5b3ba45161998ee53b473d8a45ea0205eafdd661546224ce4d814a8d75"
+ },
+ {
+  "species": "Daubentonia madagascariensis",
+  "taxid": "31869",
+  "family": "Daubentoniidae",
+  "primate": 1,
+  "tips": [
+   "Daubentonia_madagascariensis"
+  ],
+  "assembly": "Daubentonia_madagascariensis__aye-aye__HLdauMad2__GCA_023783475.1",
+  "accession": "GCA_023783475.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Daubentonia_madagascariensis__aye-aye__HLdauMad2__GCA_023783475.1/loss_summary.tsv",
+  "sha256_last_660000": "78358d545617eba4933a62ee9ded58984acff18cb28f38ed20a3ee390ea0875c"
+ },
+ {
+  "species": "Delphinapterus leucas",
+  "taxid": "9749",
+  "family": "Monodontidae",
+  "primate": 0,
+  "tips": [
+   "Delphinapterus_leucas"
+  ],
+  "assembly": "Delphinapterus_leucas__beluga_whale__HLdelLeu4__GCA_035221355.1",
+  "accession": "GCA_035221355.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Delphinapterus_leucas__beluga_whale__HLdelLeu4__GCA_035221355.1/loss_summary.tsv",
+  "sha256_last_660000": "22cf1e198ebb3fb1e1479ff0e79816c3960e383ff100cb09a24be856d5f11342"
+ },
+ {
+  "species": "Desmodus rotundus",
+  "taxid": "9430",
+  "family": "Phyllostomidae",
+  "primate": 0,
+  "tips": [
+   "Desmodus_rotundus"
+  ],
+  "assembly": "Desmodus_rotundus__common_vampire_bat__HLdesRot15B",
+  "accession": "TBG Hillerlab",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Desmodus_rotundus__common_vampire_bat__HLdesRot15B/loss_summary.tsv",
+  "sha256_last_660000": "096bb34ed75fa3e9bbdc5bceeacfde08d62dfed7983f3b0394f7fba6883a445e"
+ },
+ {
+  "species": "Dicerorhinus sumatrensis sumatrensis",
+  "taxid": "310712",
+  "family": "Rhinocerotidae",
+  "primate": 0,
+  "tips": [
+   "Dicerorhinus_sumatrensis"
+  ],
+  "assembly": "Dicerorhinus_sumatrensis_sumatrensis__Sumatran_rhinoceros__HLdicSumaSum3A__GCA_060039915.1",
+  "accession": "GCA_060039915.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dicerorhinus_sumatrensis_sumatrensis__Sumatran_rhinoceros__HLdicSumaSum3A__GCA_060039915.1/loss_summary.tsv",
+  "sha256_last_660000": "c6d71c57c6f0c4b5ad69f914777d1198e53ded49ccb44a1fcceb3918181a9eb3"
+ },
+ {
+  "species": "Diceros bicornis minor",
+  "taxid": "77932",
+  "family": "Rhinocerotidae",
+  "primate": 0,
+  "tips": [
+   "Diceros_bicornis"
+  ],
+  "assembly": "Diceros_bicornis_minor__black_rhinoceros__HLdicBicMin2__GCA_020826845.1",
+  "accession": "GCA_020826845.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Diceros_bicornis_minor__black_rhinoceros__HLdicBicMin2__GCA_020826845.1/loss_summary.tsv",
+  "sha256_last_660000": "441a32f2d376d04f9a786d4580a970395436750f56070c1c5ee871401b44521d"
+ },
+ {
+  "species": "Dinomys branickii",
+  "taxid": "108858",
+  "family": "Dinomyidae",
+  "primate": 0,
+  "tips": [
+   "Dinomys_branickii"
+  ],
+  "assembly": "Dinomys_branickii__pacarana__HLdinBra1__GCA_004027595.1",
+  "accession": "GCA_004027595.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dinomys_branickii__pacarana__HLdinBra1__GCA_004027595.1/loss_summary.tsv",
+  "sha256_last_660000": "8fa5af1bf9a804e435ab07981f4710f4e0fb75a1845a82d0faf814a352f405e6"
+ },
+ {
+  "species": "Dipodomys ordii",
+  "taxid": "10020",
+  "family": "Heteromyidae",
+  "primate": 0,
+  "tips": [
+   "Dipodomys_ordii"
+  ],
+  "assembly": "Dipodomys_ordii__Ords_kangaroo_rat__dipOrd2__GCF_000151885.1",
+  "accession": "GCF_000151885.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dipodomys_ordii__Ords_kangaroo_rat__dipOrd2__GCF_000151885.1/loss_summary.tsv",
+  "sha256_last_660000": "133e113a09cc1686cb1b289eab0ba8a350869bd18fcf845fa953397de8a25894"
+ },
+ {
+  "species": "Dipodomys stephensi",
+  "taxid": "323379",
+  "family": "Heteromyidae",
+  "primate": 0,
+  "tips": [
+   "Dipodomys_stephensi"
+  ],
+  "assembly": "Dipodomys_stephensi__Stephenss_kangaroo_rat__HLdipSte1__GCA_004024685.1",
+  "accession": "GCA_004024685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dipodomys_stephensi__Stephenss_kangaroo_rat__HLdipSte1__GCA_004024685.1/loss_summary.tsv",
+  "sha256_last_660000": "b6466e79888e096e3d33244edd2904f6fc32b72d60d5a0bb956eb85a87804238"
+ },
+ {
+  "species": "Dolichotis patagonum",
+  "taxid": "29091",
+  "family": "Caviidae",
+  "primate": 0,
+  "tips": [
+   "Dolichotis_patagonum"
+  ],
+  "assembly": "Dolichotis_patagonum__Patagonian_cavy__HLdolPat1__GCA_004027295.1",
+  "accession": "GCA_004027295.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Dolichotis_patagonum__Patagonian_cavy__HLdolPat1__GCA_004027295.1/loss_summary.tsv",
+  "sha256_last_660000": "883c73b8debd58a24447db2f5199bdbcc342b27a713601ca4226853be604dffa"
+ },
+ {
+  "species": "Echinops telfairi",
+  "taxid": "9371",
+  "family": "Tenrecidae",
+  "primate": 0,
+  "tips": [
+   "Echinops_telfairi"
+  ],
+  "assembly": "Echinops_telfairi__small_Madagascar_hedgehog__echTel2__GCF_000313985.1",
+  "accession": "GCF_000313985.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Echinops_telfairi__small_Madagascar_hedgehog__echTel2__GCF_000313985.1/loss_summary.tsv",
+  "sha256_last_660000": "a2d7b0280257a6f192b956a172e11b5042a80b43c98659ef1d8939e0ce37d7ed"
+ },
+ {
+  "species": "Eidolon helvum",
+  "taxid": "77214",
+  "family": "Pteropodidae",
+  "primate": 0,
+  "tips": [
+   "Eidolon_helvum"
+  ],
+  "assembly": "Eidolon_helvum__straw-colored_fruit_bat__HLeidHel2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eidolon_helvum__straw-colored_fruit_bat__HLeidHel2/loss_summary.tsv",
+  "sha256_last_660000": "a1bb6e81cffd3dbc0745116aad69f1cf3502dc07797f9e55274faec97ff76d6f"
+ },
+ {
+  "species": "Elaphurus davidianus",
+  "taxid": "43332",
+  "family": "Cervidae",
+  "primate": 0,
+  "tips": [
+   "Elaphurus_davidianus"
+  ],
+  "assembly": "Elaphurus_davidianus__Pere_Davids_deer__HLelaDav1__GCA_002443075.1",
+  "accession": "GCA_002443075.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Elaphurus_davidianus__Pere_Davids_deer__HLelaDav1__GCA_002443075.1/loss_summary.tsv",
+  "sha256_last_660000": "3efcde7176c4d84d45a9d5b9d61d7c65f5f8ee38bb04c6192beb9c132e7b0802"
+ },
+ {
+  "species": "Elephantulus edwardii",
+  "taxid": "28737",
+  "family": "Macroscelididae",
+  "primate": 0,
+  "tips": [
+   "Elephantulus_edwardii"
+  ],
+  "assembly": "Elephantulus_edwardii__Cape_elephant_shrew__eleEdw1__GCF_000299155.1",
+  "accession": "GCF_000299155.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Elephantulus_edwardii__Cape_elephant_shrew__eleEdw1__GCF_000299155.1/loss_summary.tsv",
+  "sha256_last_660000": "91f44edfb5ebb052db87cb71da779fb5cbe9f01b9eb4d200c7c4497febad72bf"
+ },
+ {
+  "species": "Ellobius talpinus",
+  "taxid": "329620",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Ellobius_talpinus"
+  ],
+  "assembly": "Ellobius_talpinus__Northern_mole_vole__HLellTal1__GCA_001685095.1",
+  "accession": "GCA_001685095.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ellobius_talpinus__Northern_mole_vole__HLellTal1__GCA_001685095.1/loss_summary.tsv",
+  "sha256_last_660000": "12e62004dbc3cacf5c3cefd9e7e2cc0a04742bd28abc06da7c67b89e55e23074"
+ },
+ {
+  "species": "Enhydra lutris kenyoni",
+  "taxid": "391180",
+  "family": "Mustelidae",
+  "primate": 0,
+  "tips": [
+   "Enhydra_lutris"
+  ],
+  "assembly": "Enhydra_lutris_kenyoni__sea_otter__enhLutKen1__GCF_002288905.1",
+  "accession": "GCF_002288905.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Enhydra_lutris_kenyoni__sea_otter__enhLutKen1__GCF_002288905.1/loss_summary.tsv",
+  "sha256_last_660000": "c716d5db6ad58bca039e76e26affc5f2cb16eeacb7fd63652d890d9840d010d8"
+ },
+ {
+  "species": "Eptesicus fuscus",
+  "taxid": "29078",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Eptesicus_fuscus"
+  ],
+  "assembly": "Eptesicus_fuscus__big_brown_bat__HLeptFus3__GCF_027574615.1",
+  "accession": "GCF_027574615.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eptesicus_fuscus__big_brown_bat__HLeptFus3__GCF_027574615.1/loss_summary.tsv",
+  "sha256_last_660000": "d6f5a47df35400e047ac7e6156afcd5fb7cb3746f42ec460efe55e563502434f"
+ },
+ {
+  "species": "Equus asinus",
+  "taxid": "9793",
+  "family": "Equidae",
+  "primate": 0,
+  "tips": [
+   "Equus_asinus"
+  ],
+  "assembly": "Equus_asinus__Ass__HLequAsin4__GCF_041296235.1",
+  "accession": "GCF_041296235.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Equus_asinus__Ass__HLequAsin4__GCF_041296235.1/loss_summary.tsv",
+  "sha256_last_660000": "d700ccaf700768989076d217e504af5fb2b9adc6f31ad7e2f3256d465e86ee4c"
+ },
+ {
+  "species": "Equus caballus",
+  "taxid": "9796",
+  "family": "Equidae",
+  "primate": 0,
+  "tips": [
+   "Equus_caballus"
+  ],
+  "assembly": "Equus_caballus__Horse__HLequCaba5__GCA_052818215.1",
+  "accession": "GCA_052818215.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Equus_caballus__Horse__HLequCaba5__GCA_052818215.1/loss_summary.tsv",
+  "sha256_last_660000": "30803345dfa167b4298b3946e8bb13c640f47ff36ae189bb7ff6127270b898e9"
+ },
+ {
+  "species": "Equus przewalskii",
+  "taxid": "9798",
+  "family": "Equidae",
+  "primate": 0,
+  "tips": [
+   "Equus_przewalskii"
+  ],
+  "assembly": "Equus_przewalskii__Przewalskis_horse__HLequPrze2__GCF_037783145.1",
+  "accession": "GCF_037783145.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Equus_przewalskii__Przewalskis_horse__HLequPrze2__GCF_037783145.1/loss_summary.tsv",
+  "sha256_last_660000": "10eb68b51dd20aecb8fc3a41373428dce4c64224f7445473f983dba41b096378"
+ },
+ {
+  "species": "Erinaceus europaeus",
+  "taxid": "9365",
+  "family": "Erinaceidae",
+  "primate": 0,
+  "tips": [
+   "Erinaceus_europaeus"
+  ],
+  "assembly": "Erinaceus_europaeus__western_European_hedgehog__HLeriEur3__GCF_950295315.1",
+  "accession": "GCF_950295315.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Erinaceus_europaeus__western_European_hedgehog__HLeriEur3__GCF_950295315.1/loss_summary.tsv",
+  "sha256_last_660000": "b9fe8d43f43c08b6aa7183b117ce882a69113710d847d9eabbc4e9075fc9274a"
+ },
+ {
+  "species": "Erythrocebus patas",
+  "taxid": "9538",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Erythrocebus_patas"
+  ],
+  "assembly": "Erythrocebus_patas__red_guenon__HLeryPat3__GCA_023783455.1",
+  "accession": "GCA_023783455.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Erythrocebus_patas__red_guenon__HLeryPat3__GCA_023783455.1/loss_summary.tsv",
+  "sha256_last_660000": "62f98834b01305a5948491b8b26926b7f508d032e81b295817e8be8cb3c93252"
+ },
+ {
+  "species": "Eschrichtius robustus",
+  "taxid": "9764",
+  "family": "Eschrichtiidae",
+  "primate": 0,
+  "tips": [
+   "Eschrichtius_robustus"
+  ],
+  "assembly": "Eschrichtius_robustus__grey_whale__HLescRob3__GCA_028021215.1",
+  "accession": "GCA_028021215.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eschrichtius_robustus__grey_whale__HLescRob3__GCA_028021215.1/loss_summary.tsv",
+  "sha256_last_660000": "31bed7c9307b16eb45b512ea6d611b91b99a813f575285b97d39d5f813213ba6"
+ },
+ {
+  "species": "Eubalaena japonica",
+  "taxid": "302098",
+  "family": "Balaenidae",
+  "primate": 0,
+  "tips": [
+   "Eubalaena_japonica"
+  ],
+  "assembly": "Eubalaena_japonica__North_Pacific_right_whale__HLeubJap1__GCA_004363455.1",
+  "accession": "GCA_004363455.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eubalaena_japonica__North_Pacific_right_whale__HLeubJap1__GCA_004363455.1/loss_summary.tsv",
+  "sha256_last_660000": "88419b492b4df5b8e034635fe6ac163da92acb9451e884ae3975666e85572303"
+ },
+ {
+  "species": "Eulemur coronatus",
+  "taxid": "13514",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_coronatus"
+  ],
+  "assembly": "Eulemur_coronatus__Crowned_lemur__HLeulCoro1__GCA_963574965.1",
+  "accession": "GCA_963574965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_coronatus__Crowned_lemur__HLeulCoro1__GCA_963574965.1/loss_summary.tsv",
+  "sha256_last_660000": "e09c10172a4f1b8aa38515e8c05df452fff7b59ce5082f4b863e68aeb2481471"
+ },
+ {
+  "species": "Eulemur flavifrons",
+  "taxid": "87288",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_flavifrons"
+  ],
+  "assembly": "Eulemur_flavifrons__Sclaters_lemur__HLeulFla1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_flavifrons__Sclaters_lemur__HLeulFla1/loss_summary.tsv",
+  "sha256_last_660000": "5d331172a2adbeab77a469192e5795f452c084242e945d84b5cadb7b1b4abff9"
+ },
+ {
+  "species": "Eulemur fulvus",
+  "taxid": "13515",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_fulvus"
+  ],
+  "assembly": "Eulemur_fulvus__brown_lemur__HLeulFul1__GCA_004027275.1",
+  "accession": "GCA_004027275.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_fulvus__brown_lemur__HLeulFul1__GCA_004027275.1/loss_summary.tsv",
+  "sha256_last_660000": "ff5c577acf34291bc8ad1b9e766757636dbb3e38e8193a0df04907fea83125d8"
+ },
+ {
+  "species": "Eulemur fulvus collaris",
+  "taxid": "47178",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_collaris"
+  ],
+  "assembly": "Eulemur_fulvus_collaris__brown_lemur__HLeulCol1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_fulvus_collaris__brown_lemur__HLeulCol1/loss_summary.tsv",
+  "sha256_last_660000": "557dfc2706d919c830988b772a744fa9b9652cf715e226fdae523b2cab12ff54"
+ },
+ {
+  "species": "Eulemur macaco",
+  "taxid": "30602",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_macaco"
+  ],
+  "assembly": "Eulemur_macaco__black_lemur__eulMac1__GCA_001262655.1",
+  "accession": "GCA_001262655.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_macaco__black_lemur__eulMac1__GCA_001262655.1/loss_summary.tsv",
+  "sha256_last_660000": "a723b148a2ddf2c6b97668b9ae513ba540374e27def2c5570a54618a98f66554"
+ },
+ {
+  "species": "Eulemur mongoz",
+  "taxid": "34828",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_mongoz"
+  ],
+  "assembly": "Eulemur_mongoz__mongoose_lemur__HLeulMon1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_mongoz__mongoose_lemur__HLeulMon1/loss_summary.tsv",
+  "sha256_last_660000": "17db26650f6f7054a535fa6e45492d202c7721d45d733591325cff34fa81de9b"
+ },
+ {
+  "species": "Eulemur rubriventer",
+  "taxid": "34829",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Eulemur_rubriventer"
+  ],
+  "assembly": "Eulemur_rubriventer__Red-bellied_lemur__HLeulRubr1A__GCA_062120751.1",
+  "accession": "GCA_062120751.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Eulemur_rubriventer__Red-bellied_lemur__HLeulRubr1A__GCA_062120751.1/loss_summary.tsv",
+  "sha256_last_660000": "e7613b92ada4f4ade54b0bb1d71819456604aa72fa1cb73cb4f164fb2186bd30"
+ },
+ {
+  "species": "Felis catus",
+  "taxid": "9685",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Felis_catus",
+   "Felis_catus_fca126"
+  ],
+  "assembly": "Felis_catus__Domestic_cat__HLfelCatu10__GCA_051911835.1",
+  "accession": "GCA_051911835.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Felis_catus__Domestic_cat__HLfelCatu10__GCA_051911835.1/loss_summary.tsv",
+  "sha256_last_660000": "fb0e653924db6b8c126fc9b45307ee218a676705daedfd84ca67f0adebfced9a"
+ },
+ {
+  "species": "Felis nigripes",
+  "taxid": "61379",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Felis_nigripes"
+  ],
+  "assembly": "Felis_nigripes__black-footed_cat__HLfelNig2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Felis_nigripes__black-footed_cat__HLfelNig2/loss_summary.tsv",
+  "sha256_last_660000": "62d9c392695a0a6a493879a123bfd9250cdbd411c499beb2c979989c65c9f911"
+ },
+ {
+  "species": "Fukomys damarensis",
+  "taxid": "885580",
+  "family": "Bathyergidae",
+  "primate": 0,
+  "tips": [
+   "Fukomys_damarensis"
+  ],
+  "assembly": "Fukomys_damarensis__Damara_mole-rat__HLfukDam2__GCA_012274545.1",
+  "accession": "GCA_012274545.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Fukomys_damarensis__Damara_mole-rat__HLfukDam2__GCA_012274545.1/loss_summary.tsv",
+  "sha256_last_660000": "77791a434a92f59b71093ba26b9c66b11d1fcee13a2dd3791eda3d90b7544ffb"
+ },
+ {
+  "species": "Galago moholi",
+  "taxid": "30609",
+  "family": "Galagidae",
+  "primate": 1,
+  "tips": [
+   "Galago_moholi"
+  ],
+  "assembly": "Galago_moholi__Moholi_bushbaby__HLgalMoh1__GCA_023783435.1",
+  "accession": "GCA_023783435.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Galago_moholi__Moholi_bushbaby__HLgalMoh1__GCA_023783435.1/loss_summary.tsv",
+  "sha256_last_660000": "f4dafef96d481980fef9bae7c5aabf8f907bd6ccf3b83e4b0969b47ef429d014"
+ },
+ {
+  "species": "Galago senegalensis",
+  "taxid": "9465",
+  "family": "Galagidae",
+  "primate": 1,
+  "tips": [
+   "Galago_senegalensis"
+  ],
+  "assembly": "Galago_senegalensis__Senegal_galago__HLgalSen1__GCA_963575145.1",
+  "accession": "GCA_963575145.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Galago_senegalensis__Senegal_galago__HLgalSen1__GCA_963575145.1/loss_summary.tsv",
+  "sha256_last_660000": "324b21c82ef84435e731dbf62447a540353a670d7567cd61afc301a7d6a0b4e1"
+ },
+ {
+  "species": "Galeopterus variegatus",
+  "taxid": "482537",
+  "family": "Cynocephalidae",
+  "primate": 0,
+  "tips": [
+   "Galeopterus_variegatus"
+  ],
+  "assembly": "Galeopterus_variegatus__Sunda_flying_lemur__HLgalVar2__GCA_004027255.2",
+  "accession": "GCA_004027255.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Galeopterus_variegatus__Sunda_flying_lemur__HLgalVar2__GCA_004027255.2/loss_summary.tsv",
+  "sha256_last_660000": "32b0912ed6d2d3045294445ef730a44bb034de716cc9c8bdf5c8c2a8d84d6aef"
+ },
+ {
+  "species": "Giraffa tippelskirchi",
+  "taxid": "439328",
+  "family": "Giraffidae",
+  "primate": 0,
+  "tips": [
+   "Giraffa_tippelskirchi"
+  ],
+  "assembly": "Giraffa_tippelskirchi__Masai_giraffe__HLgirTipp3__GCF_054371585.1",
+  "accession": "GCF_054371585.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Giraffa_tippelskirchi__Masai_giraffe__HLgirTipp3__GCF_054371585.1/loss_summary.tsv",
+  "sha256_last_660000": "d729ce3b75c626b12e2c062102b92303b0b281b138174ab193af04878cbaea96"
+ },
+ {
+  "species": "Glis glis",
+  "taxid": "41261",
+  "family": "Gliridae",
+  "primate": 0,
+  "tips": [
+   "Glis_glis"
+  ],
+  "assembly": "Glis_glis__Fat_dormouse__HLgliGlis2A__GCA_986694645.1",
+  "accession": "GCA_986694645.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Glis_glis__Fat_dormouse__HLgliGlis2A__GCA_986694645.1/loss_summary.tsv",
+  "sha256_last_660000": "53afeaf119b427bf6e7202117ce4436ccc3a4ef0dd750d7f6135c86b8f00eb6f"
+ },
+ {
+  "species": "Gorilla beringei",
+  "taxid": "499232",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Gorilla_beringei"
+  ],
+  "assembly": "Gorilla_beringei__Eastern_gorilla__HLgorBer1__GCA_963575185.1",
+  "accession": "GCA_963575185.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Gorilla_beringei__Eastern_gorilla__HLgorBer1__GCA_963575185.1/loss_summary.tsv",
+  "sha256_last_660000": "7f9ae8728caa58414c872dd0f3c63a75b79522dbc4cfbae614984a0f9c3bf256"
+ },
+ {
+  "species": "Gorilla gorilla",
+  "taxid": "9593",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Gorilla_gorilla"
+  ],
+  "assembly": "Gorilla_gorilla__western_gorilla__HLgorGor7__GCA_029281585.3",
+  "accession": "GCA_029281585.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Gorilla_gorilla__western_gorilla__HLgorGor7__GCA_029281585.3/loss_summary.tsv",
+  "sha256_last_660000": "8fc52cf7218a77f378a2af8cc0928f82ce417bafb5c644049b9640d01b0be138"
+ },
+ {
+  "species": "Graphiurus murinus",
+  "taxid": "51346",
+  "family": "Gliridae",
+  "primate": 0,
+  "tips": [
+   "Graphiurus_murinus"
+  ],
+  "assembly": "Graphiurus_murinus__woodland_dormouse__HLgraMur1__GCA_004027655.1",
+  "accession": "GCA_004027655.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Graphiurus_murinus__woodland_dormouse__HLgraMur1__GCA_004027655.1/loss_summary.tsv",
+  "sha256_last_660000": "f0ec8fd248fa25c1ec2a3ce1842fe8140197eace49df138d56e08ef3f2d806ec"
+ },
+ {
+  "species": "Hapalemur alaotrensis",
+  "taxid": "3370048",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Hapalemur_alaotrensis"
+  ],
+  "assembly": "Hapalemur_alaotrensis__Lac_Alaotra_bamboo_lemur__HLhapAlao1__GCA_963574485.1",
+  "accession": "GCA_963574485.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hapalemur_alaotrensis__Lac_Alaotra_bamboo_lemur__HLhapAlao1__GCA_963574485.1/loss_summary.tsv",
+  "sha256_last_660000": "21a8312a082fa7a6acecc5f089e56118421edf2765d3e36ef063ba4152611c81"
+ },
+ {
+  "species": "Helogale parvula",
+  "taxid": "210647",
+  "family": "Herpestidae",
+  "primate": 0,
+  "tips": [
+   "Helogale_parvula"
+  ],
+  "assembly": "Helogale_parvula__dwarf_mongoose__HLhelPar1__GCA_004023845.1",
+  "accession": "GCA_004023845.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Helogale_parvula__dwarf_mongoose__HLhelPar1__GCA_004023845.1/loss_summary.tsv",
+  "sha256_last_660000": "8777de635282605ca6939fdb1ed4a9979065b2d32242cc4e74e7f88ef2c57b26"
+ },
+ {
+  "species": "Heterocephalus glaber",
+  "taxid": "10181",
+  "family": "Bathyergidae",
+  "primate": 0,
+  "tips": [
+   "Heterocephalus_glaber"
+  ],
+  "assembly": "Heterocephalus_glaber__Naked_mole-rat__HLhetGla6__GCA_988278965.1",
+  "accession": "GCA_988278965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Heterocephalus_glaber__Naked_mole-rat__HLhetGla6__GCA_988278965.1/loss_summary.tsv",
+  "sha256_last_660000": "f04188fa41877244434ad188ffeec0960f04fc6c015bc67b3b4d701570fa92f2"
+ },
+ {
+  "species": "Heterohyrax brucei",
+  "taxid": "77598",
+  "family": "Procaviidae",
+  "primate": 0,
+  "tips": [
+   "Heterohyrax_brucei"
+  ],
+  "assembly": "Heterohyrax_brucei__yellow-spotted_hyrax__HLhetBru2__GCA_028571685.1",
+  "accession": "GCA_028571685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Heterohyrax_brucei__yellow-spotted_hyrax__HLhetBru2__GCA_028571685.1/loss_summary.tsv",
+  "sha256_last_660000": "eda68074f8ae485784ef82687f752498cc37cd34976f9b18d91dda27a487e39a"
+ },
+ {
+  "species": "Hippopotamus amphibius",
+  "taxid": "9833",
+  "family": "Hippopotamidae",
+  "primate": 0,
+  "tips": [
+   "Hippopotamus_amphibius"
+  ],
+  "assembly": "Hippopotamus_amphibius__hippopotamus__HLhipAmp4__GCA_023065835.1",
+  "accession": "GCA_023065835.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hippopotamus_amphibius__hippopotamus__HLhipAmp4__GCA_023065835.1/loss_summary.tsv",
+  "sha256_last_660000": "aad5bef2df78af7af6a455ba3289e97a9a87d69a8f99b1e4f660130e77a3f0c1"
+ },
+ {
+  "species": "Hipposideros armiger",
+  "taxid": "186990",
+  "family": "Hipposideridae",
+  "primate": 0,
+  "tips": [
+   "Hipposideros_armiger"
+  ],
+  "assembly": "Hipposideros_armiger__great_roundleaf_bat__HLhipArm2",
+  "accession": "https://ngdc.cncb.ac.cn/gwh/Assembly/86073/show",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hipposideros_armiger__great_roundleaf_bat__HLhipArm2/loss_summary.tsv",
+  "sha256_last_660000": "fa3fa6c487229cb2f2f94ddef4df048f9357a590cf219afd6311a0be80d11c79"
+ },
+ {
+  "species": "Hipposideros galeritus",
+  "taxid": "58069",
+  "family": "Hipposideridae",
+  "primate": 0,
+  "tips": [
+   "Hipposideros_galeritus"
+  ],
+  "assembly": "Hipposideros_galeritus__Cantors_roundleaf_bat__HLhipGal1__GCA_004027415.1",
+  "accession": "GCA_004027415.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hipposideros_galeritus__Cantors_roundleaf_bat__HLhipGal1__GCA_004027415.1/loss_summary.tsv",
+  "sha256_last_660000": "345cd4668129a8d5bec08968dac8654bc7b20e391251422ad4e2efbf6522ce94"
+ },
+ {
+  "species": "Homo sapiens",
+  "taxid": "9606",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Homo_sapiens"
+  ],
+  "assembly": "Homo_sapiens__human__hg38__GCF_000001405.38",
+  "accession": "GCF_000001405.38",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Homo_sapiens__human__hg38__GCF_000001405.38/loss_summary.tsv",
+  "sha256_last_660000": "1104c2a80cc71a2bd754724c233bda6bed9c63e5620e9b99812b3b161243f16a"
+ },
+ {
+  "species": "Hoolock leuconedys",
+  "taxid": "593543",
+  "family": "Hylobatidae",
+  "primate": 1,
+  "tips": [
+   "Hoolock_leuconedys"
+  ],
+  "assembly": "Hoolock_leuconedys__eastern_hoolock_gibbon__HLhooLeu1__GCA_023748175.1",
+  "accession": "GCA_023748175.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hoolock_leuconedys__eastern_hoolock_gibbon__HLhooLeu1__GCA_023748175.1/loss_summary.tsv",
+  "sha256_last_660000": "dbdb0d01f654646f49cbe1e4bdf2cfed1a60f3f52ea898b39c2f8c26ff3cd800"
+ },
+ {
+  "species": "Hyaena hyaena",
+  "taxid": "95912",
+  "family": "Hyaenidae",
+  "primate": 0,
+  "tips": [
+   "Hyaena_hyaena"
+  ],
+  "assembly": "Hyaena_hyaena__striped_hyena__HLhyaHya1__GCA_003009895.1",
+  "accession": "GCA_003009895.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hyaena_hyaena__striped_hyena__HLhyaHya1__GCA_003009895.1/loss_summary.tsv",
+  "sha256_last_660000": "7b8f1703aca0b828c42613107e1434e868d83085858cbf6248f9cef90c3de6b7"
+ },
+ {
+  "species": "Hydrochoerus hydrochaeris",
+  "taxid": "10149",
+  "family": "Hydrochaeridae",
+  "primate": 0,
+  "tips": [
+   "Hydrochoerus_hydrochaeris"
+  ],
+  "assembly": "Hydrochoerus_hydrochaeris__capybara__HLhydHyd1__GCA_004027455.1",
+  "accession": "GCA_004027455.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hydrochoerus_hydrochaeris__capybara__HLhydHyd1__GCA_004027455.1/loss_summary.tsv",
+  "sha256_last_660000": "b292ec92d39e30c5891e449df2c114b8a291be08c719b7dae34b954e299ca370"
+ },
+ {
+  "species": "Hylobates agilis",
+  "taxid": "9579",
+  "family": "Hylobatidae",
+  "primate": 1,
+  "tips": [
+   "Hylobates_agilis"
+  ],
+  "assembly": "Hylobates_agilis__agile_gibbon__HLhylAgi1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hylobates_agilis__agile_gibbon__HLhylAgi1/loss_summary.tsv",
+  "sha256_last_660000": "41886ae6f2eac8e0fbe1515f08587c7c2787e5df55f5b61487392e6a716e8313"
+ },
+ {
+  "species": "Hylobates pileatus",
+  "taxid": "9589",
+  "family": "Hylobatidae",
+  "primate": 1,
+  "tips": [
+   "Hylobates_pileatus_b",
+   "Hylobates_pileatus_a"
+  ],
+  "assembly": "Hylobates_pileatus__pileated_gibbon__HLhylPil1__GCA_021498465.1",
+  "accession": "GCA_021498465.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hylobates_pileatus__pileated_gibbon__HLhylPil1__GCA_021498465.1/loss_summary.tsv",
+  "sha256_last_660000": "745355a8d0521614282cf84314434881b088112669c73469f2c205e3c5ec0b13"
+ },
+ {
+  "species": "Hystrix cristata",
+  "taxid": "10137",
+  "family": "Hystricidae",
+  "primate": 0,
+  "tips": [
+   "Hystrix_cristata"
+  ],
+  "assembly": "Hystrix_cristata__crested_porcupine__HLhysCri1__GCA_004026905.1",
+  "accession": "GCA_004026905.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Hystrix_cristata__crested_porcupine__HLhysCri1__GCA_004026905.1/loss_summary.tsv",
+  "sha256_last_660000": "c74378ab7c039d3010ce3ebf33d5b20a249a19cf81a86479853560efbf326084"
+ },
+ {
+  "species": "Ictidomys tridecemlineatus",
+  "taxid": "43179",
+  "family": "Sciuridae",
+  "primate": 0,
+  "tips": [
+   "Ictidomys_tridecemlineatus"
+  ],
+  "assembly": "Ictidomys_tridecemlineatus__Thirteen-lined_ground_squirrel__HLictTrid4B__GCA_052094965.1",
+  "accession": "GCA_052094965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ictidomys_tridecemlineatus__Thirteen-lined_ground_squirrel__HLictTrid4B__GCA_052094965.1/loss_summary.tsv",
+  "sha256_last_660000": "ca27be4b81be2c198043caff6f9d7578bc3643484a9b11d204a840eb95c58437"
+ },
+ {
+  "species": "Indri indri",
+  "taxid": "34827",
+  "family": "Indriidae",
+  "primate": 1,
+  "tips": [
+   "Indri_indri"
+  ],
+  "assembly": "Indri_indri__Indri__HLindInd1__GCA_004363605.1",
+  "accession": "GCA_004363605.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Indri_indri__Indri__HLindInd1__GCA_004363605.1/loss_summary.tsv",
+  "sha256_last_660000": "b165fc9a0270aa736c016a22a67b95532cff14f1d374893736ab1ffab10a3ce7"
+ },
+ {
+  "species": "Inia geoffrensis",
+  "taxid": "9725",
+  "family": "Iniidae",
+  "primate": 0,
+  "tips": [
+   "Inia_geoffrensis"
+  ],
+  "assembly": "Inia_geoffrensis__Boutu__HLiniGeo2B__GCA_036417475.1",
+  "accession": "GCA_036417475.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Inia_geoffrensis__Boutu__HLiniGeo2B__GCA_036417475.1/loss_summary.tsv",
+  "sha256_last_660000": "136504574f4d4c09547cf898b919b8b94885f33f5634355094b0154cdfa7de95"
+ },
+ {
+  "species": "Jaculus jaculus",
+  "taxid": "51337",
+  "family": "Dipodidae",
+  "primate": 0,
+  "tips": [
+   "Jaculus_jaculus"
+  ],
+  "assembly": "Jaculus_jaculus__lesser_Egyptian_jerboa__HLjacJac2__GCA_020740685.1",
+  "accession": "GCA_020740685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Jaculus_jaculus__lesser_Egyptian_jerboa__HLjacJac2__GCA_020740685.1/loss_summary.tsv",
+  "sha256_last_660000": "c8001dffab74df7247438e2db6a51f6c0fc895b83ef5228bce18fdaf1c0b4674"
+ },
+ {
+  "species": "Kogia breviceps",
+  "taxid": "27615",
+  "family": "Physeteridae",
+  "primate": 0,
+  "tips": [
+   "Kogia_breviceps"
+  ],
+  "assembly": "Kogia_breviceps__pygmy_sperm_whale__HLkogBre3__GCF_026419965.1",
+  "accession": "GCF_026419965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Kogia_breviceps__pygmy_sperm_whale__HLkogBre3__GCF_026419965.1/loss_summary.tsv",
+  "sha256_last_660000": "124f5c2f408498b8243b027c54a1902c32857fb1d0443787edd2e7d79f8c228e"
+ },
+ {
+  "species": "Lasiurus borealis",
+  "taxid": "258930",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Lasiurus_borealis"
+  ],
+  "assembly": "Lasiurus_borealis__red_bat__HLlasBor1__GCA_004026805.1",
+  "accession": "GCA_004026805.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lasiurus_borealis__red_bat__HLlasBor1__GCA_004026805.1/loss_summary.tsv",
+  "sha256_last_660000": "a6a869e76958f4e23d28e70401f86514d2cb5d3089cfa3783dc88360491a5bda"
+ },
+ {
+  "species": "Lemur catta",
+  "taxid": "9447",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Lemur_catta"
+  ],
+  "assembly": "Lemur_catta__Ring-tailed_lemur__HLlemCat2__GCF_020740605.2",
+  "accession": "GCF_020740605.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lemur_catta__Ring-tailed_lemur__HLlemCat2__GCF_020740605.2/loss_summary.tsv",
+  "sha256_last_660000": "e4b6854804ac289d740602d2784ddd6101b9288d13acaae52a77fd09f161dfc8"
+ },
+ {
+  "species": "Leontocebus fuscicollis",
+  "taxid": "9487",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Leontocebus_fuscicollis"
+  ],
+  "assembly": "Leontocebus_fuscicollis__Brown-headed_tamarin__HLleoFusc1__GCA_963575285.1",
+  "accession": "GCA_963575285.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Leontocebus_fuscicollis__Brown-headed_tamarin__HLleoFusc1__GCA_963575285.1/loss_summary.tsv",
+  "sha256_last_660000": "b60ffb711bcc8d48d8915c5be257addf971a5bcd0a185cb7e7f30186bd773fbc"
+ },
+ {
+  "species": "Leontopithecus chrysomelas",
+  "taxid": "57374",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Leontopithecus_chrysomelas"
+  ],
+  "assembly": "Leontopithecus_chrysomelas__golden-headed_lion_tamarin__HLleoChr1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Leontopithecus_chrysomelas__golden-headed_lion_tamarin__HLleoChr1/loss_summary.tsv",
+  "sha256_last_660000": "9ba3313ea57a9c5672095f2b0fd27df963156cbc735520a47af2a73a9ca6477e"
+ },
+ {
+  "species": "Leontopithecus rosalia",
+  "taxid": "30588",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Leontopithecus_rosalia"
+  ],
+  "assembly": "Leontopithecus_rosalia__Golden_lion_tamarin__HLleoRosa2A__GCA_054824895.1",
+  "accession": "GCA_054824895.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Leontopithecus_rosalia__Golden_lion_tamarin__HLleoRosa2A__GCA_054824895.1/loss_summary.tsv",
+  "sha256_last_660000": "011dcf2609a54933e237a70f1b2c38247abe70c25aac4e29587cf21544ca443d"
+ },
+ {
+  "species": "Leptonychotes weddellii",
+  "taxid": "9713",
+  "family": "Phocidae",
+  "primate": 0,
+  "tips": [
+   "Leptonychotes_weddellii"
+  ],
+  "assembly": "Leptonychotes_weddellii__Weddell_seal__HLlepWed2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Leptonychotes_weddellii__Weddell_seal__HLlepWed2/loss_summary.tsv",
+  "sha256_last_660000": "535bc823d23efe1254f956da4b6a9f8c4104cf695ee62877c68c7ca52a8d95fc"
+ },
+ {
+  "species": "Lepus americanus",
+  "taxid": "48086",
+  "family": "Leporidae",
+  "primate": 0,
+  "tips": [
+   "Lepus_americanus"
+  ],
+  "assembly": "Lepus_americanus__Snowshoe_hare__HLlepAmer2__GCA_055471105.1",
+  "accession": "GCA_055471105.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lepus_americanus__Snowshoe_hare__HLlepAmer2__GCA_055471105.1/loss_summary.tsv",
+  "sha256_last_660000": "d0ad737183f399f8adbd0d9a8c38cdb45565df4444cfdf13d72f9ad726d55d03"
+ },
+ {
+  "species": "Lipotes vexillifer",
+  "taxid": "118797",
+  "family": "Lipotidae",
+  "primate": 0,
+  "tips": [
+   "Lipotes_vexillifer"
+  ],
+  "assembly": "Lipotes_vexillifer__Yangtze_River_dolphin__lipVex1__GCF_000442215.1",
+  "accession": "GCF_000442215.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lipotes_vexillifer__Yangtze_River_dolphin__lipVex1__GCF_000442215.1/loss_summary.tsv",
+  "sha256_last_660000": "ad790c3866357d56d338961bd2ce971e17b57aff278804d60f2bec6f5350504b"
+ },
+ {
+  "species": "Lophocebus aterrimus",
+  "taxid": "75566",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Lophocebus_aterrimus"
+  ],
+  "assembly": "Lophocebus_aterrimus__Black_crested_mangabey__HLlopAte1__GCA_023783235.1",
+  "accession": "GCA_023783235.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lophocebus_aterrimus__Black_crested_mangabey__HLlopAte1__GCA_023783235.1/loss_summary.tsv",
+  "sha256_last_660000": "f7d016fc6468f3d735343284f90a3e9b58d6ab4fdb55899c2ef2bfe7e00e9c88"
+ },
+ {
+  "species": "Loris tardigradus",
+  "taxid": "9468",
+  "family": "Lorisidae",
+  "primate": 1,
+  "tips": [
+   "Loris_tardigradus"
+  ],
+  "assembly": "Loris_tardigradus__slender_loris__HLlorTar1__GCA_023783135.1",
+  "accession": "GCA_023783135.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Loris_tardigradus__slender_loris__HLlorTar1__GCA_023783135.1/loss_summary.tsv",
+  "sha256_last_660000": "dccae5228bb3988a85adcd18531bd8ec92add3e5f078f871dad88541250d9a25"
+ },
+ {
+  "species": "Loxodonta africana",
+  "taxid": "9785",
+  "family": "Elephantidae",
+  "primate": 0,
+  "tips": [
+   "Loxodonta_africana"
+  ],
+  "assembly": "Loxodonta_africana__African_savanna_elephant__HLloxAfr5A__GCA_030014295.1",
+  "accession": "GCA_030014295.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Loxodonta_africana__African_savanna_elephant__HLloxAfr5A__GCA_030014295.1/loss_summary.tsv",
+  "sha256_last_660000": "276b2ab2fe3e1607229854dbe67d2127e1229e0857c3306eeb189cd1d1ad6010"
+ },
+ {
+  "species": "Lycaon pictus",
+  "taxid": "9622",
+  "family": "Canidae",
+  "primate": 0,
+  "tips": [
+   "Lycaon_pictus"
+  ],
+  "assembly": "Lycaon_pictus__African_hunting_dog__HLlycPict4B__GCA_040955645.1",
+  "accession": "GCA_040955645.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lycaon_pictus__African_hunting_dog__HLlycPict4B__GCA_040955645.1/loss_summary.tsv",
+  "sha256_last_660000": "63171abbe387e72476102b6a19bbc5da809c46be0d21b58dbf94763094bc16b5"
+ },
+ {
+  "species": "Lyroderma lyra",
+  "taxid": "3371112",
+  "family": "Megadermatidae",
+  "primate": 0,
+  "tips": [
+   "Megaderma_lyra"
+  ],
+  "assembly": "Lyroderma_lyra__Indian_false_vampire__HLlyrLyr4",
+  "accession": "https://ngdc.cncb.ac.cn/gwh/Assembly/86075/show",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Lyroderma_lyra__Indian_false_vampire__HLlyrLyr4/loss_summary.tsv",
+  "sha256_last_660000": "ca670e81262e0e4571ba4612cdfd83aa0128600d6e85b441a9999df952e41573"
+ },
+ {
+  "species": "Macaca arctoides",
+  "taxid": "9540",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_arctoides"
+  ],
+  "assembly": "Macaca_arctoides__stump-tailed_macaque__HLmacArc1__GCA_021188215.1",
+  "accession": "GCA_021188215.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_arctoides__stump-tailed_macaque__HLmacArc1__GCA_021188215.1/loss_summary.tsv",
+  "sha256_last_660000": "3e66731c00fb77c731788f38b0244f31895916aed8888114c812a9c0e5104c5c"
+ },
+ {
+  "species": "Macaca assamensis",
+  "taxid": "9551",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_assamensis"
+  ],
+  "assembly": "Macaca_assamensis__Assam_macaque__HLmacAss1__GCA_023783095.1",
+  "accession": "GCA_023783095.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_assamensis__Assam_macaque__HLmacAss1__GCA_023783095.1/loss_summary.tsv",
+  "sha256_last_660000": "b78623a16655e461919658b1a13aaf2664135f12a07662a4678b21d69b029029"
+ },
+ {
+  "species": "Macaca cyclopis",
+  "taxid": "78449",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_cyclopis"
+  ],
+  "assembly": "Macaca_cyclopis__Taiwan_macaque__HLmacCyc1__GCA_026956025.1",
+  "accession": "GCA_026956025.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_cyclopis__Taiwan_macaque__HLmacCyc1__GCA_026956025.1/loss_summary.tsv",
+  "sha256_last_660000": "21c0e113f9cbf0a7d85b6f3065903cf796f3b5b51f196803f36836fe60d2d557"
+ },
+ {
+  "species": "Macaca fascicularis",
+  "taxid": "9541",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_fascicularis"
+  ],
+  "assembly": "Macaca_fascicularis__Crab-eating_macaque__HLmacFas8__GCF_037993035.1",
+  "accession": "GCF_037993035.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_fascicularis__Crab-eating_macaque__HLmacFas8__GCF_037993035.1/loss_summary.tsv",
+  "sha256_last_660000": "e257430aad90694773942cf6e6b91934dbebfaa560f8e20353f8cd7df9962e50"
+ },
+ {
+  "species": "Macaca fuscata",
+  "taxid": "9542",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_fuscata"
+  ],
+  "assembly": "Macaca_fuscata__Japanese_macaque__HLmacFus1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_fuscata__Japanese_macaque__HLmacFus1/loss_summary.tsv",
+  "sha256_last_660000": "8e5dfa387ec13e7d630b2f1c5c3fac7a335face36a0efc372ef0b5af99d8adcd"
+ },
+ {
+  "species": "Macaca mulatta",
+  "taxid": "9544",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_mulatta"
+  ],
+  "assembly": "Macaca_mulatta__Rhesus_monkey__HLmacMula11__GCF_049350105.2",
+  "accession": "GCF_049350105.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_mulatta__Rhesus_monkey__HLmacMula11__GCF_049350105.2/loss_summary.tsv",
+  "sha256_last_660000": "5d0b4fd5c33d7f115805001f43d4c66854deb590e87ccf034ff01bc9dc786163"
+ },
+ {
+  "species": "Macaca nemestrina",
+  "taxid": "9545",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_nemestrina"
+  ],
+  "assembly": "Macaca_nemestrina__Pig-tailed_macaque__HLmacNeme2A__GCF_043159975.1",
+  "accession": "GCF_043159975.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_nemestrina__Pig-tailed_macaque__HLmacNeme2A__GCF_043159975.1/loss_summary.tsv",
+  "sha256_last_660000": "6a4d221587eb3a2383a0b8c8007a162f5454903eb6c0a489504e7c58cd017c6c"
+ },
+ {
+  "species": "Macaca nigra",
+  "taxid": "54600",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_nigra"
+  ],
+  "assembly": "Macaca_nigra__Celebes_crested_macaque__HLmacNir1__GCA_928851695.1",
+  "accession": "GCA_928851695.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_nigra__Celebes_crested_macaque__HLmacNir1__GCA_928851695.1/loss_summary.tsv",
+  "sha256_last_660000": "725a9d21c6a66c7e63a0094d7e995adf96c714611091b558517f0d4f3a284416"
+ },
+ {
+  "species": "Macaca silenus",
+  "taxid": "54601",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_silenus"
+  ],
+  "assembly": "Macaca_silenus__liontail_macaque__HLmacSil1__GCA_023807365.1",
+  "accession": "GCA_023807365.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_silenus__liontail_macaque__HLmacSil1__GCA_023807365.1/loss_summary.tsv",
+  "sha256_last_660000": "7e94a6216e4c5f2e71a825bdf7b7564cc6e4b4add1e02d4d5492307999b540a6"
+ },
+ {
+  "species": "Macaca thibetana thibetana",
+  "taxid": "257877",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Macaca_thibetana"
+  ],
+  "assembly": "Macaca_thibetana_thibetana__Pere_Davids_macaque__HLmacThiThi1__GCF_024542745.1",
+  "accession": "GCF_024542745.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macaca_thibetana_thibetana__Pere_Davids_macaque__HLmacThiThi1__GCF_024542745.1/loss_summary.tsv",
+  "sha256_last_660000": "6fc99f9adaae770950b65aa4115df49611b5d0057134335a80daed56a0aa21a6"
+ },
+ {
+  "species": "Macroglossus sobrinus",
+  "taxid": "326083",
+  "family": "Pteropodidae",
+  "primate": 0,
+  "tips": [
+   "Macroglossus_sobrinus"
+  ],
+  "assembly": "Macroglossus_sobrinus__Long-tongued_fruit_bat__HLmacSob1__GCA_004027375.1",
+  "accession": "GCA_004027375.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Macroglossus_sobrinus__Long-tongued_fruit_bat__HLmacSob1__GCA_004027375.1/loss_summary.tsv",
+  "sha256_last_660000": "354346678a1538b3fceaea192240be5187819a83fe56797543e273c94be21ca9"
+ },
+ {
+  "species": "Mandrillus leucophaeus",
+  "taxid": "9568",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Mandrillus_leucophaeus"
+  ],
+  "assembly": "Mandrillus_leucophaeus__drill__HLmanLeu2__GCA_023783495.1",
+  "accession": "GCA_023783495.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mandrillus_leucophaeus__drill__HLmanLeu2__GCA_023783495.1/loss_summary.tsv",
+  "sha256_last_660000": "154a3734bc11e7a5057fe4ba16a67d2d94c9c8ea7b51ce6798084870db2ada1f"
+ },
+ {
+  "species": "Mandrillus sphinx",
+  "taxid": "9561",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Mandrillus_sphinx"
+  ],
+  "assembly": "Mandrillus_sphinx__mandrill__HLmanSph3__GCA_023783085.1",
+  "accession": "GCA_023783085.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mandrillus_sphinx__mandrill__HLmanSph3__GCA_023783085.1/loss_summary.tsv",
+  "sha256_last_660000": "7e59879f4044727c765b4ff2f30443de2ba070f90c07bb7dcc9bc33ece2ac272"
+ },
+ {
+  "species": "Manis javanica",
+  "taxid": "9974",
+  "family": "Manidae",
+  "primate": 0,
+  "tips": [
+   "Manis_javanica"
+  ],
+  "assembly": "Manis_javanica__Malayan_pangolin__HLmanJava4__GCF_040802235.1",
+  "accession": "GCF_040802235.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Manis_javanica__Malayan_pangolin__HLmanJava4__GCF_040802235.1/loss_summary.tsv",
+  "sha256_last_660000": "db66c4580a105e1183cae0c227e95712595beb1db06dca0053808b86a462b68e"
+ },
+ {
+  "species": "Manis pentadactyla",
+  "taxid": "143292",
+  "family": "Manidae",
+  "primate": 0,
+  "tips": [
+   "Manis_pentadactyla"
+  ],
+  "assembly": "Manis_pentadactyla__Chinese_pangolin__HLmanPen4__GCF_030020395.1",
+  "accession": "GCF_030020395.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Manis_pentadactyla__Chinese_pangolin__HLmanPen4__GCF_030020395.1/loss_summary.tsv",
+  "sha256_last_660000": "754520672889d8b606dad93eeb4fa67f98bfe8bfe93e0b3150b532760378138b"
+ },
+ {
+  "species": "Marmota marmota marmota",
+  "taxid": "9994",
+  "family": "Sciuridae",
+  "primate": 0,
+  "tips": [
+   "Marmota_marmota"
+  ],
+  "assembly": "Marmota_marmota_marmota__Alpine_marmot__HLmarMar1__GCA_001458135.1",
+  "accession": "GCA_001458135.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Marmota_marmota_marmota__Alpine_marmot__HLmarMar1__GCA_001458135.1/loss_summary.tsv",
+  "sha256_last_660000": "9887076ec91bc6ae529bdea19f13222aa34ab3f9d18a7fcd4e5e96c1008ccaa7"
+ },
+ {
+  "species": "Mellivora capensis",
+  "taxid": "9664",
+  "family": "Mustelidae",
+  "primate": 0,
+  "tips": [
+   "Mellivora_capensis"
+  ],
+  "assembly": "Mellivora_capensis__ratel__HLmelCap1__GCA_004024625.1",
+  "accession": "GCA_004024625.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mellivora_capensis__ratel__HLmelCap1__GCA_004024625.1/loss_summary.tsv",
+  "sha256_last_660000": "c9e0f7a360897ec4d5856a08c1e17a6d4c0f1395c8d31c034944d0be4e030faf"
+ },
+ {
+  "species": "Meriones unguiculatus",
+  "taxid": "10047",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Meriones_unguiculatus"
+  ],
+  "assembly": "Meriones_unguiculatus__Mongolian_gerbil__HLmerUng2__GCF_030254825.1",
+  "accession": "GCF_030254825.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Meriones_unguiculatus__Mongolian_gerbil__HLmerUng2__GCF_030254825.1/loss_summary.tsv",
+  "sha256_last_660000": "a84142b1662a438c5fa61357b648a263df947e9cdb7bd4f2ed6465336545b4e8"
+ },
+ {
+  "species": "Mesocricetus auratus",
+  "taxid": "10036",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Mesocricetus_auratus"
+  ],
+  "assembly": "Mesocricetus_auratus__Golden_hamster__HLmesAura4__GCA_056461545.1",
+  "accession": "GCA_056461545.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mesocricetus_auratus__Golden_hamster__HLmesAura4__GCA_056461545.1/loss_summary.tsv",
+  "sha256_last_660000": "a250b9a028731fcbf038dae2c8d9b8088bc1313690bf40dbb6c1744677d67d46"
+ },
+ {
+  "species": "Mesoplodon bidens",
+  "taxid": "48745",
+  "family": "Ziphiidae",
+  "primate": 0,
+  "tips": [
+   "Mesoplodon_bidens"
+  ],
+  "assembly": "Mesoplodon_bidens__Sowerbys_beaked_whale__HLmesBid2B__GCA_964148845.1",
+  "accession": "GCA_964148845.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mesoplodon_bidens__Sowerbys_beaked_whale__HLmesBid2B__GCA_964148845.1/loss_summary.tsv",
+  "sha256_last_660000": "73da77ba7df30032b8a48167fb0788dd4c59b6becbf90950a40d2b376fc3edc3"
+ },
+ {
+  "species": "Microcebus murinus",
+  "taxid": "30608",
+  "family": "Cheirogaleidae",
+  "primate": 1,
+  "tips": [
+   "Microcebus_murinus"
+  ],
+  "assembly": "Microcebus_murinus__Gray_mouse_lemur__HLmicMuri4A__GCF_040939455.1",
+  "accession": "GCF_040939455.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Microcebus_murinus__Gray_mouse_lemur__HLmicMuri4A__GCF_040939455.1/loss_summary.tsv",
+  "sha256_last_660000": "c6606caa3f7f9a53fd584d91c90a44fa3e16fbdb5df260a110eabdec26b3b526"
+ },
+ {
+  "species": "Micronycteris hirsuta",
+  "taxid": "148065",
+  "family": "Phyllostomidae",
+  "primate": 0,
+  "tips": [
+   "Micronycteris_hirsuta"
+  ],
+  "assembly": "Micronycteris_hirsuta__hairy_big-eared_bat__HLmicHir1__GCA_004026765.1",
+  "accession": "GCA_004026765.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Micronycteris_hirsuta__hairy_big-eared_bat__HLmicHir1__GCA_004026765.1/loss_summary.tsv",
+  "sha256_last_660000": "bb201113d0565a19015f25433ba4a534ce96f0412824663df9c0b8fbb2b6a758"
+ },
+ {
+  "species": "Microtus ochrogaster",
+  "taxid": "79684",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Microtus_ochrogaster"
+  ],
+  "assembly": "Microtus_ochrogaster__prairie_vole__micOch1__GCF_000317375.1",
+  "accession": "GCF_000317375.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Microtus_ochrogaster__prairie_vole__micOch1__GCF_000317375.1/loss_summary.tsv",
+  "sha256_last_660000": "78bf209210f15a8780268a0d9e5bc846b7cee1a0e1a73927ec5b837aed9ed4b5"
+ },
+ {
+  "species": "Miniopterus natalensis",
+  "taxid": "291302",
+  "family": "Miniopteridae",
+  "primate": 0,
+  "tips": [
+   "Miniopterus_natalensis"
+  ],
+  "assembly": "Miniopterus_natalensis__Natal_long-fingered_bat__HLminNat2B__GCA_054644305.1",
+  "accession": "GCA_054644305.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Miniopterus_natalensis__Natal_long-fingered_bat__HLminNat2B__GCA_054644305.1/loss_summary.tsv",
+  "sha256_last_660000": "4e8b95c1701161979fdba6274eb0765589654999f39c722aeee9e38c8db5c520"
+ },
+ {
+  "species": "Miniopterus schreibersii",
+  "taxid": "9433",
+  "family": "Miniopteridae",
+  "primate": 0,
+  "tips": [
+   "Miniopterus_schreibersii"
+  ],
+  "assembly": "Miniopterus_schreibersii__Schreibers_long-fingered_bat__HLminSchr3B__GCA_964145185.2",
+  "accession": "GCA_964145185.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Miniopterus_schreibersii__Schreibers_long-fingered_bat__HLminSchr3B__GCA_964145185.2/loss_summary.tsv",
+  "sha256_last_660000": "7ffaec06849b6d0b322e4547d785c2929d53bb1536b164226ae764b7fb99fd5b"
+ },
+ {
+  "species": "Mirounga angustirostris",
+  "taxid": "9716",
+  "family": "Phocidae",
+  "primate": 0,
+  "tips": [
+   "Mirounga_angustirostris"
+  ],
+  "assembly": "Mirounga_angustirostris__Northern_elephant_seal__HLmirAng2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mirounga_angustirostris__Northern_elephant_seal__HLmirAng2/loss_summary.tsv",
+  "sha256_last_660000": "49d8ee9e359c4a404c1cbe8fba31d8bfc19b02fd1abf2f5e7f614516a2f8db50"
+ },
+ {
+  "species": "Mirza zaza",
+  "taxid": "339999",
+  "family": "Cheirogaleidae",
+  "primate": 1,
+  "tips": [
+   "Mirza_zaza"
+  ],
+  "assembly": "Mirza_zaza__Northern_giant_mouse_lemur__HLmirZaz1__GCA_008750895.1",
+  "accession": "GCA_008750895.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mirza_zaza__Northern_giant_mouse_lemur__HLmirZaz1__GCA_008750895.1/loss_summary.tsv",
+  "sha256_last_660000": "d2a3a77c3c77cf668e672c4c13944d75a32c23321dd4714e8931e9c82f2d71cf"
+ },
+ {
+  "species": "Monodon monoceros",
+  "taxid": "40151",
+  "family": "Monodontidae",
+  "primate": 0,
+  "tips": [
+   "Monodon_monoceros"
+  ],
+  "assembly": "Monodon_monoceros__narwhal__HLmonMon2__GCA_005190385.3",
+  "accession": "GCA_005190385.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Monodon_monoceros__narwhal__HLmonMon2__GCA_005190385.3/loss_summary.tsv",
+  "sha256_last_660000": "095b0a294bb8a548ed7e7c49cdda872dd36d341d297862eb7ab3bf94d82c78da"
+ },
+ {
+  "species": "Mormoops blainvillei",
+  "taxid": "118852",
+  "family": "Mormoopidae",
+  "primate": 0,
+  "tips": [
+   "Mormoops_blainvillei"
+  ],
+  "assembly": "Mormoops_blainvillei__Antillean_ghost-faced_bat__HLmorBla1__GCA_004026545.1",
+  "accession": "GCA_004026545.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mormoops_blainvillei__Antillean_ghost-faced_bat__HLmorBla1__GCA_004026545.1/loss_summary.tsv",
+  "sha256_last_660000": "1dc3533f30e3d990f72befe142045a9431519c638af17476def6701ecc7a0b95"
+ },
+ {
+  "species": "Moschus moschiferus",
+  "taxid": "68415",
+  "family": "Moschidae",
+  "primate": 0,
+  "tips": [
+   "Moschus_moschiferus"
+  ],
+  "assembly": "Moschus_moschiferus__Siberian_musk_deer__HLmosMos1__GCA_004024705.2",
+  "accession": "GCA_004024705.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Moschus_moschiferus__Siberian_musk_deer__HLmosMos1__GCA_004024705.2/loss_summary.tsv",
+  "sha256_last_660000": "f4edf1926bf73e3d03d4a11e650e2593e450cb800e51d573ca97c1e9e83cefa6"
+ },
+ {
+  "species": "Mungos mungo",
+  "taxid": "210652",
+  "family": "Herpestidae",
+  "primate": 0,
+  "tips": [
+   "Mungos_mungo"
+  ],
+  "assembly": "Mungos_mungo__banded_mongoose__HLmunMug1__GCA_004023785.1",
+  "accession": "GCA_004023785.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mungos_mungo__banded_mongoose__HLmunMug1__GCA_004023785.1/loss_summary.tsv",
+  "sha256_last_660000": "255239738091df56e0a4190e0cd41601d7fe62cd89ddc53c35bf5fed352fc62f"
+ },
+ {
+  "species": "Murina feae",
+  "taxid": "1453894",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Murina_feae"
+  ],
+  "assembly": "Murina_feae__Little_tube-nosed_bat__HLmurAurFea1__GCA_004026665.1",
+  "accession": "GCA_004026665.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Murina_feae__Little_tube-nosed_bat__HLmurAurFea1__GCA_004026665.1/loss_summary.tsv",
+  "sha256_last_660000": "fd13e6f3cd9edf1cf9277dd770cdf7a93a5a636279991d3b2fb8f5fad085d7e1"
+ },
+ {
+  "species": "Mus caroli",
+  "taxid": "10089",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Mus_caroli"
+  ],
+  "assembly": "Mus_caroli__Ryukyu_mouse__HLmusCar1__GCA_900094665.2",
+  "accession": "GCA_900094665.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mus_caroli__Ryukyu_mouse__HLmusCar1__GCA_900094665.2/loss_summary.tsv",
+  "sha256_last_660000": "7881cfbdca2f91361ce30d363e2566e65b5337390c0be05efb17f9f68998b624"
+ },
+ {
+  "species": "Mus musculus molossinus",
+  "taxid": "57486",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Mus_musculus"
+  ],
+  "assembly": "Mus_musculus_molossinus__Japanese_wild_mouse__HLmusMusMol40__GCA_921999095.1",
+  "accession": "GCA_921999095.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mus_musculus_molossinus__Japanese_wild_mouse__HLmusMusMol40__GCA_921999095.1/loss_summary.tsv",
+  "sha256_last_660000": "c9943bb45cf86c19d15dc15cce04e1da6c853be4f1fe0716f97859035264e877"
+ },
+ {
+  "species": "Mus pahari",
+  "taxid": "10093",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Mus_pahari"
+  ],
+  "assembly": "Mus_pahari__shrew_mouse__HLmusPah1__GCA_900095145.2",
+  "accession": "GCA_900095145.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mus_pahari__shrew_mouse__HLmusPah1__GCA_900095145.2/loss_summary.tsv",
+  "sha256_last_660000": "90dc89b7d5992325812594ab9e0c7c1d0ba87658d81b6d362db71160a1bcf216"
+ },
+ {
+  "species": "Mus spretus",
+  "taxid": "10096",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Mus_spretus"
+  ],
+  "assembly": "Mus_spretus__Western_wild_mouse__HLmusSpr2__GCA_921997135.2",
+  "accession": "GCA_921997135.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mus_spretus__Western_wild_mouse__HLmusSpr2__GCA_921997135.2/loss_summary.tsv",
+  "sha256_last_660000": "0c1f936a4d3c40a999efdf6bfa72c51b4fd6ee150f5182c7ff0ec98a257f464b"
+ },
+ {
+  "species": "Muscardinus avellanarius",
+  "taxid": "39082",
+  "family": "Gliridae",
+  "primate": 0,
+  "tips": [
+   "Muscardinus_avellanarius"
+  ],
+  "assembly": "Muscardinus_avellanarius__Hazel_dormouse__HLmusAvel2__GCA_963383645.1",
+  "accession": "GCA_963383645.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Muscardinus_avellanarius__Hazel_dormouse__HLmusAvel2__GCA_963383645.1/loss_summary.tsv",
+  "sha256_last_660000": "041e6c92be897c9b569179cc73a7bc2689d6257b395982846a8628a6e8c23a41"
+ },
+ {
+  "species": "Mustela putorius furo",
+  "taxid": "9669",
+  "family": "Mustelidae",
+  "primate": 0,
+  "tips": [
+   "Mustela_putorius"
+  ],
+  "assembly": "Mustela_putorius_furo__domestic_ferret__HLmusFur2__GCA_011764305.1",
+  "accession": "GCA_011764305.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Mustela_putorius_furo__domestic_ferret__HLmusFur2__GCA_011764305.1/loss_summary.tsv",
+  "sha256_last_660000": "45a4b437f0261eda0bac73226fde201819e158b01a7559233072f4931da8be1f"
+ },
+ {
+  "species": "Myocastor coypus",
+  "taxid": "10157",
+  "family": "Myocastoridae",
+  "primate": 0,
+  "tips": [
+   "Myocastor_coypus"
+  ],
+  "assembly": "Myocastor_coypus__coypu__HLmyoCoy2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Myocastor_coypus__coypu__HLmyoCoy2/loss_summary.tsv",
+  "sha256_last_660000": "9d27906d853f2218bf41b0b2bfddd75fc9907c5e66d88831e9fa5ce647114c9d"
+ },
+ {
+  "species": "Myotis brandtii",
+  "taxid": "109478",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Myotis_brandtii"
+  ],
+  "assembly": "Myotis_brandtii__Brandts_myotis_bat__myoBra1__GCF_000412655.1",
+  "accession": "GCF_000412655.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Myotis_brandtii__Brandts_myotis_bat__myoBra1__GCF_000412655.1/loss_summary.tsv",
+  "sha256_last_660000": "77d93b6b7016da6b1f7e037184198801e2a1f0a2900a1234039d3658803b6e04"
+ },
+ {
+  "species": "Myotis davidii",
+  "taxid": "225400",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Myotis_davidii"
+  ],
+  "assembly": "Myotis_davidii__Davids_myotis_bat__myoDav1__GCF_000327345.1",
+  "accession": "GCF_000327345.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Myotis_davidii__Davids_myotis_bat__myoDav1__GCF_000327345.1/loss_summary.tsv",
+  "sha256_last_660000": "ff737a13aec9cbdf63d508ae491cc001f8ceb43981a73d38cc053d834560affb"
+ },
+ {
+  "species": "Myotis lucifugus",
+  "taxid": "59463",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Myotis_lucifugus"
+  ],
+  "assembly": "Myotis_lucifugus__little_brown_bat__HLmyoLuc2__GCA_048340685.1",
+  "accession": "GCA_048340685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Myotis_lucifugus__little_brown_bat__HLmyoLuc2__GCA_048340685.1/loss_summary.tsv",
+  "sha256_last_660000": "72895f18dad54fb21cfd1a72dde82f0b21f92986e9e5ead0f1501c7473ed7e66"
+ },
+ {
+  "species": "Myotis myotis",
+  "taxid": "51298",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Myotis_myotis"
+  ],
+  "assembly": "Myotis_myotis__greater_mouse-eared_bat__HLmyoMyo6__GCA_014108235.1",
+  "accession": "GCA_014108235.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Myotis_myotis__greater_mouse-eared_bat__HLmyoMyo6__GCA_014108235.1/loss_summary.tsv",
+  "sha256_last_660000": "1e2b99e9c803a27819d8485661c75bbd9d6ccddffdbf7f979ec08f6d6884aa8b"
+ },
+ {
+  "species": "Myrmecophaga tridactyla",
+  "taxid": "71006",
+  "family": "Myrmecophagidae",
+  "primate": 0,
+  "tips": [
+   "Myrmecophaga_tridactyla"
+  ],
+  "assembly": "Myrmecophaga_tridactyla__giant_anteater__HLmyrTri2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Myrmecophaga_tridactyla__giant_anteater__HLmyrTri2/loss_summary.tsv",
+  "sha256_last_660000": "d397c6df20f6dbf9ee6c536a240aa14c2f845cae2a1a3972c55197da67a4efde"
+ },
+ {
+  "species": "Nannospalax galili",
+  "taxid": "1026970",
+  "family": "Spalacidae",
+  "primate": 0,
+  "tips": [
+   "Nannospalax_galili"
+  ],
+  "assembly": "Nannospalax_galili__Upper_Galilee_mountains_blind_mole_rat__nanGal1__GCF_000622305.1",
+  "accession": "GCF_000622305.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nannospalax_galili__Upper_Galilee_mountains_blind_mole_rat__nanGal1__GCF_000622305.1/loss_summary.tsv",
+  "sha256_last_660000": "70aa90ee5eefa0a9c89cd65f2a60318b3cc47344b6e06bc44e561f96a7358876"
+ },
+ {
+  "species": "Nasalis larvatus",
+  "taxid": "43780",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Nasalis_larvatus"
+  ],
+  "assembly": "Nasalis_larvatus__Proboscis_monkey__HLnasLarv2__GCA_047834645.1",
+  "accession": "GCA_047834645.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nasalis_larvatus__Proboscis_monkey__HLnasLarv2__GCA_047834645.1/loss_summary.tsv",
+  "sha256_last_660000": "d4a7c5490171e9cbcfdf99043f18daf424f945184a8582c80b770b05138388c1"
+ },
+ {
+  "species": "Neomonachus schauinslandi",
+  "taxid": "29088",
+  "family": "Phocidae",
+  "primate": 0,
+  "tips": [
+   "Neomonachus_schauinslandi"
+  ],
+  "assembly": "Neomonachus_schauinslandi__Hawaiian_monk_seal__HLneoSch2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Neomonachus_schauinslandi__Hawaiian_monk_seal__HLneoSch2/loss_summary.tsv",
+  "sha256_last_660000": "1d63fbc65718e18a1f5c696362eb732c1d32d6872b45bb937b4e93bc90d0a86a"
+ },
+ {
+  "species": "Nesogale talazaci",
+  "taxid": "176115",
+  "family": "Tenrecidae",
+  "primate": 0,
+  "tips": [
+   "Microgale_talazaci"
+  ],
+  "assembly": "Nesogale_talazaci__Talazacs_shrew_tenrec__HLmicTal1__GCA_004026705.1",
+  "accession": "GCA_004026705.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nesogale_talazaci__Talazacs_shrew_tenrec__HLmicTal1__GCA_004026705.1/loss_summary.tsv",
+  "sha256_last_660000": "2649954bc430f9d5e358dda855d6c0a9c773633c2c9e39d4a066391392da294c"
+ },
+ {
+  "species": "Nilgiritragus hylocrius",
+  "taxid": "330464",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Hemitragus_hylocrius"
+  ],
+  "assembly": "Nilgiritragus_hylocrius__Nilgiri_tahr__HLhemHyl1__GCA_004026825.1",
+  "accession": "GCA_004026825.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nilgiritragus_hylocrius__Nilgiri_tahr__HLhemHyl1__GCA_004026825.1/loss_summary.tsv",
+  "sha256_last_660000": "a603460138abb4aa4aab96daf7d6936cae9e56bbaaf703a03638eaa61675e1a2"
+ },
+ {
+  "species": "Noctilio leporinus",
+  "taxid": "94963",
+  "family": "Noctilionidae",
+  "primate": 0,
+  "tips": [
+   "Noctilio_leporinus"
+  ],
+  "assembly": "Noctilio_leporinus__greater_bulldog_bat__HLnocLep2__GCA_985617315.1",
+  "accession": "GCA_985617315.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Noctilio_leporinus__greater_bulldog_bat__HLnocLep2__GCA_985617315.1/loss_summary.tsv",
+  "sha256_last_660000": "fcfdddbb231ecd1f0a4228bc71d92bc23c60a5b42a4418f4fd8d4e56274e0601"
+ },
+ {
+  "species": "Nomascus siki",
+  "taxid": "9586",
+  "family": "Hylobatidae",
+  "primate": 1,
+  "tips": [
+   "Nomascus_siki_b",
+   "Nomascus_siki_a"
+  ],
+  "assembly": "Nomascus_siki__southern_white-cheeked_gibbon__HLnomSik1__GCA_023783065.1",
+  "accession": "GCA_023783065.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nomascus_siki__southern_white-cheeked_gibbon__HLnomSik1__GCA_023783065.1/loss_summary.tsv",
+  "sha256_last_660000": "666921ebcf22696da90e10417d98267c5ba2d2b547000b3408e657696693cbd5"
+ },
+ {
+  "species": "Nyctereutes procyonoides",
+  "taxid": "34880",
+  "family": "Canidae",
+  "primate": 0,
+  "tips": [
+   "Nyctereutes_procyonoides"
+  ],
+  "assembly": "Nyctereutes_procyonoides__raccoon_dog__HLnycPro4__GCA_905146905.1",
+  "accession": "GCA_905146905.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nyctereutes_procyonoides__raccoon_dog__HLnycPro4__GCA_905146905.1/loss_summary.tsv",
+  "sha256_last_660000": "f432d6ed0b1d3603fbd6a401e08822ce686838a07d60fb66507fb5268096b9aa"
+ },
+ {
+  "species": "Nycticebus bengalensis",
+  "taxid": "261741",
+  "family": "Lorisidae",
+  "primate": 1,
+  "tips": [
+   "Nycticebus_bengalensis"
+  ],
+  "assembly": "Nycticebus_bengalensis__Bengal_slow_loris__HLnycBen1__GCA_023898255.1",
+  "accession": "GCA_023898255.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nycticebus_bengalensis__Bengal_slow_loris__HLnycBen1__GCA_023898255.1/loss_summary.tsv",
+  "sha256_last_660000": "6ea19146a0e21f8f429a7d25133907af2cebda41c173670ebfcaf5cac36513f4"
+ },
+ {
+  "species": "Nycticebus coucang",
+  "taxid": "9470",
+  "family": "Lorisidae",
+  "primate": 1,
+  "tips": [
+   "Nycticebus_coucang"
+  ],
+  "assembly": "Nycticebus_coucang__slow_loris__HLnycCou2__GCF_027406575.1",
+  "accession": "GCF_027406575.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Nycticebus_coucang__slow_loris__HLnycCou2__GCF_027406575.1/loss_summary.tsv",
+  "sha256_last_660000": "38c29e7dddf17765392ba3ba6f1a35997a2a3371262e4ebfa96c3dfa42256a88"
+ },
+ {
+  "species": "Ochotona princeps",
+  "taxid": "9978",
+  "family": "Ochotonidae",
+  "primate": 0,
+  "tips": [
+   "Ochotona_princeps"
+  ],
+  "assembly": "Ochotona_princeps__American_pika__HLochPri4__GCF_030435755.1",
+  "accession": "GCF_030435755.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ochotona_princeps__American_pika__HLochPri4__GCF_030435755.1/loss_summary.tsv",
+  "sha256_last_660000": "984f34cc6b9bf3b3b5bfad2072d82bdfeac7a50ba828d737e7d88709213181b7"
+ },
+ {
+  "species": "Octodon degus",
+  "taxid": "10160",
+  "family": "Octodontidae",
+  "primate": 0,
+  "tips": [
+   "Octodon_degus"
+  ],
+  "assembly": "Octodon_degus__degu__octDeg1__GCF_000260255.1",
+  "accession": "GCF_000260255.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Octodon_degus__degu__octDeg1__GCF_000260255.1/loss_summary.tsv",
+  "sha256_last_660000": "90760b17351f8040734110990ca210eb060beaa89106b35580051b2a54258e86"
+ },
+ {
+  "species": "Odobenus rosmarus",
+  "taxid": "9707",
+  "family": "Odobenidae",
+  "primate": 0,
+  "tips": [
+   "Odobenus_rosmarus"
+  ],
+  "assembly": "Odobenus_rosmarus__walrus__HLodoRos1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Odobenus_rosmarus__walrus__HLodoRos1/loss_summary.tsv",
+  "sha256_last_660000": "f2b00b5d1573d715d7d3aa7c382d23e3a929add005b608e86a7a40fa7ed08fe9"
+ },
+ {
+  "species": "Odocoileus virginianus",
+  "taxid": "9874",
+  "family": "Cervidae",
+  "primate": 0,
+  "tips": [
+   "Odocoileus_virginianus"
+  ],
+  "assembly": "Odocoileus_virginianus__White-tailed_deer__HLodoVirg4__GCF_023699985.2",
+  "accession": "GCF_023699985.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Odocoileus_virginianus__White-tailed_deer__HLodoVirg4__GCF_023699985.2/loss_summary.tsv",
+  "sha256_last_660000": "ce9b97e83c6c8d674e7a413028c7c503ca26d678fcba5afa00e86df1906a2940"
+ },
+ {
+  "species": "Okapia johnstoni",
+  "taxid": "86973",
+  "family": "Giraffidae",
+  "primate": 0,
+  "tips": [
+   "Okapia_johnstoni"
+  ],
+  "assembly": "Okapia_johnstoni__okapi__HLokaJoh3__GCA_024291935.1",
+  "accession": "GCA_024291935.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Okapia_johnstoni__okapi__HLokaJoh3__GCA_024291935.1/loss_summary.tsv",
+  "sha256_last_660000": "f8f6bb9f1984094b0f6207ef6f16ff9fdf10cb5c7d8d45b259577258abef756c"
+ },
+ {
+  "species": "Ondatra zibethicus",
+  "taxid": "10060",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Ondatra_zibethicus"
+  ],
+  "assembly": "Ondatra_zibethicus__muskrat__HLondZib1__GCA_004026605.1",
+  "accession": "GCA_004026605.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ondatra_zibethicus__muskrat__HLondZib1__GCA_004026605.1/loss_summary.tsv",
+  "sha256_last_660000": "a48d2453cc4bfb74b957b10ff3f93d92df683314365f2c56e8a1f953de84d80a"
+ },
+ {
+  "species": "Onychomys torridus",
+  "taxid": "38674",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Onychomys_torridus"
+  ],
+  "assembly": "Onychomys_torridus__southern_grasshopper_mouse__HLonyTor1__GCA_903995425.1",
+  "accession": "GCA_903995425.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Onychomys_torridus__southern_grasshopper_mouse__HLonyTor1__GCA_903995425.1/loss_summary.tsv",
+  "sha256_last_660000": "452bf048a3e444bece7e605e8d1fdaaf787c9497fae7a2df7971544f23e01827"
+ },
+ {
+  "species": "Orcinus orca",
+  "taxid": "9733",
+  "family": "Delphinidae",
+  "primate": 0,
+  "tips": [
+   "Orcinus_orca"
+  ],
+  "assembly": "Orcinus_orca__killer_whale__HLorcOrc3__GCA_937001465.1",
+  "accession": "GCA_937001465.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Orcinus_orca__killer_whale__HLorcOrc3__GCA_937001465.1/loss_summary.tsv",
+  "sha256_last_660000": "37b01ada466926f0087a8af2295ceab5247baca83bb9fdc397bebab7da5ed9eb"
+ },
+ {
+  "species": "Orientallactaga bullata",
+  "taxid": "1041416",
+  "family": "Dipodidae",
+  "primate": 0,
+  "tips": [
+   "Allactaga_bullata"
+  ],
+  "assembly": "Orientallactaga_bullata__Gobi_jerboa__HLallBul1__GCA_004027895.1",
+  "accession": "GCA_004027895.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Orientallactaga_bullata__Gobi_jerboa__HLallBul1__GCA_004027895.1/loss_summary.tsv",
+  "sha256_last_660000": "3b1da6e8cd30d26589ecf830cc9660f766a0682d7df76e77e5a7ac6b8733d794"
+ },
+ {
+  "species": "Orycteropus afer",
+  "taxid": "9818",
+  "family": "Orycteropodidae",
+  "primate": 0,
+  "tips": [
+   "Orycteropus_afer"
+  ],
+  "assembly": "Orycteropus_afer__Aardvark__HLoryAfer3A__GCA_054668785.1",
+  "accession": "GCA_054668785.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Orycteropus_afer__Aardvark__HLoryAfer3A__GCA_054668785.1/loss_summary.tsv",
+  "sha256_last_660000": "be65c8c306e0610239369ef7c545e105fe408f21d24c7a42b50f5e802bf89edf"
+ },
+ {
+  "species": "Oryctolagus cuniculus",
+  "taxid": "9986",
+  "family": "Leporidae",
+  "primate": 0,
+  "tips": [
+   "Oryctolagus_cuniculus"
+  ],
+  "assembly": "Oryctolagus_cuniculus__Rabbit__HLoryCuni6__GCA_051225735.1",
+  "accession": "GCA_051225735.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Oryctolagus_cuniculus__Rabbit__HLoryCuni6__GCA_051225735.1/loss_summary.tsv",
+  "sha256_last_660000": "7cf729cbc114281e24a59fa0437b87d31528662a258fc04c3e06ad55a6db40c5"
+ },
+ {
+  "species": "Otocyon megalotis",
+  "taxid": "9624",
+  "family": "Canidae",
+  "primate": 0,
+  "tips": [
+   "Otocyon_megalotis"
+  ],
+  "assembly": "Otocyon_megalotis__bat-eared_fox__HLotoMeg2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Otocyon_megalotis__bat-eared_fox__HLotoMeg2/loss_summary.tsv",
+  "sha256_last_660000": "6effcddbb1b984abd9bc65a3b8649bf07c3f139d154d3e7fc58d709f38b7d190"
+ },
+ {
+  "species": "Otolemur crassicaudatus",
+  "taxid": "9463",
+  "family": "Galagidae",
+  "primate": 1,
+  "tips": [
+   "Otolemur_crassicaudatus"
+  ],
+  "assembly": "Otolemur_crassicaudatus__thick-tailed_bush_baby__HLotoCra1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Otolemur_crassicaudatus__thick-tailed_bush_baby__HLotoCra1/loss_summary.tsv",
+  "sha256_last_660000": "6316b6bcaf697aab7a234a8cafde99b71189c705ed26ca5a03635df599118f58"
+ },
+ {
+  "species": "Otolemur garnettii",
+  "taxid": "30611",
+  "family": "Galagidae",
+  "primate": 1,
+  "tips": [
+   "Otolemur_garnettii"
+  ],
+  "assembly": "Otolemur_garnettii__small-eared_galago__otoGar3__GCF_000181295.1",
+  "accession": "GCF_000181295.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Otolemur_garnettii__small-eared_galago__otoGar3__GCF_000181295.1/loss_summary.tsv",
+  "sha256_last_660000": "519fdb9d929d817dfcd463050bd2c006beb30712b53c024a6c407d8499b3b3ed"
+ },
+ {
+  "species": "Ovis aries",
+  "taxid": "9940",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Ovis_aries"
+  ],
+  "assembly": "Ovis_aries__Sheep__HLoviArie7__GCA_040805955.1",
+  "accession": "GCA_040805955.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ovis_aries__Sheep__HLoviArie7__GCA_040805955.1/loss_summary.tsv",
+  "sha256_last_660000": "825b59f1dfb59f08fcc63cf3ea38b3ec7feedf2d862e3c9d7b6eff66d4ed1394"
+ },
+ {
+  "species": "Ovis canadensis",
+  "taxid": "37174",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Ovis_canadensis"
+  ],
+  "assembly": "Ovis_canadensis__Bighorn_sheep__HLoviCana3__GCF_042477335.2",
+  "accession": "GCF_042477335.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ovis_canadensis__Bighorn_sheep__HLoviCana3__GCF_042477335.2/loss_summary.tsv",
+  "sha256_last_660000": "3a78a14d7820be503fc526a6d6e4e712095fcc77705bcab9697b92d014d04560"
+ },
+ {
+  "species": "Pan paniscus",
+  "taxid": "9597",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Pan_paniscus"
+  ],
+  "assembly": "Pan_paniscus__pygmy_chimpanzee__HLpanPan4__GCA_029289425.3",
+  "accession": "GCA_029289425.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pan_paniscus__pygmy_chimpanzee__HLpanPan4__GCA_029289425.3/loss_summary.tsv",
+  "sha256_last_660000": "1c69b1f62c86eec8d4d38fb11c21d7af05329cd59462f92cf6c551dbefbd5e71"
+ },
+ {
+  "species": "Pan troglodytes",
+  "taxid": "9598",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Pan_troglodytes"
+  ],
+  "assembly": "Pan_troglodytes__chimpanzee__HLpanTro7__GCA_028858775.2",
+  "accession": "GCA_028858775.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pan_troglodytes__chimpanzee__HLpanTro7__GCA_028858775.2/loss_summary.tsv",
+  "sha256_last_660000": "d6c4aee186a71918f83ca8ce85b13d3eeab4a879c96717084b78bbe4e088decf"
+ },
+ {
+  "species": "Panthera onca",
+  "taxid": "9690",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Panthera_onca"
+  ],
+  "assembly": "Panthera_onca__Jaguar__HLpanOnca3A__GCA_046562875.1",
+  "accession": "GCA_046562875.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Panthera_onca__Jaguar__HLpanOnca3A__GCA_046562875.1/loss_summary.tsv",
+  "sha256_last_660000": "3bbad25b47cb857be59e719af496083439258be20e15573e83989b7dd197623a"
+ },
+ {
+  "species": "Panthera pardus",
+  "taxid": "9691",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Panthera_pardus"
+  ],
+  "assembly": "Panthera_pardus__leopard__HLpanPar2__GCA_024362965.1",
+  "accession": "GCA_024362965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Panthera_pardus__leopard__HLpanPar2__GCA_024362965.1/loss_summary.tsv",
+  "sha256_last_660000": "c41042675d81f9045a12360d3b9f79f27497496a8a9c962eed3d5d91a03cfa0b"
+ },
+ {
+  "species": "Panthera tigris",
+  "taxid": "9694",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Panthera_tigris"
+  ],
+  "assembly": "Panthera_tigris__tiger__HLpanTig3__GCF_018350195.1",
+  "accession": "GCF_018350195.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Panthera_tigris__tiger__HLpanTig3__GCF_018350195.1/loss_summary.tsv",
+  "sha256_last_660000": "6c918fd62a965e4daae0619f0a7d8e891aea0453680bea0566e7d53ad425f6ff"
+ },
+ {
+  "species": "Pantholops hodgsonii",
+  "taxid": "59538",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Pantholops_hodgsonii"
+  ],
+  "assembly": "Pantholops_hodgsonii__Chiru__HLpanHodg2__GCA_040182635.1",
+  "accession": "GCA_040182635.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pantholops_hodgsonii__Chiru__HLpanHodg2__GCA_040182635.1/loss_summary.tsv",
+  "sha256_last_660000": "f3dad276a642e080b3ed4abe07001428caba99b6b50fe2eb09aa5038c1e7a24f"
+ },
+ {
+  "species": "Papio anubis",
+  "taxid": "9555",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Papio_anubis"
+  ],
+  "assembly": "Papio_anubis__olive_baboon__HLpapAnu6__GCA_008728515.2",
+  "accession": "GCA_008728515.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Papio_anubis__olive_baboon__HLpapAnu6__GCA_008728515.2/loss_summary.tsv",
+  "sha256_last_660000": "27eeea8d783c9b4f8dc280a22647e86e5e45b0042bcdbec8396e76fc8c5f48d7"
+ },
+ {
+  "species": "Papio hamadryas",
+  "taxid": "9557",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Papio_hamadryas"
+  ],
+  "assembly": "Papio_hamadryas__hamadryas_baboon__HLpapHam2__GCA_023781915.1",
+  "accession": "GCA_023781915.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Papio_hamadryas__hamadryas_baboon__HLpapHam2__GCA_023781915.1/loss_summary.tsv",
+  "sha256_last_660000": "2fa6fd14bec740e9bc82ef9c6a77b4d6173c260fa311229dc50330099eb4bd07"
+ },
+ {
+  "species": "Papio papio",
+  "taxid": "100937",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Papio_papio"
+  ],
+  "assembly": "Papio_papio__Guinea_baboon__HLpapPap1",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Papio_papio__Guinea_baboon__HLpapPap1/loss_summary.tsv",
+  "sha256_last_660000": "f45b3bc29195d024a12e583a323fd86cee8da9f7085d16ebeba44ffbbcd543b8"
+ },
+ {
+  "species": "Paradoxurus hermaphroditus",
+  "taxid": "71117",
+  "family": "Viverridae",
+  "primate": 0,
+  "tips": [
+   "Paradoxurus_hermaphroditus"
+  ],
+  "assembly": "Paradoxurus_hermaphroditus__Asian_palm_civet__HLparHer1__GCA_004024585.1",
+  "accession": "GCA_004024585.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Paradoxurus_hermaphroditus__Asian_palm_civet__HLparHer1__GCA_004024585.1/loss_summary.tsv",
+  "sha256_last_660000": "6cfc9c5c688848ec7e0108958feb1dbb05b0f14c008b2003881ce95b1bd6795f"
+ },
+ {
+  "species": "Perognathus longimembris pacificus",
+  "taxid": "214514",
+  "family": "Heteromyidae",
+  "primate": 0,
+  "tips": [
+   "Perognathus_longimembris"
+  ],
+  "assembly": "Perognathus_longimembris_pacificus__Pacific_pocket_mouse__HLperLonPac2__GCF_023159225.1",
+  "accession": "GCF_023159225.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Perognathus_longimembris_pacificus__Pacific_pocket_mouse__HLperLonPac2__GCF_023159225.1/loss_summary.tsv",
+  "sha256_last_660000": "90ad94c2522b7c9a8c01e976a9daf864e98c69b04b7e8edd5d3d908cd5adf803"
+ },
+ {
+  "species": "Peromyscus maniculatus bairdii",
+  "taxid": "230844",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Peromyscus_maniculatus"
+  ],
+  "assembly": "Peromyscus_maniculatus_bairdii__Prairie_deer_mouse__HLperManiBai4__GCF_049852395.1",
+  "accession": "GCF_049852395.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Peromyscus_maniculatus_bairdii__Prairie_deer_mouse__HLperManiBai4__GCF_049852395.1/loss_summary.tsv",
+  "sha256_last_660000": "cc031e971f43e37b07fe9b13aa273bb68cdde62079903e3c464ea969492fda4f"
+ },
+ {
+  "species": "Petromus typicus",
+  "taxid": "10183",
+  "family": "Petromuridae",
+  "primate": 0,
+  "tips": [
+   "Petromus_typicus"
+  ],
+  "assembly": "Petromus_typicus__dassie-rat__HLpetTyp1__GCA_004026965.1",
+  "accession": "GCA_004026965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Petromus_typicus__dassie-rat__HLpetTyp1__GCA_004026965.1/loss_summary.tsv",
+  "sha256_last_660000": "431d02bfc94efd8f2c20ad276cec640e02a027531e9c0082966d05fa97cbd667"
+ },
+ {
+  "species": "Phocoena phocoena",
+  "taxid": "9742",
+  "family": "Phocoenidae",
+  "primate": 0,
+  "tips": [
+   "Phocoena_phocoena"
+  ],
+  "assembly": "Phocoena_phocoena__harbor_porpoise__HLphoPho3__GCA_963924675.1",
+  "accession": "GCA_963924675.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Phocoena_phocoena__harbor_porpoise__HLphoPho3__GCA_963924675.1/loss_summary.tsv",
+  "sha256_last_660000": "a505e6c4e21c2e75eb4ee2bc8d7f582048b596a79576fbdf16d41bc25957e9f3"
+ },
+ {
+  "species": "Piliocolobus tephrosceles",
+  "taxid": "591936",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Piliocolobus_tephrosceles"
+  ],
+  "assembly": "Piliocolobus_tephrosceles__Ugandan_red_Colobus__HLpilTep2__GCA_002776525.3",
+  "accession": "GCA_002776525.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Piliocolobus_tephrosceles__Ugandan_red_Colobus__HLpilTep2__GCA_002776525.3/loss_summary.tsv",
+  "sha256_last_660000": "ac826e2b630638733df30c112ec8ad8207c8116f0c58013d15cef6d5655a5a8c"
+ },
+ {
+  "species": "Pipistrellus pipistrellus",
+  "taxid": "59474",
+  "family": "Vespertilionidae",
+  "primate": 0,
+  "tips": [
+   "Pipistrellus_pipistrellus"
+  ],
+  "assembly": "Pipistrellus_pipistrellus__Common_pipistrelle__HLpipPipi3B__GCA_965204225.2",
+  "accession": "GCA_965204225.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pipistrellus_pipistrellus__Common_pipistrelle__HLpipPipi3B__GCA_965204225.2/loss_summary.tsv",
+  "sha256_last_660000": "13f0aa5ebf72ea44b8125c1e605511a2101107b3d2f0d11756048d0c5839db38"
+ },
+ {
+  "species": "Pithecia mittermeieri",
+  "taxid": "2946517",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Pithecia_mittermeieri"
+  ],
+  "assembly": "Pithecia_mittermeieri__Mittermeiers_Tapajos_saki__HLpitMit1__GCA_963574975.1",
+  "accession": "GCA_963574975.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pithecia_mittermeieri__Mittermeiers_Tapajos_saki__HLpitMit1__GCA_963574975.1/loss_summary.tsv",
+  "sha256_last_660000": "491d07198fdbf920aef7b91cbec31e597367d48da938437614813ad50b8c303b"
+ },
+ {
+  "species": "Pithecia pithecia",
+  "taxid": "43777",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Pithecia_pithecia"
+  ],
+  "assembly": "Pithecia_pithecia__white-faced_saki__HLpitPit2__GCA_023779675.1",
+  "accession": "GCA_023779675.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pithecia_pithecia__white-faced_saki__HLpitPit2__GCA_023779675.1/loss_summary.tsv",
+  "sha256_last_660000": "aded880184338e26d2b8950ed5f685bc5bf5a596797e3e4db439c5aaeb5f7afb"
+ },
+ {
+  "species": "Pithecia vanzolinii",
+  "taxid": "2946519",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Pithecia_vanzolinii"
+  ],
+  "assembly": "Pithecia_vanzolinii__Vanzolinis_bald-faced_saki__HLpitVan1__GCA_963574005.1",
+  "accession": "GCA_963574005.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pithecia_vanzolinii__Vanzolinis_bald-faced_saki__HLpitVan1__GCA_963574005.1/loss_summary.tsv",
+  "sha256_last_660000": "d7dcb5f2d522ddd438238f38d1cc4a6cc03cee59c31574c5972a8c45bf615306"
+ },
+ {
+  "species": "Platanista gangetica",
+  "taxid": "118798",
+  "family": "Platanistidae",
+  "primate": 0,
+  "tips": [
+   "Platanista_gangetica"
+  ],
+  "assembly": "Platanista_gangetica__Ganges_River_dolphin__HLplaGang2__GCA_054084255.1",
+  "accession": "GCA_054084255.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Platanista_gangetica__Ganges_River_dolphin__HLplaGang2__GCA_054084255.1/loss_summary.tsv",
+  "sha256_last_660000": "9ce262c373131f8900d6e99fd8acc6e7e969460494a31ac05b4aa155c2dac38f"
+ },
+ {
+  "species": "Plecturocebus bernhardi",
+  "taxid": "1812036",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_bernhardi"
+  ],
+  "assembly": "Plecturocebus_bernhardi__Prince_Bernhards_titi__HLpleBer1__GCA_963574705.1",
+  "accession": "GCA_963574705.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_bernhardi__Prince_Bernhards_titi__HLpleBer1__GCA_963574705.1/loss_summary.tsv",
+  "sha256_last_660000": "945e7809a80f5cbe91241cfcb08cb550ed0d9e1e587cf58cbef6b971b251d014"
+ },
+ {
+  "species": "Plecturocebus brunneus",
+  "taxid": "1812042",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_brunneus"
+  ],
+  "assembly": "Plecturocebus_brunneus__Brown_titi__HLpleBru1__GCA_963573885.1",
+  "accession": "GCA_963573885.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_brunneus__Brown_titi__HLpleBru1__GCA_963573885.1/loss_summary.tsv",
+  "sha256_last_660000": "4a74d4aec0b0c7b912a98cad83d47958d6b946dc9e72ffb7d8b636d59245b927"
+ },
+ {
+  "species": "Plecturocebus caligatus",
+  "taxid": "867332",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_caligatus"
+  ],
+  "assembly": "Plecturocebus_caligatus__Chestnut-bellied_titi__HLpleCal1__GCA_963575255.1",
+  "accession": "GCA_963575255.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_caligatus__Chestnut-bellied_titi__HLpleCal1__GCA_963575255.1/loss_summary.tsv",
+  "sha256_last_660000": "c04e65408f2cbf470095dc18c4bd63eff6ae8a5369568c9a5cba050f6405750a"
+ },
+ {
+  "species": "Plecturocebus cinerascens",
+  "taxid": "1812037",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_cinerascens"
+  ],
+  "assembly": "Plecturocebus_cinerascens__Ashy_titi__HLpleCin1__GCA_963573415.1",
+  "accession": "GCA_963573415.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_cinerascens__Ashy_titi__HLpleCin1__GCA_963573415.1/loss_summary.tsv",
+  "sha256_last_660000": "5c045746eb3110e6f6740e5d853e40ee2168f78829887cf49171ae91eef4cc12"
+ },
+ {
+  "species": "Plecturocebus cupreus",
+  "taxid": "202457",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_cupreus"
+  ],
+  "assembly": "Plecturocebus_cupreus__Coppery_titi__HLpleCup1__GCA_040437455.1",
+  "accession": "GCA_040437455.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_cupreus__Coppery_titi__HLpleCup1__GCA_040437455.1/loss_summary.tsv",
+  "sha256_last_660000": "a335210338ce8d217770c8084a5bcaec7df59f9840b42b839c6002e30eec4fbe"
+ },
+ {
+  "species": "Plecturocebus dubius",
+  "taxid": "2946520",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_dubius"
+  ],
+  "assembly": "Plecturocebus_dubius__Primates__HLpleDub1__GCA_963575235.1",
+  "accession": "GCA_963575235.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_dubius__Primates__HLpleDub1__GCA_963575235.1/loss_summary.tsv",
+  "sha256_last_660000": "14045fb910fd3c0f14fecbf4aab74c281bc37242c685a5cb7282639de581171e"
+ },
+ {
+  "species": "Plecturocebus grovesi",
+  "taxid": "2488670",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_grovesi"
+  ],
+  "assembly": "Plecturocebus_grovesi__Alta_Floresta_titi_monkey__HLpleGro1__GCA_963574625.1",
+  "accession": "GCA_963574625.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_grovesi__Alta_Floresta_titi_monkey__HLpleGro1__GCA_963574625.1/loss_summary.tsv",
+  "sha256_last_660000": "4eb01278c8489cb9d9c139459cdfb0b27d2ea5dd7d5991c5c4ed8b9eca8f4801"
+ },
+ {
+  "species": "Plecturocebus hoffmannsi",
+  "taxid": "78255",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_hoffmannsi"
+  ],
+  "assembly": "Plecturocebus_hoffmannsi__Hoffmanns_titi__HLpleHof1__GCA_963575245.1",
+  "accession": "GCA_963575245.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_hoffmannsi__Hoffmanns_titi__HLpleHof1__GCA_963575245.1/loss_summary.tsv",
+  "sha256_last_660000": "98f22077d8e58c53950344841851679c4ba02c4f4e3bb97278b93045643c6928"
+ },
+ {
+  "species": "Plecturocebus miltoni",
+  "taxid": "1812038",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_miltoni"
+  ],
+  "assembly": "Plecturocebus_miltoni__Miltons_titi__HLpleMil1__GCA_963575275.1",
+  "accession": "GCA_963575275.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_miltoni__Miltons_titi__HLpleMil1__GCA_963575275.1/loss_summary.tsv",
+  "sha256_last_660000": "73a8f73ae51f1e0226dfbf00bd148c26ec7452f1d0b22e154026edcb230bdfa0"
+ },
+ {
+  "species": "Plecturocebus moloch",
+  "taxid": "9523",
+  "family": "Pitheciidae",
+  "primate": 1,
+  "tips": [
+   "Plecturocebus_moloch"
+  ],
+  "assembly": "Plecturocebus_moloch__Red-bellied_titi__HLpleMol1__GCA_963574105.1",
+  "accession": "GCA_963574105.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Plecturocebus_moloch__Red-bellied_titi__HLpleMol1__GCA_963574105.1/loss_summary.tsv",
+  "sha256_last_660000": "d5f980d1e2472efa7f0219491abf523325db597d37d26d7275d07da9d3068061"
+ },
+ {
+  "species": "Pongo abelii",
+  "taxid": "9601",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Pongo_abelii"
+  ],
+  "assembly": "Pongo_abelii__Sumatran_orangutan__HLponAbe4__GCA_028885655.2",
+  "accession": "GCA_028885655.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pongo_abelii__Sumatran_orangutan__HLponAbe4__GCA_028885655.2/loss_summary.tsv",
+  "sha256_last_660000": "5d1f3032865dad699a0f18f0f7bf01dccbfbfb6623dfa1ff26bbaa3758d7e9e3"
+ },
+ {
+  "species": "Pongo pygmaeus",
+  "taxid": "9600",
+  "family": "Hominidae",
+  "primate": 1,
+  "tips": [
+   "Pongo_pygmaeus"
+  ],
+  "assembly": "Pongo_pygmaeus__Bornean_orangutan__HLponPyg2__GCA_028885625.2",
+  "accession": "GCA_028885625.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pongo_pygmaeus__Bornean_orangutan__HLponPyg2__GCA_028885625.2/loss_summary.tsv",
+  "sha256_last_660000": "2d8f66c8d5b1beea9512ab7b28ceffa06203f477536492425d92152763edca97"
+ },
+ {
+  "species": "Procavia capensis",
+  "taxid": "9813",
+  "family": "Procaviidae",
+  "primate": 0,
+  "tips": [
+   "Procavia_capensis"
+  ],
+  "assembly": "Procavia_capensis__Cape_rock_hyrax__HLproCap3__GCA_004026925.2",
+  "accession": "GCA_004026925.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Procavia_capensis__Cape_rock_hyrax__HLproCap3__GCA_004026925.2/loss_summary.tsv",
+  "sha256_last_660000": "240d1812e1680c42edbe93980b6bb73075cdd1f4f9e8b6fc71ec25b9196254b8"
+ },
+ {
+  "species": "Prolemur simus",
+  "taxid": "1328070",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Prolemur_simus"
+  ],
+  "assembly": "Prolemur_simus__greater_bamboo_lemur__HLproSim1__GCA_003258685.1",
+  "accession": "GCA_003258685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Prolemur_simus__greater_bamboo_lemur__HLproSim1__GCA_003258685.1/loss_summary.tsv",
+  "sha256_last_660000": "d99b13e850856381384d0265ce4a4d1bb6bbf7011f2cdb09dfb70057966366ab"
+ },
+ {
+  "species": "Psammomys obesus",
+  "taxid": "48139",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Psammomys_obesus"
+  ],
+  "assembly": "Psammomys_obesus__fat_sand_rat__HLpsaObe1__GCA_002215935.2",
+  "accession": "GCA_002215935.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Psammomys_obesus__fat_sand_rat__HLpsaObe1__GCA_002215935.2/loss_summary.tsv",
+  "sha256_last_660000": "68c6079c5855a01ea927d37069466651bc25cbc78a408c59cc1179a75c939c4c"
+ },
+ {
+  "species": "Pteronotus parnellii",
+  "taxid": "59476",
+  "family": "Mormoopidae",
+  "primate": 0,
+  "tips": [
+   "Pteronotus_parnellii"
+  ],
+  "assembly": "Pteronotus_parnellii__Parnells_mustached_bat__HLptePar2",
+  "accession": "Dryad https://doi.org/10.5061/dryad.0k6djh9z1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pteronotus_parnellii__Parnells_mustached_bat__HLptePar2/loss_summary.tsv",
+  "sha256_last_660000": "e9984d0735f4b30f8bb68a3467aa4ce5d39b5441c23d9a7e535d3c19dd66b953"
+ },
+ {
+  "species": "Pteronura brasiliensis",
+  "taxid": "9672",
+  "family": "Mustelidae",
+  "primate": 0,
+  "tips": [
+   "Pteronura_brasiliensis"
+  ],
+  "assembly": "Pteronura_brasiliensis__giant_otter__HLpteBra2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pteronura_brasiliensis__giant_otter__HLpteBra2/loss_summary.tsv",
+  "sha256_last_660000": "15fd488b4d867fa8aac338cec02d5c6a4ee732f90c6bf5ea37ef0ffb704c12f3"
+ },
+ {
+  "species": "Pteropus alecto",
+  "taxid": "9402",
+  "family": "Pteropodidae",
+  "primate": 0,
+  "tips": [
+   "Pteropus_alecto"
+  ],
+  "assembly": "Pteropus_alecto__black_flying_fox__pteAle1__GCF_000325575.1",
+  "accession": "GCF_000325575.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pteropus_alecto__black_flying_fox__pteAle1__GCF_000325575.1/loss_summary.tsv",
+  "sha256_last_660000": "a81a1f41416bf116e26a73aa7386cb120ac7f679820f125f3efe148fe554f081"
+ },
+ {
+  "species": "Pteropus vampyrus",
+  "taxid": "132908",
+  "family": "Pteropodidae",
+  "primate": 0,
+  "tips": [
+   "Pteropus_vampyrus"
+  ],
+  "assembly": "Pteropus_vampyrus__large_flying_fox__HLpteVam3",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pteropus_vampyrus__large_flying_fox__HLpteVam3/loss_summary.tsv",
+  "sha256_last_660000": "d42690533bd522d6fb372d9119e0ad359b0b8acdc4e512d95a91c1997e7a5715"
+ },
+ {
+  "species": "Puma concolor",
+  "taxid": "9696",
+  "family": "Felidae",
+  "primate": 0,
+  "tips": [
+   "Puma_concolor"
+  ],
+  "assembly": "Puma_concolor__Puma__HLpumConc2A__GCA_028749985.4",
+  "accession": "GCA_028749985.4",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Puma_concolor__Puma__HLpumConc2A__GCA_028749985.4/loss_summary.tsv",
+  "sha256_last_660000": "517ec57ab73bb0375fc992627ec01d05d53bfb2ae850c7b0343272c24241ac3a"
+ },
+ {
+  "species": "Pygathrix nigripes",
+  "taxid": "310352",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Pygathrix_nigripes_b",
+   "Pygathrix_nigripes_a"
+  ],
+  "assembly": "Pygathrix_nigripes__Black-shanked_douc_langur__HLpygNig1__GCA_023764695.1",
+  "accession": "GCA_023764695.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Pygathrix_nigripes__Black-shanked_douc_langur__HLpygNig1__GCA_023764695.1/loss_summary.tsv",
+  "sha256_last_660000": "8b51285b0e0635faaa55501144e992c38dbb1acbe95d5cbe033853f1f930d572"
+ },
+ {
+  "species": "Rangifer tarandus platyrhynchus",
+  "taxid": "3082113",
+  "family": "Cervidae",
+  "primate": 0,
+  "tips": [
+   "Rangifer_tarandus"
+  ],
+  "assembly": "Rangifer_tarandus_platyrhynchus__Svalbard_reindeer__HLranTaraPla3__GCA_949782905.1",
+  "accession": "GCA_949782905.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rangifer_tarandus_platyrhynchus__Svalbard_reindeer__HLranTaraPla3__GCA_949782905.1/loss_summary.tsv",
+  "sha256_last_660000": "61b9d9d766e14187056dd907fddcac5e0a7d2957bcda7f095e8ef39890c0906c"
+ },
+ {
+  "species": "Rattus norvegicus",
+  "taxid": "10116",
+  "family": "Muridae",
+  "primate": 0,
+  "tips": [
+   "Rattus_norvegicus"
+  ],
+  "assembly": "Rattus_norvegicus__Norway_rat__HLratNorv9__GCF_021556685.1",
+  "accession": "GCF_021556685.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rattus_norvegicus__Norway_rat__HLratNorv9__GCF_021556685.1/loss_summary.tsv",
+  "sha256_last_660000": "c85ea5d9772202a216e85462bc5b8d4510a95003fe46dd589ca2a2d12940664a"
+ },
+ {
+  "species": "Rhinolophus sinicus",
+  "taxid": "89399",
+  "family": "Rhinolophidae",
+  "primate": 0,
+  "tips": [
+   "Rhinolophus_sinicus"
+  ],
+  "assembly": "Rhinolophus_sinicus__Chinese_rufous_horseshoe_bat__HLrhiSini5__GCA_057876585.1",
+  "accession": "GCA_057876585.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rhinolophus_sinicus__Chinese_rufous_horseshoe_bat__HLrhiSini5__GCA_057876585.1/loss_summary.tsv",
+  "sha256_last_660000": "cc63a39f2f1099eae87efecdefcfef89fbe4f7898285929c3aec002857b4188b"
+ },
+ {
+  "species": "Rhinopithecus bieti",
+  "taxid": "61621",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Rhinopithecus_bieti"
+  ],
+  "assembly": "Rhinopithecus_bieti__Black-and-white_snub-nosed_monkey__HLrhiBiet3",
+  "accession": "https://ngdc.cncb.ac.cn/gwh/Assembly/24510/show",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rhinopithecus_bieti__Black-and-white_snub-nosed_monkey__HLrhiBiet3/loss_summary.tsv",
+  "sha256_last_660000": "42d67b7dd30922dad76730a5b8b2d66181bff0eea0dbe5394ab16a29e26f90d0"
+ },
+ {
+  "species": "Rhinopithecus roxellana",
+  "taxid": "61622",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Rhinopithecus_roxellana"
+  ],
+  "assembly": "Rhinopithecus_roxellana__golden_snub-nosed_monkey__HLrhiRox2__GCA_007565055.1",
+  "accession": "GCA_007565055.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rhinopithecus_roxellana__golden_snub-nosed_monkey__HLrhiRox2__GCA_007565055.1/loss_summary.tsv",
+  "sha256_last_660000": "4caef36cc791d9200dbab13db12aec654329d2135b4d2bce715a9a0e631ba700"
+ },
+ {
+  "species": "Rhinopithecus strykeri",
+  "taxid": "1194336",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Rhinopithecus_strykeri"
+  ],
+  "assembly": "Rhinopithecus_strykeri__Burmese_snub-nosed_monkey__HLrhiStr1__GCA_023764705.1",
+  "accession": "GCA_023764705.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rhinopithecus_strykeri__Burmese_snub-nosed_monkey__HLrhiStr1__GCA_023764705.1/loss_summary.tsv",
+  "sha256_last_660000": "ad6010d45e0cd50fdde078e5dd2a1c2616ab3008455496ff02dca2a91d67e802"
+ },
+ {
+  "species": "Rousettus aegyptiacus",
+  "taxid": "9407",
+  "family": "Pteropodidae",
+  "primate": 0,
+  "tips": [
+   "Rousettus_aegyptiacus"
+  ],
+  "assembly": "Rousettus_aegyptiacus__Egyptian_rousette__HLrouAeg4__GCA_014176215.1",
+  "accession": "GCA_014176215.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Rousettus_aegyptiacus__Egyptian_rousette__HLrouAeg4__GCA_014176215.1/loss_summary.tsv",
+  "sha256_last_660000": "978c32ef41bd7760edef63c02886d459828dff2dd3addb3fdd3498b0e838e334"
+ },
+ {
+  "species": "Saguinus imperator",
+  "taxid": "9491",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Saguinus_imperator"
+  ],
+  "assembly": "Saguinus_imperator__tamarin__HLsagImp1__GCA_004024885.1",
+  "accession": "GCA_004024885.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saguinus_imperator__tamarin__HLsagImp1__GCA_004024885.1/loss_summary.tsv",
+  "sha256_last_660000": "64270308d88e02c3bcc5c34f5342bb92dbe4faed78ce21e98e2b5508dba85b63"
+ },
+ {
+  "species": "Saguinus labiatus",
+  "taxid": "78454",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Saguinus_labiatus"
+  ],
+  "assembly": "Saguinus_labiatus__Red-chested_mustached_tamarin__HLsagLabi1__GCA_963575005.1",
+  "accession": "GCA_963575005.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saguinus_labiatus__Red-chested_mustached_tamarin__HLsagLabi1__GCA_963575005.1/loss_summary.tsv",
+  "sha256_last_660000": "7264bfd85b9560bace0defda5b873c98f1c428e74c624175b5c48bba1f588401"
+ },
+ {
+  "species": "Saguinus midas",
+  "taxid": "30586",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Saguinus_midas"
+  ],
+  "assembly": "Saguinus_midas__Midas_tamarin__HLsagMid1__GCA_021498475.1",
+  "accession": "GCA_021498475.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saguinus_midas__Midas_tamarin__HLsagMid1__GCA_021498475.1/loss_summary.tsv",
+  "sha256_last_660000": "09fb5f8aeef0e2e981db17dc3d07cf7033a4f4f512a566221d48c05516bc97b0"
+ },
+ {
+  "species": "Saguinus oedipus",
+  "taxid": "9490",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Saguinus_oedipus"
+  ],
+  "assembly": "Saguinus_oedipus__Cotton-top_tamarin__HLsagOed1__GCA_031835075.1",
+  "accession": "GCA_031835075.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saguinus_oedipus__Cotton-top_tamarin__HLsagOed1__GCA_031835075.1/loss_summary.tsv",
+  "sha256_last_660000": "47cc1335d52e12acbf47e172f23839db32e22f1fa4e95a2d592832e3a760567e"
+ },
+ {
+  "species": "Saiga tatarica",
+  "taxid": "34875",
+  "family": "Bovidae",
+  "primate": 0,
+  "tips": [
+   "Saiga_tatarica"
+  ],
+  "assembly": "Saiga_tatarica__saiga_antelope__HLsaiTat1__GCA_004024985.1",
+  "accession": "GCA_004024985.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saiga_tatarica__saiga_antelope__HLsaiTat1__GCA_004024985.1/loss_summary.tsv",
+  "sha256_last_660000": "b5108dc3049eefcbdad6c56480fbe6136f25cc15b0c19a741da8a8f145480e69"
+ },
+ {
+  "species": "Saimiri boliviensis",
+  "taxid": "27679",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Saimiri_boliviensis"
+  ],
+  "assembly": "Saimiri_boliviensis__Bolivian_squirrel_monkey__HLsaiBoli4__GCA_048565385.1",
+  "accession": "GCA_048565385.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saimiri_boliviensis__Bolivian_squirrel_monkey__HLsaiBoli4__GCA_048565385.1/loss_summary.tsv",
+  "sha256_last_660000": "d4205bdf6417477d8964981f851bc453ba1a7e59146afa91b6b7333ed9ad4956"
+ },
+ {
+  "species": "Saimiri sciureus",
+  "taxid": "9521",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Saimiri_sciureus"
+  ],
+  "assembly": "Saimiri_sciureus__Common_squirrel_monkey__HLsaiSci1__GCA_963573345.1",
+  "accession": "GCA_963573345.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Saimiri_sciureus__Common_squirrel_monkey__HLsaiSci1__GCA_963573345.1/loss_summary.tsv",
+  "sha256_last_660000": "9ae89edc665f6cb9039a81c2b7b237026e880a8a37218e913370be502a75d7cf"
+ },
+ {
+  "species": "Sapajus apella",
+  "taxid": "9515",
+  "family": "Cebidae",
+  "primate": 1,
+  "tips": [
+   "Sapajus_apella"
+  ],
+  "assembly": "Sapajus_apella__tufted_capuchin__HLsapApe3__GCA_023762875.2",
+  "accession": "GCA_023762875.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Sapajus_apella__tufted_capuchin__HLsapApe3__GCA_023762875.2/loss_summary.tsv",
+  "sha256_last_660000": "ba1d0015630ef3b78372de7fdb7eefb733c6a71fc6f6721b9f512c7a45b87cc6"
+ },
+ {
+  "species": "Scalopus aquaticus",
+  "taxid": "71119",
+  "family": "Talpidae",
+  "primate": 0,
+  "tips": [
+   "Scalopus_aquaticus"
+  ],
+  "assembly": "Scalopus_aquaticus__eastern_mole__HLscaAqu1__GCA_004024925.1",
+  "accession": "GCA_004024925.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Scalopus_aquaticus__eastern_mole__HLscaAqu1__GCA_004024925.1/loss_summary.tsv",
+  "sha256_last_660000": "1373024269959424310490f2e03c6cddd3348991426d3af20d2330be31b3b3f5"
+ },
+ {
+  "species": "Semnopithecus entellus",
+  "taxid": "88029",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Semnopithecus_entellus"
+  ],
+  "assembly": "Semnopithecus_entellus__Hanuman_langur__HLsemEnt1__GCA_004025065.1",
+  "accession": "GCA_004025065.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Semnopithecus_entellus__Hanuman_langur__HLsemEnt1__GCA_004025065.1/loss_summary.tsv",
+  "sha256_last_660000": "58adb994d227eacecca8d84e3938ac9eef48875b706fd9fc02c6cec1e4e95d01"
+ },
+ {
+  "species": "Sigmodon hispidus",
+  "taxid": "42415",
+  "family": "Cricetidae",
+  "primate": 0,
+  "tips": [
+   "Sigmodon_hispidus"
+  ],
+  "assembly": "Sigmodon_hispidus__Hispid_cotton_rat__HLsigHisp3__GCA_047301775.1",
+  "accession": "GCA_047301775.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Sigmodon_hispidus__Hispid_cotton_rat__HLsigHisp3__GCA_047301775.1/loss_summary.tsv",
+  "sha256_last_660000": "d0358e94539b38d15cd86872bec6b59e6da6ef5b566ce0b390e2cb521b94de4c"
+ },
+ {
+  "species": "Solenodon paradoxus",
+  "taxid": "79805",
+  "family": "Solenodontidae",
+  "primate": 0,
+  "tips": [
+   "Solenodon_paradoxus"
+  ],
+  "assembly": "Solenodon_paradoxus__Hispaniolan_solenodon__HLsolPar1__GCA_004363575.1",
+  "accession": "GCA_004363575.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Solenodon_paradoxus__Hispaniolan_solenodon__HLsolPar1__GCA_004363575.1/loss_summary.tsv",
+  "sha256_last_660000": "c3b09ee7b16bdc6f4fb4e04a7a2b8b77eda39280235d8d3af68b02e635ae6137"
+ },
+ {
+  "species": "Sorex araneus",
+  "taxid": "42254",
+  "family": "Soricidae",
+  "primate": 0,
+  "tips": [
+   "Sorex_araneus"
+  ],
+  "assembly": "Sorex_araneus__European_shrew__HLsorAra3__GCF_027595985.1",
+  "accession": "GCF_027595985.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Sorex_araneus__European_shrew__HLsorAra3__GCF_027595985.1/loss_summary.tsv",
+  "sha256_last_660000": "6361bc68070831e276c3120bd56e4d639b170688b82a6b2566009c086e5a5e31"
+ },
+ {
+  "species": "Spermophilus dauricus",
+  "taxid": "99837",
+  "family": "Sciuridae",
+  "primate": 0,
+  "tips": [
+   "Spermophilus_dauricus"
+  ],
+  "assembly": "Spermophilus_dauricus__Daurian_ground_squirrel__HLspeDau1__GCA_002406435.1",
+  "accession": "GCA_002406435.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Spermophilus_dauricus__Daurian_ground_squirrel__HLspeDau1__GCA_002406435.1/loss_summary.tsv",
+  "sha256_last_660000": "278aee605b0fe35b03823af85357a9d66822bc21c16e7109d19261a42a44f605"
+ },
+ {
+  "species": "Spilogale gracilis",
+  "taxid": "30551",
+  "family": "Mephitidae",
+  "primate": 0,
+  "tips": [
+   "Spilogale_gracilis"
+  ],
+  "assembly": "Spilogale_gracilis__western_spotted_skunk__HLspiGra1__GCA_004023965.1",
+  "accession": "GCA_004023965.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Spilogale_gracilis__western_spotted_skunk__HLspiGra1__GCA_004023965.1/loss_summary.tsv",
+  "sha256_last_660000": "5c8861869a34a585e8aa11b0b708ea1ed28015d1b52d7d597b96c3a00a552fb9"
+ },
+ {
+  "species": "Suricata suricatta",
+  "taxid": "37032",
+  "family": "Herpestidae",
+  "primate": 0,
+  "tips": [
+   "Suricata_suricatta"
+  ],
+  "assembly": "Suricata_suricatta__meerkat__HLsurSur2__GCA_004023905.1",
+  "accession": "GCA_004023905.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Suricata_suricatta__meerkat__HLsurSur2__GCA_004023905.1/loss_summary.tsv",
+  "sha256_last_660000": "233592de44cb0e489f1594426726ebf8315626fff7ea4b5b68f81bbe366484f1"
+ },
+ {
+  "species": "Sus scrofa",
+  "taxid": "9823",
+  "family": "Suidae",
+  "primate": 0,
+  "tips": [
+   "Sus_scrofa"
+  ],
+  "assembly": "Sus_scrofa__Pig__HLsusScro12__GCA_048338725.1",
+  "accession": "GCA_048338725.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Sus_scrofa__Pig__HLsusScro12__GCA_048338725.1/loss_summary.tsv",
+  "sha256_last_660000": "58e30aa07e5acfd5bb8d919b366326b2ae87cc459dceeb99df6630d8d2412b8f"
+ },
+ {
+  "species": "Symphalangus syndactylus",
+  "taxid": "9590",
+  "family": "Hylobatidae",
+  "primate": 1,
+  "tips": [
+   "Symphalangus_syndactylus"
+  ],
+  "assembly": "Symphalangus_syndactylus__siamang__HLsymSyn4__GCA_028878055.3",
+  "accession": "GCA_028878055.3",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Symphalangus_syndactylus__siamang__HLsymSyn4__GCA_028878055.3/loss_summary.tsv",
+  "sha256_last_660000": "e22df0f3625faea7b456572fdfb8533436ee2b3868b68f2cb69b8dba02408ea0"
+ },
+ {
+  "species": "Tadarida brasiliensis",
+  "taxid": "9438",
+  "family": "Molossidae",
+  "primate": 0,
+  "tips": [
+   "Tadarida_brasiliensis"
+  ],
+  "assembly": "Tadarida_brasiliensis__Brazilian_free-tailed_bat__HLtadBra3__GCA_030848825.1",
+  "accession": "GCA_030848825.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tadarida_brasiliensis__Brazilian_free-tailed_bat__HLtadBra3__GCA_030848825.1/loss_summary.tsv",
+  "sha256_last_660000": "d5f3d7af71768729c259b459d67a696d36524e031bc5787b30fe5a3f5b446451"
+ },
+ {
+  "species": "Tamandua tetradactyla",
+  "taxid": "48850",
+  "family": "Myrmecophagidae",
+  "primate": 0,
+  "tips": [
+   "Tamandua_tetradactyla"
+  ],
+  "assembly": "Tamandua_tetradactyla__southern_tamandua__HLtamTet2__GCA_023851605.1",
+  "accession": "GCA_023851605.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tamandua_tetradactyla__southern_tamandua__HLtamTet2__GCA_023851605.1/loss_summary.tsv",
+  "sha256_last_660000": "e700a6d2dc4242df4a67ceb63abf9b81935268619d02ee8111a7a450efaba6a0"
+ },
+ {
+  "species": "Tapirus indicus",
+  "taxid": "9802",
+  "family": "Tapiridae",
+  "primate": 0,
+  "tips": [
+   "Tapirus_indicus"
+  ],
+  "assembly": "Tapirus_indicus__Asiatic_tapir__HLtapIndi3B__GCA_031878705.1",
+  "accession": "GCA_031878705.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tapirus_indicus__Asiatic_tapir__HLtapIndi3B__GCA_031878705.1/loss_summary.tsv",
+  "sha256_last_660000": "979e702b43377c8f5040cd6976422c5fa397b63c30fd6939cdf4595326c09b32"
+ },
+ {
+  "species": "Tapirus terrestris",
+  "taxid": "9801",
+  "family": "Tapiridae",
+  "primate": 0,
+  "tips": [
+   "Tapirus_terrestris"
+  ],
+  "assembly": "Tapirus_terrestris__Brazilian_tapir__HLtapTer1__GCA_004025025.1",
+  "accession": "GCA_004025025.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tapirus_terrestris__Brazilian_tapir__HLtapTer1__GCA_004025025.1/loss_summary.tsv",
+  "sha256_last_660000": "e6d06e24de78447c05b0fbf7aa240642e55bcd2c297005282ff1466d6d51bf3d"
+ },
+ {
+  "species": "Theropithecus gelada",
+  "taxid": "9565",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Theropithecus_gelada"
+  ],
+  "assembly": "Theropithecus_gelada__gelada__HLtheGel1__GCA_003255815.1",
+  "accession": "GCA_003255815.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Theropithecus_gelada__gelada__HLtheGel1__GCA_003255815.1/loss_summary.tsv",
+  "sha256_last_660000": "b2b461e25d1f6c203379ff5e34b4e0b3b4b430d33d7aa5778e14c67545ffbe52"
+ },
+ {
+  "species": "Thryonomys swinderianus",
+  "taxid": "10169",
+  "family": "Thryonomyidae",
+  "primate": 0,
+  "tips": [
+   "Thryonomys_swinderianus"
+  ],
+  "assembly": "Thryonomys_swinderianus__Greater_cane_rat__HLthrSwi1__GCA_004025085.1",
+  "accession": "GCA_004025085.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Thryonomys_swinderianus__Greater_cane_rat__HLthrSwi1__GCA_004025085.1/loss_summary.tsv",
+  "sha256_last_660000": "69f449a5fc821938e52f75a159d1e566db0cc51ca3687e503abcf1cc2ce580bb"
+ },
+ {
+  "species": "Tolypeutes matacus",
+  "taxid": "183749",
+  "family": "Chlamyphoridae",
+  "primate": 0,
+  "tips": [
+   "Tolypeutes_matacus"
+  ],
+  "assembly": "Tolypeutes_matacus__southern_three-banded_armadillo__HLtolMata2__GCA_026826555.1",
+  "accession": "GCA_026826555.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tolypeutes_matacus__southern_three-banded_armadillo__HLtolMata2__GCA_026826555.1/loss_summary.tsv",
+  "sha256_last_660000": "c68d1ac0ec7650e23ef3f2d325cd02701f7922f442351c55360c7bba0c80d8dd"
+ },
+ {
+  "species": "Trachypithecus francoisi",
+  "taxid": "54180",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Trachypithecus_francoisi"
+  ],
+  "assembly": "Trachypithecus_francoisi__Francoiss_langur__HLtraFra1__GCA_009764315.1",
+  "accession": "GCA_009764315.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Trachypithecus_francoisi__Francoiss_langur__HLtraFra1__GCA_009764315.1/loss_summary.tsv",
+  "sha256_last_660000": "83342b7951955c66b0ac0767ac27cbfe0a988eb1e39344f8f10037f74e2c3b8f"
+ },
+ {
+  "species": "Trachypithecus germaini",
+  "taxid": "271260",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Trachypithecus_germaini"
+  ],
+  "assembly": "Trachypithecus_germaini__Indochinese_lutung__HLtraGer1__GCA_047047975.1",
+  "accession": "GCA_047047975.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Trachypithecus_germaini__Indochinese_lutung__HLtraGer1__GCA_047047975.1/loss_summary.tsv",
+  "sha256_last_660000": "3864a6819bd227b4639d16968bc227960c292540b22beac69a2dd2e83fcde997"
+ },
+ {
+  "species": "Trachypithecus phayrei crepuscula",
+  "taxid": "272121",
+  "family": "Cercopithecidae",
+  "primate": 1,
+  "tips": [
+   "Trachypithecus_crepusculus",
+   "Trachypithecus_phayrei"
+  ],
+  "assembly": "Trachypithecus_phayrei_crepuscula__Phayres_leaf_monkey__HLtraPhaCre1__GCA_023762245.1",
+  "accession": "GCA_023762245.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Trachypithecus_phayrei_crepuscula__Phayres_leaf_monkey__HLtraPhaCre1__GCA_023762245.1/loss_summary.tsv",
+  "sha256_last_660000": "ce118e42cac7ef1b74adb7aecee9ad89c1de857e3c2e6458894004dd5c70c884"
+ },
+ {
+  "species": "Tragulus javanicus",
+  "taxid": "9849",
+  "family": "Tragulidae",
+  "primate": 0,
+  "tips": [
+   "Tragulus_javanicus"
+  ],
+  "assembly": "Tragulus_javanicus__Java_mouse-deer__HLtraJav1__GCA_004024965.2",
+  "accession": "GCA_004024965.2",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tragulus_javanicus__Java_mouse-deer__HLtraJav1__GCA_004024965.2/loss_summary.tsv",
+  "sha256_last_660000": "69b1de7f064f35ec6c1060d580be545f8bb09e49a0439876aa3d023cac1d3480"
+ },
+ {
+  "species": "Trichechus manatus",
+  "taxid": "9778",
+  "family": "Trichechidae",
+  "primate": 0,
+  "tips": [
+   "Trichechus_manatus"
+  ],
+  "assembly": "Trichechus_manatus__West_Indian_manatee__HLtriManLat2",
+  "accession": "DNA Zoo Consortium",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Trichechus_manatus__West_Indian_manatee__HLtriManLat2/loss_summary.tsv",
+  "sha256_last_660000": "478ee7c6669d60e6641fae704f5340ea5d63700161ac1f3cf38615f59c689fe7"
+ },
+ {
+  "species": "Tupaia chinensis",
+  "taxid": "246437",
+  "family": "Tupaiidae",
+  "primate": 0,
+  "tips": [
+   "Tupaia_chinensis"
+  ],
+  "assembly": "Tupaia_chinensis__Chinese_tree_shrew__HLtupChi2__GCA_033439345.1",
+  "accession": "GCA_033439345.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tupaia_chinensis__Chinese_tree_shrew__HLtupChi2__GCA_033439345.1/loss_summary.tsv",
+  "sha256_last_660000": "338967edc4515163c324d997d185f7b65330835a3193a1bb25ff51bac925636d"
+ },
+ {
+  "species": "Tupaia tana",
+  "taxid": "70687",
+  "family": "Tupaiidae",
+  "primate": 0,
+  "tips": [
+   "Tupaia_tana"
+  ],
+  "assembly": "Tupaia_tana__large_tree_shrew__HLtupTan1__GCA_026018925.1",
+  "accession": "GCA_026018925.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tupaia_tana__large_tree_shrew__HLtupTan1__GCA_026018925.1/loss_summary.tsv",
+  "sha256_last_660000": "c266d623cbde816de60d83a61f6008d649affe98767ba3f0affb304850658911"
+ },
+ {
+  "species": "Tursiops truncatus",
+  "taxid": "9739",
+  "family": "Delphinidae",
+  "primate": 0,
+  "tips": [
+   "Tursiops_truncatus"
+  ],
+  "assembly": "Tursiops_truncatus__common_bottlenose_dolphin__HLturTru5__GCF_011762595.1",
+  "accession": "GCF_011762595.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Tursiops_truncatus__common_bottlenose_dolphin__HLturTru5__GCF_011762595.1/loss_summary.tsv",
+  "sha256_last_660000": "924f4ddcf8f9fa7b500434386ab82d6719c06561476cd5743a20855243cd5187"
+ },
+ {
+  "species": "Uropsilus gracilis",
+  "taxid": "182669",
+  "family": "Talpidae",
+  "primate": 0,
+  "tips": [
+   "Uropsilus_gracilis"
+  ],
+  "assembly": "Uropsilus_gracilis__gracile_shrew_mole__HLuroGra1__GCA_004024945.1",
+  "accession": "GCA_004024945.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Uropsilus_gracilis__gracile_shrew_mole__HLuroGra1__GCA_004024945.1/loss_summary.tsv",
+  "sha256_last_660000": "185a6b2830cbc103279cbf4505c8524989a02f27db7a39fd8a21e150b82a5eef"
+ },
+ {
+  "species": "Ursus maritimus",
+  "taxid": "29073",
+  "family": "Ursidae",
+  "primate": 0,
+  "tips": [
+   "Ursus_maritimus"
+  ],
+  "assembly": "Ursus_maritimus__polar_bear__HLursMar2__GCF_017311325.1",
+  "accession": "GCF_017311325.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ursus_maritimus__polar_bear__HLursMar2__GCF_017311325.1/loss_summary.tsv",
+  "sha256_last_660000": "4001eca01fb7513e521fc2ebb26f07308a845c1069e3c50d918a2071bb31a5b0"
+ },
+ {
+  "species": "Varecia variegata",
+  "taxid": "9455",
+  "family": "Lemuridae",
+  "primate": 1,
+  "tips": [
+   "Varecia_variegata"
+  ],
+  "assembly": "Varecia_variegata__ruffed_lemur__HLvarVar1__GCA_028533085.1",
+  "accession": "GCA_028533085.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Varecia_variegata__ruffed_lemur__HLvarVar1__GCA_028533085.1/loss_summary.tsv",
+  "sha256_last_660000": "400a2ef6f8cd30d0c6cad93baa7fa1143b73557fc4a01eff33ae8bebf3338dff"
+ },
+ {
+  "species": "Vicugna pacos",
+  "taxid": "30538",
+  "family": "Camelidae",
+  "primate": 0,
+  "tips": [
+   "Vicugna_pacos"
+  ],
+  "assembly": "Vicugna_pacos__Alpaca__HLvicPaco5__GCF_048564905.1",
+  "accession": "GCF_048564905.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Vicugna_pacos__Alpaca__HLvicPaco5__GCF_048564905.1/loss_summary.tsv",
+  "sha256_last_660000": "9003dfdd6a9620f303a3e856b45a743d0416cc62a9608179884ef6ea0b7f444a"
+ },
+ {
+  "species": "Vulpes lagopus",
+  "taxid": "494514",
+  "family": "Canidae",
+  "primate": 0,
+  "tips": [
+   "Vulpes_lagopus"
+  ],
+  "assembly": "Vulpes_lagopus__Arctic_fox__HLvulLag2__GCF_018345385.1",
+  "accession": "GCF_018345385.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Vulpes_lagopus__Arctic_fox__HLvulLag2__GCF_018345385.1/loss_summary.tsv",
+  "sha256_last_660000": "315fe58fe8dfa2b0c2a1ba47cddae3bee484fd48cfab553435cee638438ddd57"
+ },
+ {
+  "species": "Xanthonycticebus pygmaeus",
+  "taxid": "101278",
+  "family": "Lorisidae",
+  "primate": 1,
+  "tips": [
+   "Nycticebus_pygmaeus"
+  ],
+  "assembly": "Xanthonycticebus_pygmaeus__pygmy_slow_loris__HLxanPyg1",
+  "accession": "ngdc.cncb.ac.cn/bioproject/browse/PRJCA003786",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Xanthonycticebus_pygmaeus__pygmy_slow_loris__HLxanPyg1/loss_summary.tsv",
+  "sha256_last_660000": "a9c79e150e0cb3a9c2004e3fc74e9b65d22b26fab6a02121487bfd6d93b24531"
+ },
+ {
+  "species": "Xerus inauris",
+  "taxid": "234690",
+  "family": "Sciuridae",
+  "primate": 0,
+  "tips": [
+   "Xerus_inauris"
+  ],
+  "assembly": "Xerus_inauris__South_African_ground_squirrel__HLxerIna1__GCA_004024805.1",
+  "accession": "GCA_004024805.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Xerus_inauris__South_African_ground_squirrel__HLxerIna1__GCA_004024805.1/loss_summary.tsv",
+  "sha256_last_660000": "d2e9712e6910bba3eb5f3dd8c459e3a6f4fae8ca8507dc7493fa0f7347dd7a85"
+ },
+ {
+  "species": "Zalophus californianus",
+  "taxid": "9704",
+  "family": "Otariidae",
+  "primate": 0,
+  "tips": [
+   "Zalophus_californianus"
+  ],
+  "assembly": "Zalophus_californianus__California_sea_lion__HLzalCal1__GCA_009762305.1",
+  "accession": "GCA_009762305.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Zalophus_californianus__California_sea_lion__HLzalCal1__GCA_009762305.1/loss_summary.tsv",
+  "sha256_last_660000": "93896199d305ab3bb346272c0b70cdd8d593ab01255e0b17fb50e7c44efed1ea"
+ },
+ {
+  "species": "Zapus hudsonius",
+  "taxid": "160400",
+  "family": "Dipodidae",
+  "primate": 0,
+  "tips": [
+   "Zapus_hudsonius"
+  ],
+  "assembly": "Zapus_hudsonius__meadow_jumping_mouse__HLzapHud1__GCA_004024765.1",
+  "accession": "GCA_004024765.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Zapus_hudsonius__meadow_jumping_mouse__HLzapHud1__GCA_004024765.1/loss_summary.tsv",
+  "sha256_last_660000": "5f5e28aed8f2934b1ae53923b5858ef186d02f99e06829cbbdc4c30b973a3050"
+ },
+ {
+  "species": "Ziphius cavirostris",
+  "taxid": "9760",
+  "family": "Ziphiidae",
+  "primate": 0,
+  "tips": [
+   "Ziphius_cavirostris"
+  ],
+  "assembly": "Ziphius_cavirostris__Cuviers_beaked_whale__HLzipCav1__GCA_004364475.1",
+  "accession": "GCA_004364475.1",
+  "url": "https://genome.senckenberg.de/download/TOGA2/TOGA2/reference_mouse_mm10/Ziphius_cavirostris__Cuviers_beaked_whale__HLzipCav1__GCA_004364475.1/loss_summary.tsv",
+  "sha256_last_660000": "d0395ae08dfcb3d30115ecaa6948b6ac85a289523a42fe50fd9d203c9c4f4490"
+ }
+]

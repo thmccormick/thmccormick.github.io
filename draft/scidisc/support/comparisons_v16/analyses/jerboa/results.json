@@ -1,0 +1,1221 @@
+{
+  "complete": {
+    "fits": {
+      "direct": {
+        "rank": [
+          2,
+          2
+        ],
+        "score": 3.1101265866362464,
+        "top": [
+          "EPC1 / RAB18",
+          "AMPH / STARD3NL",
+          "LDHB / C2CD5",
+          "GYS2 / ST8SIA1"
+        ],
+        "top_score": 3.2326878917410617,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          1,
+          1
+        ],
+        "score": 1.8835865532208915,
+        "top": [
+          "AMPH / STARD3NL",
+          "NCK2 / FHL2",
+          "NUDT9 / KLHL8",
+          "EPC1 / RAB18"
+        ],
+        "top_score": 1.8835865532208915,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          4,
+          4
+        ],
+        "score": 2.231690569400593,
+        "top": [
+          "EPC1 / RAB18",
+          "LDHB / C2CD5",
+          "GYS2 / ST8SIA1",
+          "AMPH / STARD3NL"
+        ],
+        "top_score": 3.460460684372272,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          1,
+          1
+        ],
+        "score": 0.4792427844317272,
+        "top": [
+          "AMPH / STARD3NL",
+          "NUDT9 / KLHL8",
+          "NCK2 / FHL2",
+          "FUS / TRIM72"
+        ],
+        "top_score": 0.4792427844317272,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          1,
+          1
+        ],
+        "score": 2.295658659025951,
+        "top": [
+          "AMPH / STARD3NL",
+          "NCK2 / FHL2",
+          "NUDT9 / KLHL8",
+          "EBF1 / RNF145"
+        ],
+        "top_score": 2.295658659025951,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          130,
+          130
+        ],
+        "score": -18764.0,
+        "top": [
+          "IER3 / FLOT1",
+          "NDST2 / CAMK2G",
+          "TRIM46 / MUC1",
+          "RPE / UNC80"
+        ],
+        "top_score": -611.0,
+        "top_tie": 1
+      },
+      "varimax3": {
+        "rank": [
+          1,
+          1
+        ],
+        "score": 0.5652230038987267,
+        "top": [
+          "AMPH / STARD3NL",
+          "NCK2 / FHL2",
+          "NUDT9 / KLHL8",
+          "FUS / TRIM72"
+        ],
+        "top_score": 0.5652230038987267,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          1,
+          1
+        ],
+        "score": 2.092940719516018,
+        "top": [
+          "AMPH / STARD3NL",
+          "NCK2 / FHL2",
+          "NUDT9 / KLHL8",
+          "EBF1 / RNF145"
+        ],
+        "top_score": 2.092940719516018,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 145,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 420761.73657746107,
+      "others_median": 174798.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 522,
+    "n_shortest": 7,
+    "pair_n": 145,
+    "species": 145,
+    "variance": [
+      0.11539657792383115,
+      0.07226590863755859,
+      0.05373814833556653
+    ]
+  },
+  "coverage50": {
+    "fits": {
+      "direct": {
+        "rank": [
+          174,
+          174
+        ],
+        "score": 3.110126586636243,
+        "top": [
+          "BBS9 / PHTF2",
+          "FAM170A / SMIM3",
+          "CCNB1 / HSD17B4",
+          "ROPN1L / EXOC3"
+        ],
+        "top_score": 8.234204892591823,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          97,
+          97
+        ],
+        "score": 1.137864854599232,
+        "top": [
+          "MYOT / DCP2",
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1"
+        ],
+        "top_score": 4.314756138975463,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          276,
+          276
+        ],
+        "score": 2.231690569400593,
+        "top": [
+          "BBS9 / PHTF2",
+          "FAM170A / SMIM3",
+          "CCNB1 / HSD17B4",
+          "ROPN1L / EXOC3"
+        ],
+        "top_score": 8.314595447102825,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          238,
+          238
+        ],
+        "score": 0.04097352656515787,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.12583170765675583,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          103,
+          103
+        ],
+        "score": 1.2097919416302603,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.715330328782779,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          6301,
+          6301
+        ],
+        "score": -18764.0,
+        "top": [
+          "CDK10 / SPATA2L",
+          "HACD3 / INTS14",
+          "DNASE1L2 / E4F1",
+          "AK5 / ZZZ3"
+        ],
+        "top_score": -1.0,
+        "top_tie": 3
+      },
+      "varimax3": {
+        "rank": [
+          212,
+          212
+        ],
+        "score": 0.04464011437750595,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.14399123593493118,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          391,
+          391
+        ],
+        "score": 0.6121572033037529,
+        "top": [
+          "MYOT / DCP2",
+          "B4GALT7 / CAMLG",
+          "PKD2L2 / REEP5",
+          "LSMEM1 / SCIN"
+        ],
+        "top_score": 4.26279424027886,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 145,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 420761.7365774596,
+      "others_median": 174798.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 13676,
+    "n_shortest": 179,
+    "pair_n": 145,
+    "species": 167,
+    "variance": [
+      0.07895615041218622,
+      0.06060836549243603,
+      0.04826448240639153
+    ]
+  },
+  "coverage85": {
+    "fits": {
+      "direct": {
+        "rank": [
+          89,
+          89
+        ],
+        "score": 3.110126586636243,
+        "top": [
+          "ROPN1L / EXOC3",
+          "KIDINS220 / HNRNPLL",
+          "WFDC1 / VPS35",
+          "IL33 / RANBP6"
+        ],
+        "top_score": 8.047570807480483,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          80,
+          80
+        ],
+        "score": 0.9549610433631122,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "SEC24A / N4BP3",
+          "HGSNAT / KCNU1"
+        ],
+        "top_score": 3.570920910073399,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          145,
+          145
+        ],
+        "score": 2.231690569400593,
+        "top": [
+          "ROPN1L / EXOC3",
+          "B4GALT7 / CAMLG",
+          "IL33 / RANBP6",
+          "TAFA1 / SUCLG2"
+        ],
+        "top_score": 7.981163647324632,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          201,
+          201
+        ],
+        "score": 0.04538749584111688,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.15017141731009945,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          101,
+          101
+        ],
+        "score": 0.9638025330706852,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.1888869327567466,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          4655,
+          4655
+        ],
+        "score": -18764.0,
+        "top": [
+          "DNASE1L2 / E4F1",
+          "NDUFB7 / TECR",
+          "RUNDC1 / RPL27",
+          "FDX2 / RAVER1"
+        ],
+        "top_score": -1.0,
+        "top_tie": 1
+      },
+      "varimax3": {
+        "rank": [
+          179,
+          179
+        ],
+        "score": 0.04939467590200425,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.16253434198895925,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          251,
+          251
+        ],
+        "score": 0.570208508271726,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "SEC24A / N4BP3",
+          "HGSNAT / KCNU1"
+        ],
+        "top_score": 3.40627215886781,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 145,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 420761.7365774596,
+      "others_median": 174798.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 11061,
+    "n_shortest": 102,
+    "pair_n": 145,
+    "species": 167,
+    "variance": [
+      0.08631143948002347,
+      0.06509166158636485,
+      0.04914028032855983
+    ]
+  },
+  "main": {
+    "fits": {
+      "direct": {
+        "rank": [
+          115,
+          115
+        ],
+        "score": 3.110126586636243,
+        "top": [
+          "ROPN1L / EXOC3",
+          "KIDINS220 / HNRNPLL",
+          "RASGRP3 / CCT4",
+          "FLT4 / ATOX1"
+        ],
+        "top_score": 8.047570807480483,
+        "top_tie": 1
+      },
+      "joint10": {
+        "rank": [
+          72,
+          72
+        ],
+        "score": 1.1323605002305543,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1",
+          "SEC24A / N4BP3"
+        ],
+        "top_score": 3.7166553566508203,
+        "top_tie": 1
+      },
+      "joint2": {
+        "rank": [
+          68,
+          68
+        ],
+        "score": 1.11089289189321,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.428732255550059,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          78,
+          78
+        ],
+        "score": 1.075374992445836,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1",
+          "SEC24A / N4BP3"
+        ],
+        "top_score": 3.7331423623233677,
+        "top_tie": 1
+      },
+      "joint5": {
+        "rank": [
+          68,
+          68
+        ],
+        "score": 1.1503634657222848,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1",
+          "SEC24A / N4BP3"
+        ],
+        "top_score": 3.702191416842855,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          180,
+          180
+        ],
+        "score": 2.231690569400593,
+        "top": [
+          "ROPN1L / EXOC3",
+          "AK5 / ZZZ3",
+          "B4GALT7 / CAMLG",
+          "ZC4H2 / ZC3H12B"
+        ],
+        "top_score": 7.981163647324632,
+        "top_tie": 1
+      },
+      "pca10": {
+        "rank": [
+          294,
+          294
+        ],
+        "score": 0.05042743161177222,
+        "top": [
+          "DOK3 / DDX41",
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15"
+        ],
+        "top_score": 0.14223977567129653,
+        "top_tie": 1
+      },
+      "pca10_jerboa": {
+        "rank": [
+          106,
+          106
+        ],
+        "score": 1.02347171494612,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.2967299466740014,
+        "top_tie": 1
+      },
+      "pca2": {
+        "rank": [
+          160,
+          160
+        ],
+        "score": 0.043633413311954534,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.14054866220577214,
+        "top_tie": 1
+      },
+      "pca2_jerboa": {
+        "rank": [
+          70,
+          70
+        ],
+        "score": 1.02347171494612,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.2967299466740014,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          207,
+          207
+        ],
+        "score": 0.043633413311954534,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.14054866220577214,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          106,
+          106
+        ],
+        "score": 1.02347171494612,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.2967299466740014,
+        "top_tie": 1
+      },
+      "pca5": {
+        "rank": [
+          189,
+          189
+        ],
+        "score": 0.05042743161177222,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.14054866220577214,
+        "top_tie": 1
+      },
+      "pca5_jerboa": {
+        "rank": [
+          106,
+          106
+        ],
+        "score": 1.02347171494612,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.2967299466740014,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          5197,
+          5197
+        ],
+        "score": -18764.0,
+        "top": [
+          "DNASE1L2 / E4F1",
+          "AK5 / ZZZ3",
+          "CDC42EP1 / LGALS2",
+          "NDUFB7 / TECR"
+        ],
+        "top_score": -1.0,
+        "top_tie": 1
+      },
+      "varimax10": {
+        "rank": [
+          114,
+          114
+        ],
+        "score": 0.08087220067650233,
+        "top": [
+          "HAAO / MTA3",
+          "ARID5A / KANSL3",
+          "ARL5B / NSUN6",
+          "MCC / YTHDC2"
+        ],
+        "top_score": 0.17865623049585858,
+        "top_tie": 1
+      },
+      "varimax10_jerboa": {
+        "rank": [
+          257,
+          257
+        ],
+        "score": 0.5296552784054608,
+        "top": [
+          "HGSNAT / KCNU1",
+          "THOP1 / CREB3L3",
+          "FRMD3 / KDM4C",
+          "CDADC1 / SHISA2"
+        ],
+        "top_score": 2.721618231957542,
+        "top_tie": 1
+      },
+      "varimax2": {
+        "rank": [
+          127,
+          127
+        ],
+        "score": 0.05054977466039854,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.14586630893923244,
+        "top_tie": 1
+      },
+      "varimax2_jerboa": {
+        "rank": [
+          60,
+          60
+        ],
+        "score": 1.1634169967124077,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.3571533049889974,
+        "top_tie": 1
+      },
+      "varimax3": {
+        "rank": [
+          192,
+          192
+        ],
+        "score": 0.04771629406326769,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.1537039411650595,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          269,
+          269
+        ],
+        "score": 0.6114084776474539,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "SEC24A / N4BP3",
+          "GPX3 / HINT1"
+        ],
+        "top_score": 3.5678607638761948,
+        "top_tie": 1
+      },
+      "varimax5": {
+        "rank": [
+          154,
+          154
+        ],
+        "score": 0.06131861761691163,
+        "top": [
+          "HAAO / MTA3",
+          "ARL5B / NSUN6",
+          "TMEM42 / KIF15",
+          "SUN3 / HUS1"
+        ],
+        "top_score": 0.13816167447890582,
+        "top_tie": 1
+      },
+      "varimax5_jerboa": {
+        "rank": [
+          122,
+          122
+        ],
+        "score": 0.8452509273570316,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "SEC24A / N4BP3",
+          "LSMEM1 / SCIN",
+          "HGSNAT / KCNU1"
+        ],
+        "top_score": 3.0041534081815207,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 145,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 420761.7365774596,
+      "others_median": 174798.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 11910,
+    "n_shortest": 120,
+    "pair_n": 145,
+    "species": 167,
+    "variance": [
+      0.08348601325684125,
+      0.0640607195312684,
+      0.04852314968086294,
+      0.04001867111472161,
+      0.032177405127935974,
+      0.02821373807003941,
+      0.023012084331580005,
+      0.01795580432033719,
+      0.015986472690992244,
+      0.013331376566242677
+    ]
+  },
+  "observed": {
+    "fits": {
+      "direct": {
+        "rank": [
+          112,
+          112
+        ],
+        "score": 3.1101265866362464,
+        "top": [
+          "ROPN1L / EXOC3",
+          "KIDINS220 / HNRNPLL",
+          "RASGRP3 / CCT4",
+          "WFDC1 / VPS35"
+        ],
+        "top_score": 8.06736144274276,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          72,
+          72
+        ],
+        "score": 1.0782647003712515,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1",
+          "SEC24A / N4BP3"
+        ],
+        "top_score": 3.5205771989247046,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          180,
+          180
+        ],
+        "score": 2.231690569400593,
+        "top": [
+          "ROPN1L / EXOC3",
+          "AK5 / ZZZ3",
+          "B4GALT7 / CAMLG",
+          "ZC4H2 / ZC3H12B"
+        ],
+        "top_score": 7.981267108899573,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          171,
+          171
+        ],
+        "score": 0.04665824661859574,
+        "top": [
+          "ARL5B / NSUN6",
+          "TMEM42 / KIF15",
+          "SNRPA1 / SELENOS",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.12375891423173961,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          68,
+          68
+        ],
+        "score": 1.232219568396478,
+        "top": [
+          "ARL5B / NSUN6",
+          "TMEM42 / KIF15",
+          "SNRPA1 / SELENOS",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 3.268407343431386,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          5243,
+          5243
+        ],
+        "score": -18764.0,
+        "top": [
+          "DNASE1L2 / E4F1",
+          "AK5 / ZZZ3",
+          "CDC42EP1 / LGALS2",
+          "NDUFB7 / TECR"
+        ],
+        "top_score": -1.0,
+        "top_tie": 1
+      },
+      "varimax3": {
+        "rank": [
+          133,
+          133
+        ],
+        "score": 0.056189281349091395,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.1472615543506494,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          169,
+          169
+        ],
+        "score": 0.7270503497845214,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "SEC24A / N4BP3",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1"
+        ],
+        "top_score": 3.4368568988441623,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 145,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 420761.73657746107,
+      "others_median": 174798.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 11959,
+    "n_shortest": 124,
+    "pair_n": 145,
+    "species": 145,
+    "variance": [
+      0.08721290717386347,
+      0.0692365050521144,
+      0.04877088393876445
+    ]
+  },
+  "split0": {
+    "fits": {
+      "direct": {
+        "rank": [
+          118,
+          118
+        ],
+        "score": 2.946671335092125,
+        "top": [
+          "ROPN1L / EXOC3",
+          "KIDINS220 / HNRNPLL",
+          "WFDC1 / VPS35",
+          "AK5 / ZZZ3"
+        ],
+        "top_score": 8.01718603085712,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          182,
+          182
+        ],
+        "score": 0.7163799867729149,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "GPX3 / HINT1",
+          "SEC24A / N4BP3"
+        ],
+        "top_score": 3.6817457773920594,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          175,
+          175
+        ],
+        "score": 2.2023571704577822,
+        "top": [
+          "ROPN1L / EXOC3",
+          "ZC4H2 / ZC3H12B",
+          "AK5 / ZZZ3",
+          "B4GALT7 / CAMLG"
+        ],
+        "top_score": 7.980732560791246,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          357,
+          357
+        ],
+        "score": 0.03315599045866481,
+        "top": [
+          "ARL5B / NSUN6",
+          "TMEM42 / KIF15",
+          "SNRPA1 / SELENOS",
+          "SUMF2 / CCT6A"
+        ],
+        "top_score": 0.11174172071808591,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          84,
+          84
+        ],
+        "score": 0.992374522269205,
+        "top": [
+          "ARL5B / NSUN6",
+          "TMEM42 / KIF15",
+          "SNRPA1 / SELENOS",
+          "LSMEM1 / SCIN"
+        ],
+        "top_score": 3.3444827067794662,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          5087,
+          5087
+        ],
+        "score": -18764.0,
+        "top": [
+          "DNASE1L2 / E4F1",
+          "AK5 / ZZZ3",
+          "CDC42EP1 / LGALS2",
+          "NDUFB7 / TECR"
+        ],
+        "top_score": -1.0,
+        "top_tie": 1
+      },
+      "varimax3": {
+        "rank": [
+          308,
+          308
+        ],
+        "score": 0.036298182474508105,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.15181805876518142,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          596,
+          596
+        ],
+        "score": 0.4006510801867462,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "GPX3 / HINT1",
+          "SEC24A / N4BP3",
+          "LSMEM1 / SCIN"
+        ],
+        "top_score": 3.528494484611592,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 72,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 357312.7595998266,
+      "others_median": 169745.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 11772,
+    "n_shortest": 157,
+    "pair_n": 72,
+    "species": 84,
+    "variance": [
+      0.11243322708406639,
+      0.06648244322621207,
+      0.05167851240341568
+    ]
+  },
+  "split1": {
+    "fits": {
+      "direct": {
+        "rank": [
+          108,
+          108
+        ],
+        "score": 3.269103612110662,
+        "top": [
+          "ROPN1L / EXOC3",
+          "KIDINS220 / HNRNPLL",
+          "RASGRP3 / CCT4",
+          "FLT4 / ATOX1"
+        ],
+        "top_score": 8.07874479908107,
+        "top_tie": 1
+      },
+      "joint3": {
+        "rank": [
+          53,
+          53
+        ],
+        "score": 1.5442687424307973,
+        "top": [
+          "B4GALT7 / CAMLG",
+          "LSMEM1 / SCIN",
+          "JMJD4 / ZNF496",
+          "GPX3 / HINT1"
+        ],
+        "top_score": 3.376133926812469,
+        "top_tie": 1
+      },
+      "median": {
+        "rank": [
+          169,
+          169
+        ],
+        "score": 2.3664422239694165,
+        "top": [
+          "ROPN1L / EXOC3",
+          "B4GALT7 / CAMLG",
+          "IL33 / RANBP6",
+          "TAFA1 / SUCLG2"
+        ],
+        "top_score": 7.987213786545432,
+        "top_tie": 1
+      },
+      "pca3": {
+        "rank": [
+          89,
+          89
+        ],
+        "score": 0.056910598075035436,
+        "top": [
+          "SNRPA1 / SELENOS",
+          "ARL5B / NSUN6",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.13980861942378073,
+        "top_tie": 1
+      },
+      "pca3_jerboa": {
+        "rank": [
+          94,
+          94
+        ],
+        "score": 1.2038384982773267,
+        "top": [
+          "SNRPA1 / SELENOS",
+          "ARL5B / NSUN6",
+          "B4GALT7 / CAMLG",
+          "TMEM42 / KIF15"
+        ],
+        "top_score": 2.9573928959847025,
+        "top_tie": 1
+      },
+      "short": {
+        "rank": [
+          5192,
+          5192
+        ],
+        "score": -18764.0,
+        "top": [
+          "DNASE1L2 / E4F1",
+          "CDC42EP1 / LGALS2",
+          "NDUFB7 / TECR",
+          "POLR2I / TBCB"
+        ],
+        "top_score": -1.0,
+        "top_tie": 1
+      },
+      "varimax3": {
+        "rank": [
+          128,
+          128
+        ],
+        "score": 0.054243218257615786,
+        "top": [
+          "ARL5B / NSUN6",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15",
+          "DBF4 / ADAM22"
+        ],
+        "top_score": 0.1486643881806957,
+        "top_tie": 1
+      },
+      "varimax3_jerboa": {
+        "rank": [
+          123,
+          123
+        ],
+        "score": 1.0330332229017336,
+        "top": [
+          "ARL5B / NSUN6",
+          "B4GALT7 / CAMLG",
+          "SNRPA1 / SELENOS",
+          "TMEM42 / KIF15"
+        ],
+        "top_score": 2.8312341521413398,
+        "top_tie": 1
+      }
+    },
+    "focal": {
+      "count": 74,
+      "jerboa": 18764,
+      "jerboa_shortest": true,
+      "others_geomean": 493263.6176732493,
+      "others_median": 200013.0,
+      "pair": "AMPH / STARD3NL"
+    },
+    "n": 11899,
+    "n_shortest": 156,
+    "pair_n": 74,
+    "species": 84,
+    "variance": [
+      0.07729810092519891,
+      0.06232831361418298,
+      0.05072314894558079
+    ]
+  }
+}

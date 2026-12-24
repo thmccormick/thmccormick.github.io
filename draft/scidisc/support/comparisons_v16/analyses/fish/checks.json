@@ -1,0 +1,218 @@
+{
+  "same_counts": {
+    "pca2": {
+      "rank": [
+        4,
+        4
+      ],
+      "first_two": [
+        "pdk3a",
+        "runx2a"
+      ]
+    },
+    "pca3": {
+      "rank": [
+        4,
+        4
+      ],
+      "first_two": [
+        "pdk3a",
+        "runx2a"
+      ]
+    },
+    "pca5": {
+      "rank": [
+        4,
+        4
+      ],
+      "first_two": [
+        "pdk3a",
+        "runx2a"
+      ]
+    },
+    "pca10": {
+      "rank": [
+        6,
+        6
+      ],
+      "first_two": [
+        "LOC101882899",
+        "pdk3a"
+      ]
+    },
+    "varimax2": {
+      "rank": [
+        3,
+        3
+      ],
+      "first_two": [
+        "pdk3a",
+        "rab34b"
+      ]
+    },
+    "varimax3": {
+      "rank": [
+        2,
+        2
+      ],
+      "first_two": [
+        "pdk3a",
+        "lhb"
+      ]
+    },
+    "varimax5": {
+      "rank": [
+        11,
+        11
+      ],
+      "first_two": [
+        "crygn2",
+        "gpr137bb"
+      ]
+    },
+    "varimax10": {
+      "rank": [
+        2,
+        2
+      ],
+      "first_two": [
+        "runx2a",
+        "lhb"
+      ]
+    }
+  },
+  "same_counts_and_barracudina": {
+    "pca2": {
+      "rank": [
+        3,
+        3
+      ],
+      "first_two": [
+        "runx2a",
+        "majin"
+      ]
+    },
+    "pca3": {
+      "rank": [
+        3,
+        3
+      ],
+      "first_two": [
+        "runx2a",
+        "majin"
+      ]
+    },
+    "pca5": {
+      "rank": [
+        3,
+        3
+      ],
+      "first_two": [
+        "runx2a",
+        "majin"
+      ]
+    },
+    "pca10": {
+      "rank": [
+        4,
+        4
+      ],
+      "first_two": [
+        "LOC101882899",
+        "runx2a"
+      ]
+    },
+    "varimax2": {
+      "rank": [
+        2,
+        2
+      ],
+      "first_two": [
+        "rab34b",
+        "lhb"
+      ]
+    },
+    "varimax3": {
+      "rank": [
+        1,
+        1
+      ],
+      "first_two": [
+        "lhb",
+        "rab34b"
+      ]
+    },
+    "varimax5": {
+      "rank": [
+        5,
+        5
+      ],
+      "first_two": [
+        "crygn2",
+        "gpr137bb"
+      ]
+    },
+    "varimax10": {
+      "rank": [
+        2,
+        2
+      ],
+      "first_two": [
+        "runx2a",
+        "lhb"
+      ]
+    }
+  },
+  "annotation_check": [
+    {
+      "assembly": "GCF_951216825.1",
+      "species": "Electrona antarctica",
+      "number_beta1like": 1,
+      "tshba": 306929285,
+      "lhb": 0,
+      "fshb": 0
+    },
+    {
+      "assembly": "GCF_963280865.1",
+      "species": "Gymnoscopelus braueri",
+      "number_beta1like": 2,
+      "tshba": 308081887,
+      "lhb": 0,
+      "fshb": 0
+    },
+    {
+      "assembly": "GCF_963454915.1",
+      "species": "Gymnoscopelus microlampas",
+      "number_beta1like": 2,
+      "tshba": 311048512,
+      "lhb": 0,
+      "fshb": 0
+    },
+    {
+      "assembly": "GCF_963921795.1",
+      "species": "Nannobrachium achirus",
+      "number_beta1like": 2,
+      "tshba": 308287132,
+      "lhb": 0,
+      "fshb": 0
+    },
+    {
+      "assembly": "GCF_963924005.1",
+      "species": "Protomyctophum bolini",
+      "number_beta1like": 0,
+      "tshba": 308334390,
+      "lhb": 0,
+      "fshb": 0
+    },
+    {
+      "assembly": "GCF_964188405.1",
+      "species": "Protomyctophum parallelum",
+      "number_beta1like": 1,
+      "tshba": 310862954,
+      "lhb": 0,
+      "fshb": 0
+    }
+  ],
+  "leader_profile_identical": true,
+  "lantern_and_barracudina_missing": 286
+}

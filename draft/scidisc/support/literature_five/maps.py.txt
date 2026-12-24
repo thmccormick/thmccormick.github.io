@@ -1,0 +1,35 @@
+"""Read the published map and compare cattle breakpoints with the rankings saved before this check.
+Run with Python, openpyxl, and the two saved UCSC JSON responses. No spreadsheet edits.
+Damas 2022 files from https://pmc-oa-opendata.s3.amazonaws.com/PMC9550189.1/pnas.2209139119.sd09.xlsx and sd01.xlsx.
+The UCSC requests were https://api.genome.ucsc.edu/getData/track?genome=bosTau9;track=ncbiRefSeq;chrom=chr13;start=X;end=Y
+where X=position-30000 and Y=position+140000 for each position in the file names.
+"""
+from pathlib import Path
+import json,csv,gzip
+from openpyxl import load_workbook
+D=Path(__file__).parent.resolve()
+def rows(n):
+    w=load_workbook(D/f'Damas2022_S{n}.xlsx',read_only=True,data_only=True)
+    s=w.worksheets[0]
+    return {i:row for i,row in enumerate(s.values,start=1)}
+print('Reference',rows(1)[7][:7])
+s=rows(9)
+branch='fereungulata > cetartiodactyla'
+br={i:q[:3] for i,q in s.items() if q[4]==branch}
+print('Number of breakpoint regions on this branch',len(br))
+print('Chromosome 13',[(i,r)for i,r in br.items() if r[0]==13])
+assert s[109][4]==s[113][4]==branch
+for pos,gene,row in [(20313421,'ARL5B',109),(32990196,'NSUN6',113)]:
+    f=json.loads((D/f'chr13_{pos}.json').read_text())
+    assert f['genome']=='bosTau9' and f['chrom']=='chr13'
+    variants=[r for r in f['ncbiRefSeq'] if r['name2']==gene]
+    lo,hi=min(v['txStart'] for v in variants)+1,max(v['txEnd'] for v in variants)
+    _,l,h=br[row]
+    print('Transcript span, 1-based inclusive',gene,lo,hi,'distance to breakpoint region (approx. bases)',max(0,lo-h,l-hi))
+    assert max(0,lo-h,l-hi)<1100
+with gzip.open(D.parent/'comparisons_v16/analyses/jerboa/rankings.csv.gz','rt') as f:
+    rank=list(csv.DictReader(f))
+print('Top pair of',len(rank))
+z=min(rank,key=lambda row:int(row['varimax3_from']))
+print({k:z[k] for k in ('pair','pca3_from','varimax3_from','direct_from')})
+assert z['pair']=='ARL5B / NSUN6'

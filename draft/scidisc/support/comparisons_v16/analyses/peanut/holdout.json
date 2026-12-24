@@ -1,0 +1,596 @@
+[
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409260",
+      "SRR5409263"
+    ],
+    "n": 8293,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 7,
+      "cutoffs": 6
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409260",
+      "SRR5409264"
+    ],
+    "n": 8354,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 8,
+      "direction": 7,
+      "cutoffs": 6
+    },
+    "varimax": {
+      "first": 5718,
+      "top_rank_in_pair4864": 2,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409260",
+      "SRR5409265"
+    ],
+    "n": 8413,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 5718,
+      "top_rank_in_pair4864": 2,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409261",
+      "SRR5409263"
+    ],
+    "n": 8276,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 6
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409261",
+      "SRR5409264"
+    ],
+    "n": 8331,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409261",
+      "SRR5409265"
+    ],
+    "n": 8391,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409262",
+      "SRR5409263"
+    ],
+    "n": 8232,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 5
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409262",
+      "SRR5409264"
+    ],
+    "n": 8286,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409257",
+      "SRR5409262",
+      "SRR5409265"
+    ],
+    "n": 8335,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409260",
+      "SRR5409263"
+    ],
+    "n": 8418,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409260",
+      "SRR5409264"
+    ],
+    "n": 8470,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 8,
+      "direction": 7,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 5718,
+      "top_rank_in_pair4864": 2,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 8
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409260",
+      "SRR5409265"
+    ],
+    "n": 8538,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 8,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 5718,
+      "top_rank_in_pair4864": 2,
+      "testable": 9,
+      "direction": 9,
+      "cutoffs": 8
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409261",
+      "SRR5409263"
+    ],
+    "n": 8401,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 6
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409261",
+      "SRR5409264"
+    ],
+    "n": 8448,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 16758,
+      "top_rank_in_pair4864": 2,
+      "testable": 10,
+      "direction": 9,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409261",
+      "SRR5409265"
+    ],
+    "n": 8511,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409262",
+      "SRR5409263"
+    ],
+    "n": 8352,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409262",
+      "SRR5409264"
+    ],
+    "n": 8397,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409258",
+      "SRR5409262",
+      "SRR5409265"
+    ],
+    "n": 8452,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409260",
+      "SRR5409263"
+    ],
+    "n": 8342,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 9,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 9,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409260",
+      "SRR5409264"
+    ],
+    "n": 8398,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 9,
+      "direction": 7,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 8
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409260",
+      "SRR5409265"
+    ],
+    "n": 8461,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 7
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 9,
+      "cutoffs": 8
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409261",
+      "SRR5409263"
+    ],
+    "n": 8336,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 6
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409261",
+      "SRR5409264"
+    ],
+    "n": 8384,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 16758,
+      "top_rank_in_pair4864": 2,
+      "testable": 10,
+      "direction": 8,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409261",
+      "SRR5409265"
+    ],
+    "n": 8451,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 7
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409262",
+      "SRR5409263"
+    ],
+    "n": 8304,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409262",
+      "SRR5409264"
+    ],
+    "n": 8348,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 7,
+      "cutoffs": 6
+    }
+  },
+  {
+    "held": [
+      "SRR5409259",
+      "SRR5409262",
+      "SRR5409265"
+    ],
+    "n": 8403,
+    "pca": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 5
+    },
+    "varimax": {
+      "first": 4864,
+      "top_rank_in_pair4864": 1,
+      "testable": 10,
+      "direction": 6,
+      "cutoffs": 6
+    }
+  }
+]

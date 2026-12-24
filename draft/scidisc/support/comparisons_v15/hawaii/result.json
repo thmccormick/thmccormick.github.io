@@ -1,0 +1,1836 @@
+{
+  "e_root_both_PCA_2": {
+    "es": 0.712520719900717,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "epithelia_gland_like",
+      "trans_fibre_gland",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        16,
+        16
+      ],
+      "meiotic_3": [
+        19,
+        19
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        34,
+        34
+      ]
+    }
+  },
+  "e_root_both_varimax_2": {
+    "es": 0.712520719900717,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "epithelia_dorsal_like",
+      "lipophil",
+      "epithelia_ventral"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        26,
+        26
+      ],
+      "meiotic_3": [
+        27,
+        27
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        33,
+        33
+      ]
+    }
+  },
+  "e_root_both_PCA_3": {
+    "es": 0.8483930789284689,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "meiotic_2",
+      "peptidergic_iota_like",
+      "epithelia_gland_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        22,
+        22
+      ],
+      "meiotic_2": [
+        3,
+        3
+      ],
+      "meiotic_3": [
+        27,
+        27
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_both_varimax_3": {
+    "es": 0.8483930789284689,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "meiotic_2",
+      "peptidergic_iota_like",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        22,
+        22
+      ],
+      "meiotic_2": [
+        3,
+        3
+      ],
+      "meiotic_3": [
+        31,
+        31
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_both_PCA_5": {
+    "es": 0.9687384135160735,
+    "first": [
+      "meiotic_4",
+      "trans_fibre_epithelia",
+      "epithelia_unknown_1",
+      "trans_lipophil_1_gland",
+      "meiotic_2"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        5,
+        5
+      ],
+      "meiotic_3": [
+        7,
+        7
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_both_varimax_5": {
+    "es": 0.9687384135160735,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "trans_fibre_epithelia",
+      "meiotic_2",
+      "trans_fibre_gland"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        4,
+        4
+      ],
+      "meiotic_3": [
+        8,
+        8
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        37,
+        37
+      ]
+    }
+  },
+  "e_root_only2_PCA_2": {
+    "es": 1.0,
+    "first": [
+      "meiotic_4",
+      "meiotic_2",
+      "peptidergic_iota_like",
+      "epithelia_dorsal",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        19,
+        19
+      ],
+      "meiotic_2": [
+        2,
+        2
+      ],
+      "meiotic_3": [
+        20,
+        20
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_only2_varimax_2": {
+    "es": 1.0,
+    "first": [
+      "meiotic_4",
+      "meiotic_2",
+      "peptidergic_iota_like",
+      "epithelia_dorsal",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        19,
+        19
+      ],
+      "meiotic_2": [
+        2,
+        2
+      ],
+      "meiotic_3": [
+        21,
+        21
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_drop_dense_PCA_2": {
+    "es": 0.683169341818625,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "meiotic_2",
+      "epithelia_dorsal",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        17,
+        17
+      ],
+      "meiotic_2": [
+        3,
+        3
+      ],
+      "meiotic_3": [
+        10,
+        10
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        37,
+        37
+      ]
+    }
+  },
+  "e_root_drop_dense_varimax_2": {
+    "es": 0.683169341818625,
+    "first": [
+      "meiotic_4",
+      "epithelia_dorsal",
+      "meiotic_2",
+      "trans_lipophil_1_gland",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        18,
+        18
+      ],
+      "meiotic_2": [
+        3,
+        3
+      ],
+      "meiotic_3": [
+        10,
+        10
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        37,
+        37
+      ]
+    }
+  },
+  "e_root_drop_dense_PCA_3": {
+    "es": 0.837030605083737,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "meiotic_2",
+      "epithelia_dorsal",
+      "peptidergic_iota_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        21,
+        21
+      ],
+      "meiotic_2": [
+        3,
+        3
+      ],
+      "meiotic_3": [
+        13,
+        13
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_drop_dense_varimax_3": {
+    "es": 0.837030605083737,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "peptidergic_iota_like",
+      "epithelia_dorsal_like",
+      "meiotic_2"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        26,
+        26
+      ],
+      "meiotic_2": [
+        5,
+        5
+      ],
+      "meiotic_3": [
+        21,
+        21
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_root_drop_dense_PCA_5": {
+    "es": 0.9765002362760341,
+    "first": [
+      "meiotic_4",
+      "peptidergic_mu_like",
+      "trans_lipophil_1_gland",
+      "meiotic_2",
+      "epithelia_dorsal"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        25,
+        25
+      ],
+      "meiotic_2": [
+        4,
+        4
+      ],
+      "meiotic_3": [
+        15,
+        15
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        32,
+        32
+      ]
+    }
+  },
+  "e_root_drop_dense_varimax_5": {
+    "es": 0.9765002362760341,
+    "first": [
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "peptidergic_mu_like",
+      "meiotic_2",
+      "gland_1"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        33,
+        33
+      ],
+      "meiotic_2": [
+        4,
+        4
+      ],
+      "meiotic_3": [
+        14,
+        14
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        35,
+        35
+      ]
+    }
+  },
+  "e_per_bin_both_PCA_2": {
+    "es": 0.6556055690808889,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "peptidergic_gamma",
+      "peptidergic_nu"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        19,
+        19
+      ],
+      "meiotic_2": [
+        33,
+        33
+      ],
+      "meiotic_3": [
+        27,
+        27
+      ],
+      "meiotic_4": [
+        7,
+        7
+      ],
+      "peptidergic_iota": [
+        34,
+        34
+      ]
+    }
+  },
+  "e_per_bin_both_varimax_2": {
+    "es": 0.6556055690808889,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "meiotic_4",
+      "peptidergic_lambda"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        21,
+        21
+      ],
+      "meiotic_2": [
+        32,
+        32
+      ],
+      "meiotic_3": [
+        29,
+        29
+      ],
+      "meiotic_4": [
+        4,
+        4
+      ],
+      "peptidergic_iota": [
+        36,
+        36
+      ]
+    }
+  },
+  "e_per_bin_both_PCA_3": {
+    "es": 0.8001000992658638,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "trans_fibre_epithelia",
+      "peptidergic_nu"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        23,
+        23
+      ],
+      "meiotic_2": [
+        19,
+        19
+      ],
+      "meiotic_3": [
+        17,
+        17
+      ],
+      "meiotic_4": [
+        10,
+        10
+      ],
+      "peptidergic_iota": [
+        35,
+        35
+      ]
+    }
+  },
+  "e_per_bin_both_varimax_3": {
+    "es": 0.8001000992658638,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "peptidergic_nu",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        28,
+        28
+      ],
+      "meiotic_2": [
+        17,
+        17
+      ],
+      "meiotic_3": [
+        21,
+        21
+      ],
+      "meiotic_4": [
+        6,
+        6
+      ],
+      "peptidergic_iota": [
+        36,
+        36
+      ]
+    }
+  },
+  "e_per_bin_both_PCA_5": {
+    "es": 0.9575145722108755,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_progenitors",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        31,
+        31
+      ],
+      "meiotic_2": [
+        25,
+        25
+      ],
+      "meiotic_3": [
+        23,
+        23
+      ],
+      "meiotic_4": [
+        14,
+        14
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_per_bin_both_varimax_5": {
+    "es": 0.9575145722108755,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_progenitors",
+      "peptidergic_theta",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        33,
+        33
+      ],
+      "meiotic_2": [
+        25,
+        25
+      ],
+      "meiotic_3": [
+        24,
+        24
+      ],
+      "meiotic_4": [
+        10,
+        10
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_per_bin_only2_PCA_2": {
+    "es": 1.0,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_theta",
+      "peptidergic_iota_like",
+      "meiotic_4",
+      "trans_fibre_gland"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        19,
+        19
+      ],
+      "meiotic_2": [
+        13,
+        13
+      ],
+      "meiotic_3": [
+        28,
+        28
+      ],
+      "meiotic_4": [
+        4,
+        4
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_per_bin_only2_varimax_2": {
+    "es": 1.0,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_theta",
+      "peptidergic_iota_like",
+      "trans_fibre_gland",
+      "meiotic_4"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        19,
+        19
+      ],
+      "meiotic_2": [
+        15,
+        15
+      ],
+      "meiotic_3": [
+        28,
+        28
+      ],
+      "meiotic_4": [
+        5,
+        5
+      ],
+      "peptidergic_iota": [
+        38,
+        38
+      ]
+    }
+  },
+  "e_per_bin_drop_dense_PCA_2": {
+    "es": 0.6291226316996978,
+    "first": [
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "peptidergic_omicron",
+      "peptidergic_lambda",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        31,
+        31
+      ],
+      "meiotic_2": [
+        36,
+        36
+      ],
+      "meiotic_3": [
+        23,
+        23
+      ],
+      "meiotic_4": [
+        10,
+        10
+      ],
+      "peptidergic_iota": [
+        20,
+        20
+      ]
+    }
+  },
+  "e_per_bin_drop_dense_varimax_2": {
+    "es": 0.6291226316996978,
+    "first": [
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "peptidergic_lambda",
+      "peptidergic_nu",
+      "peptidergic_omicron"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        36,
+        36
+      ],
+      "meiotic_2": [
+        35,
+        35
+      ],
+      "meiotic_3": [
+        19,
+        19
+      ],
+      "meiotic_4": [
+        10,
+        10
+      ],
+      "peptidergic_iota": [
+        16,
+        16
+      ]
+    }
+  },
+  "e_per_bin_drop_dense_PCA_3": {
+    "es": 0.8000125240515149,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "peptidergic_lambda",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        33,
+        33
+      ],
+      "meiotic_2": [
+        22,
+        22
+      ],
+      "meiotic_3": [
+        20,
+        20
+      ],
+      "meiotic_4": [
+        11,
+        11
+      ],
+      "peptidergic_iota": [
+        24,
+        24
+      ]
+    }
+  },
+  "e_per_bin_drop_dense_varimax_3": {
+    "es": 0.8000125240515149,
+    "first": [
+      "peptidergic_alpha",
+      "peptidergic_omicron",
+      "peptidergic_theta",
+      "peptidergic_lambda",
+      "peptidergic_nu"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        37,
+        37
+      ],
+      "meiotic_2": [
+        28,
+        28
+      ],
+      "meiotic_3": [
+        19,
+        19
+      ],
+      "meiotic_4": [
+        6,
+        6
+      ],
+      "peptidergic_iota": [
+        20,
+        20
+      ]
+    }
+  },
+  "e_per_bin_drop_dense_PCA_5": {
+    "es": 0.9623241374656479,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_progenitors",
+      "trans_fibre_epithelia",
+      "meiotic_4"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        18,
+        18
+      ],
+      "meiotic_2": [
+        24,
+        24
+      ],
+      "meiotic_3": [
+        29,
+        29
+      ],
+      "meiotic_4": [
+        5,
+        5
+      ],
+      "peptidergic_iota": [
+        31,
+        31
+      ]
+    }
+  },
+  "e_per_bin_drop_dense_varimax_5": {
+    "es": 0.9623241374656479,
+    "first": [
+      "peptidergic_alpha",
+      "peptidergic_omicron",
+      "peptidergic_theta",
+      "peptidergic_progenitors",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        16,
+        16
+      ],
+      "meiotic_2": [
+        29,
+        29
+      ],
+      "meiotic_3": [
+        22,
+        22
+      ],
+      "meiotic_4": [
+        6,
+        6
+      ],
+      "peptidergic_iota": [
+        28,
+        28
+      ]
+    }
+  },
+  "raw_root_both_PCA_2": {
+    "es": 0.8371348857841321,
+    "first": [
+      "epithelia_ventral",
+      "meiotic_4",
+      "epithelia_dorsal",
+      "epithelia_dorsal_like",
+      "trans_epithelia_dorsal_ventral"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        24,
+        24
+      ],
+      "meiotic_2": [
+        13,
+        13
+      ],
+      "meiotic_3": [
+        9,
+        9
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        6,
+        6
+      ]
+    }
+  },
+  "raw_root_both_varimax_2": {
+    "es": 0.8371348857841321,
+    "first": [
+      "epithelia_ventral",
+      "meiotic_4",
+      "epithelia_dorsal",
+      "peptidergic_iota",
+      "trans_lipophil_1_gland"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        11,
+        11
+      ],
+      "meiotic_3": [
+        8,
+        8
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_root_both_PCA_3": {
+    "es": 0.894311989733116,
+    "first": [
+      "epithelia_ventral",
+      "meiotic_4",
+      "peptidergic_progenitors",
+      "epithelia_dorsal",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        28,
+        28
+      ],
+      "meiotic_2": [
+        18,
+        18
+      ],
+      "meiotic_3": [
+        12,
+        12
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        9,
+        9
+      ]
+    }
+  },
+  "raw_root_both_varimax_3": {
+    "es": 0.894311989733116,
+    "first": [
+      "meiotic_4",
+      "epithelia_ventral",
+      "epithelia_dorsal",
+      "epithelia_dorsal_like",
+      "peptidergic_iota"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        22,
+        22
+      ],
+      "meiotic_2": [
+        9,
+        9
+      ],
+      "meiotic_3": [
+        13,
+        13
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        5,
+        5
+      ]
+    }
+  },
+  "raw_root_both_PCA_5": {
+    "es": 0.973498087502039,
+    "first": [
+      "epithelia_ventral",
+      "meiotic_4",
+      "peptidergic_progenitors",
+      "meiotic_2",
+      "epithelia_gland_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        29,
+        29
+      ],
+      "meiotic_2": [
+        4,
+        4
+      ],
+      "meiotic_3": [
+        19,
+        19
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        13,
+        13
+      ]
+    }
+  },
+  "raw_root_both_varimax_5": {
+    "es": 0.973498087502039,
+    "first": [
+      "meiotic_4",
+      "epithelia_ventral",
+      "trans_lipophil_1_gland",
+      "epithelia_dorsal",
+      "meiotic_2"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        31,
+        31
+      ],
+      "meiotic_2": [
+        5,
+        5
+      ],
+      "meiotic_3": [
+        21,
+        21
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        14,
+        14
+      ]
+    }
+  },
+  "raw_root_only2_PCA_2": {
+    "es": 1.0,
+    "first": [
+      "meiotic_4",
+      "peptidergic_iota_like",
+      "trans_lipophil_1_gland",
+      "peptidergic_iota",
+      "epithelia_dorsal"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        31,
+        31
+      ],
+      "meiotic_2": [
+        6,
+        6
+      ],
+      "meiotic_3": [
+        29,
+        29
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_root_only2_varimax_2": {
+    "es": 1.0,
+    "first": [
+      "meiotic_4",
+      "peptidergic_iota_like",
+      "trans_lipophil_1_gland",
+      "peptidergic_iota",
+      "epithelia_dorsal"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        31,
+        31
+      ],
+      "meiotic_2": [
+        6,
+        6
+      ],
+      "meiotic_3": [
+        29,
+        29
+      ],
+      "meiotic_4": [
+        1,
+        1
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_root_drop_dense_PCA_2": {
+    "es": 0.8527359794722947,
+    "first": [
+      "gland_1",
+      "meiotic_4",
+      "epithelia_ventral",
+      "trans_epithelia_dorsal_ventral",
+      "epithelia_dorsal"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        22,
+        22
+      ],
+      "meiotic_2": [
+        13,
+        13
+      ],
+      "meiotic_3": [
+        10,
+        10
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        9,
+        9
+      ]
+    }
+  },
+  "raw_root_drop_dense_varimax_2": {
+    "es": 0.8527359794722947,
+    "first": [
+      "gland_1",
+      "meiotic_4",
+      "epithelia_ventral",
+      "peptidergic_iota",
+      "epithelia_dorsal"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        24,
+        24
+      ],
+      "meiotic_2": [
+        13,
+        13
+      ],
+      "meiotic_3": [
+        11,
+        11
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_root_drop_dense_PCA_3": {
+    "es": 0.9080100376028748,
+    "first": [
+      "gland_1",
+      "meiotic_4",
+      "epithelia_ventral",
+      "meiotic_2",
+      "trans_epithelia_dorsal_ventral"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        32,
+        32
+      ],
+      "meiotic_2": [
+        4,
+        4
+      ],
+      "meiotic_3": [
+        15,
+        15
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        13,
+        13
+      ]
+    }
+  },
+  "raw_root_drop_dense_varimax_3": {
+    "es": 0.9080100376028748,
+    "first": [
+      "gland_1",
+      "meiotic_4",
+      "epithelia_ventral",
+      "meiotic_2",
+      "epithelia_dorsal_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        35,
+        35
+      ],
+      "meiotic_2": [
+        4,
+        4
+      ],
+      "meiotic_3": [
+        15,
+        15
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        7,
+        7
+      ]
+    }
+  },
+  "raw_root_drop_dense_PCA_5": {
+    "es": 0.980600581827598,
+    "first": [
+      "gland_1",
+      "meiotic_4",
+      "trans_lipophil_1_gland",
+      "epithelia_ventral",
+      "meiotic_2"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        37,
+        37
+      ],
+      "meiotic_2": [
+        5,
+        5
+      ],
+      "meiotic_3": [
+        19,
+        19
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        16,
+        16
+      ]
+    }
+  },
+  "raw_root_drop_dense_varimax_5": {
+    "es": 0.980600581827598,
+    "first": [
+      "epithelia_ventral",
+      "meiotic_4",
+      "gland_1",
+      "trans_lipophil_1_gland",
+      "epithelia_dorsal"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        38,
+        38
+      ],
+      "meiotic_2": [
+        9,
+        9
+      ],
+      "meiotic_3": [
+        23,
+        23
+      ],
+      "meiotic_4": [
+        2,
+        2
+      ],
+      "peptidergic_iota": [
+        13,
+        13
+      ]
+    }
+  },
+  "raw_per_bin_both_PCA_2": {
+    "es": 0.7499708499958908,
+    "first": [
+      "peptidergic_iota",
+      "peptidergic_progenitors",
+      "peptidergic_theta",
+      "trans_lipophil_1_epithelia",
+      "peptidergic_nu"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        16,
+        16
+      ],
+      "meiotic_2": [
+        31,
+        31
+      ],
+      "meiotic_3": [
+        11,
+        11
+      ],
+      "meiotic_4": [
+        6,
+        6
+      ],
+      "peptidergic_iota": [
+        1,
+        1
+      ]
+    }
+  },
+  "raw_per_bin_both_varimax_2": {
+    "es": 0.7499708499958908,
+    "first": [
+      "peptidergic_theta",
+      "peptidergic_progenitors",
+      "peptidergic_iota",
+      "peptidergic_nu",
+      "meiotic_4"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        20,
+        20
+      ],
+      "meiotic_2": [
+        31,
+        31
+      ],
+      "meiotic_3": [
+        11,
+        11
+      ],
+      "meiotic_4": [
+        5,
+        5
+      ],
+      "peptidergic_iota": [
+        3,
+        3
+      ]
+    }
+  },
+  "raw_per_bin_both_PCA_3": {
+    "es": 0.8682255009316486,
+    "first": [
+      "peptidergic_kappa",
+      "peptidergic_iota",
+      "peptidergic_progenitors",
+      "peptidergic_gamma_like",
+      "peptidergic_theta"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        19,
+        19
+      ],
+      "meiotic_2": [
+        33,
+        33
+      ],
+      "meiotic_3": [
+        15,
+        15
+      ],
+      "meiotic_4": [
+        9,
+        9
+      ],
+      "peptidergic_iota": [
+        2,
+        2
+      ]
+    }
+  },
+  "raw_per_bin_both_varimax_3": {
+    "es": 0.8682255009316486,
+    "first": [
+      "peptidergic_kappa",
+      "peptidergic_nu",
+      "peptidergic_gamma_like",
+      "peptidergic_alpha",
+      "peptidergic_progenitors"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        24,
+        24
+      ],
+      "meiotic_2": [
+        30,
+        30
+      ],
+      "meiotic_3": [
+        13,
+        13
+      ],
+      "meiotic_4": [
+        8,
+        8
+      ],
+      "peptidergic_iota": [
+        6,
+        6
+      ]
+    }
+  },
+  "raw_per_bin_both_PCA_5": {
+    "es": 0.9868600551138024,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_omicron",
+      "peptidergic_kappa",
+      "peptidergic_iota",
+      "peptidergic_alpha"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        21,
+        21
+      ],
+      "meiotic_2": [
+        28,
+        28
+      ],
+      "meiotic_3": [
+        17,
+        17
+      ],
+      "meiotic_4": [
+        9,
+        9
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_per_bin_both_varimax_5": {
+    "es": 0.9868600551138024,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_kappa",
+      "meiotic_4"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        27,
+        27
+      ],
+      "meiotic_2": [
+        30,
+        30
+      ],
+      "meiotic_3": [
+        18,
+        18
+      ],
+      "meiotic_4": [
+        5,
+        5
+      ],
+      "peptidergic_iota": [
+        7,
+        7
+      ]
+    }
+  },
+  "raw_per_bin_only2_PCA_2": {
+    "es": 1.0,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_gamma_like",
+      "meiotic_4",
+      "peptidergic_iota",
+      "peptidergic_iota_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        20,
+        20
+      ],
+      "meiotic_3": [
+        31,
+        31
+      ],
+      "meiotic_4": [
+        3,
+        3
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_per_bin_only2_varimax_2": {
+    "es": 1.0,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_iota",
+      "peptidergic_iota_like",
+      "meiotic_4",
+      "peptidergic_gamma_like"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        32,
+        32
+      ],
+      "meiotic_2": [
+        16,
+        16
+      ],
+      "meiotic_3": [
+        31,
+        31
+      ],
+      "meiotic_4": [
+        4,
+        4
+      ],
+      "peptidergic_iota": [
+        2,
+        2
+      ]
+    }
+  },
+  "raw_per_bin_drop_dense_PCA_2": {
+    "es": 0.7526871798367141,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_iota",
+      "peptidergic_omicron",
+      "meiotic_4",
+      "trans_lipophil_1_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        17,
+        17
+      ],
+      "meiotic_2": [
+        34,
+        34
+      ],
+      "meiotic_3": [
+        14,
+        14
+      ],
+      "meiotic_4": [
+        4,
+        4
+      ],
+      "peptidergic_iota": [
+        2,
+        2
+      ]
+    }
+  },
+  "raw_per_bin_drop_dense_varimax_2": {
+    "es": 0.7526871798367141,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_iota",
+      "peptidergic_theta",
+      "meiotic_4",
+      "peptidergic_nu"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        18,
+        18
+      ],
+      "meiotic_2": [
+        33,
+        33
+      ],
+      "meiotic_3": [
+        15,
+        15
+      ],
+      "meiotic_4": [
+        4,
+        4
+      ],
+      "peptidergic_iota": [
+        2,
+        2
+      ]
+    }
+  },
+  "raw_per_bin_drop_dense_PCA_3": {
+    "es": 0.8514867419365774,
+    "first": [
+      "peptidergic_kappa",
+      "peptidergic_progenitors",
+      "peptidergic_iota",
+      "peptidergic_nu",
+      "peptidergic_omicron"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        22,
+        22
+      ],
+      "meiotic_2": [
+        30,
+        30
+      ],
+      "meiotic_3": [
+        17,
+        17
+      ],
+      "meiotic_4": [
+        6,
+        6
+      ],
+      "peptidergic_iota": [
+        3,
+        3
+      ]
+    }
+  },
+  "raw_per_bin_drop_dense_varimax_3": {
+    "es": 0.8514867419365774,
+    "first": [
+      "peptidergic_kappa",
+      "peptidergic_progenitors",
+      "peptidergic_nu",
+      "peptidergic_theta",
+      "peptidergic_omicron"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        30,
+        30
+      ],
+      "meiotic_2": [
+        23,
+        23
+      ],
+      "meiotic_3": [
+        21,
+        21
+      ],
+      "meiotic_4": [
+        7,
+        7
+      ],
+      "peptidergic_iota": [
+        8,
+        8
+      ]
+    }
+  },
+  "raw_per_bin_drop_dense_PCA_5": {
+    "es": 0.9870753964742404,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_alpha",
+      "peptidergic_kappa",
+      "peptidergic_iota",
+      "peptidergic_omicron"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        26,
+        26
+      ],
+      "meiotic_2": [
+        31,
+        31
+      ],
+      "meiotic_3": [
+        20,
+        20
+      ],
+      "meiotic_4": [
+        7,
+        7
+      ],
+      "peptidergic_iota": [
+        4,
+        4
+      ]
+    }
+  },
+  "raw_per_bin_drop_dense_varimax_5": {
+    "es": 0.9870753964742404,
+    "first": [
+      "peptidergic_progenitors",
+      "peptidergic_alpha",
+      "peptidergic_nu",
+      "peptidergic_theta",
+      "peptidergic_omicron"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        31,
+        31
+      ],
+      "meiotic_2": [
+        25,
+        25
+      ],
+      "meiotic_3": [
+        28,
+        28
+      ],
+      "meiotic_4": [
+        7,
+        7
+      ],
+      "peptidergic_iota": [
+        6,
+        6
+      ]
+    }
+  },
+  "group_compare": {
+    "m4": {
+      "n": 425,
+      "sites": 177,
+      "mixed": 44,
+      "expected": 99.31194217222011,
+      "cells": 217
+    },
+    "other": {
+      "n": 27230,
+      "sites": 1423,
+      "mixed": 8597,
+      "expected": 8541.68805782778,
+      "cells": 7384
+    }
+  },
+  "overlap": {
+    "meiotic_4250000": [
+      0,
+      0
+    ],
+    "all_meiotic250000": [
+      0,
+      0
+    ],
+    "all250000": [
+      13,
+      1
+    ],
+    "meiotic_4500000": [
+      2,
+      0
+    ],
+    "all_meiotic500000": [
+      5,
+      0
+    ],
+    "all500000": [
+      45,
+      1
+    ]
+  }
+}

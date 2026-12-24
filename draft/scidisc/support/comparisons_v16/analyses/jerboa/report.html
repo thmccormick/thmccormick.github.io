@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><title>A pair of genes that stood out even after we removed the jerboa</title>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><style>:root{--ink:#172f39;--paper:#fcfbf7;--green:#06645b;--muted:#415d61;--line:#c8d4ce;--orange:#913810;--rust:#ffe8d7;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:20px/1.53 Georgia,serif;text-rendering:optimizeLegibility}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.14em;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+main{width:min(1120px,100% - 52px);margin:0 auto 6rem}
+main>p,main>h1,main>h2,main>h3,main>ul,main>ol,main>blockquote,main>details,.measure,header{width:min(100%,705px);margin-inline:auto}
+header{margin-top:42px;border-top:3px solid var(--ink);padding-top:10px;font:600 .86rem/1.5 var(--sans);color:var(--muted);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1,h2,h3{font-weight:500;line-height:1.13;text-wrap:balance;letter-spacing:-.03em}
+h1{font-size:clamp(2.4rem,5.1vw,3.8rem);margin-block:2.4rem 1.5rem}
+h2{font-size:clamp(1.75rem,3vw,2.1rem);margin-block:2.6rem 1rem}
+h3{font-size:1.5rem}
+main>p{margin-block:1.04em;text-wrap:pretty}main>p:last-child{font:500 15px/1.75 var(--sans);border-top:1px solid var(--line);padding-top:1.2rem;margin-top:3em}
+body.essay h1+p{font:italic 1.34em/1.34 Georgia,serif;margin-block:.6em 1.25em}
+::selection{background:#ffdfc6}
+summary{cursor:pointer;color:var(--green);font:650 15px/1.5 var(--sans);padding:.65rem 0}summary:hover{text-decoration:underline}
+select,button{color:var(--ink);font:550 16px/1.4 var(--sans);border:1px solid #6c8988;background:white;padding:.57rem .7rem;border-radius:4px;max-width:100%}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #b54914;outline-offset:3px}
+.measure,.wide{margin:2.3rem auto}
+.wide{font:16px/1.45 var(--sans);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:16px 0 22px}
+.tools{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.tools label{display:grid;min-width:0;gap:5px;font:600 14px/1.4 var(--sans);color:var(--muted)}
+.tools button{margin-left:auto}.readout{margin:1rem 0 1.2rem;max-width:910px;font:21px/1.36 Georgia,serif}
+.readout b{color:var(--green)}
+.grid{display:grid;grid-template-columns:16% 26% 26% 32%;border-top:1px solid #9db3b0;align-items:stretch}
+.grid>div{padding:14px 14px 16px;min-width:0;overflow-wrap:anywhere}
+.grid .item{padding-left:6px;line-height:1.3}
+.item b,.item a{display:block;font-size:16px}.item a{font-size:13px;font-weight:600;margin-bottom:5px}
+.item small{display:block;font-size:13px;color:var(--muted);margin:7px 0}
+.dark{color:var(--muted);font:640 14px/1.4 var(--sans);background:#e8efeb}.dark>div{padding-block:11px}
+.dark .orange{background:#f9d6bb;color:#772e0a}.different .orange{background:#fff0e4;color:#552708}
+.orange+.orange{border-left:1px solid #e7c7ae}
+.same .orange{background:#e3f1e9;color:#184d45}.same .orange+.orange{border-color:var(--line)}
+.bigwhy{font:18px/1.38 Georgia,serif}
+.role{display:block;font:660 13px/1.3 var(--sans);color:var(--orange);padding:0 0 6px}
+.same .role{color:var(--green)}
+.look{border-top:1px solid #e0e6df;padding:0 1rem .2rem;margin:0 0 .4rem}
+.look summary{font-size:14px}
+.look[open]{background:#f1f5f0;padding-bottom:1rem}
+.look p{max-width:860px;margin:9px 0}
+.mini{display:flex;gap:10px 24px;flex-wrap:wrap;margin:15px 0 10px}
+.mini span{font-size:13px;color:var(--muted)}.mini b{color:var(--ink);font:500 26px/1.15 Georgia,serif;display:block}
+small,.small,figcaption{font:14px/1.48 var(--sans);color:var(--muted)}
+[hidden]{display:none!important}
+#catalog{max-width:850px;margin-inline:auto}
+.entry{border-top:1px solid var(--line);margin:0}
+.entry[open]{border-left:3px solid #608b82;padding-left:16px}
+.entry summary{padding:13px 0 15px;font-size:17px}
+.entry summary small{display:block;padding-left:22px;font-size:13px;margin:4px 0}
+.entry p{max-width:750px;margin:10px 0 15px}
+.entry h3{margin:8px 0 16px}
+.small a{font-weight:600}
+.sheet{max-width:890px;margin:1.8rem auto;overflow:auto}
+.sheet table{width:100%;border-collapse:collapse;font:15px/1.42 var(--sans);font-variant-numeric:tabular-nums}
+.sheet td,.sheet th{border-bottom:1px solid var(--line);padding:.65em .8em;vertical-align:top}
+.sheet th{text-align:left;color:var(--muted);background:#edf1eb}
+.sheet tr:last-child td{border-bottom-color:#819893}
+.note main{max-width:890px;overflow-wrap:anywhere}
+code{font:15px/1.4 ui-monospace,monospace}
+#rivals{max-width:760px;margin:2.1rem auto 1.8rem;border-top:1px solid var(--ink);padding-top:1rem}
+#rivals h3{margin:0 0 .6rem}#rivals .small{margin:.5rem 0 1rem}
+#rivals .method{display:flex;gap:6px;flex-wrap:wrap}
+#rivals button{padding:7px 11px;font-size:14px}
+#rivals .rankrow{display:grid;grid-template-columns:75px 1fr 54px;gap:8px;align-items:center;font:500 16px/1.26 var(--sans);margin:.7rem 0}
+#rivals .track{height:3px;background:#ccd8d4;position:relative;margin:0 8px}#rivals .point{display:block;width:13px;height:13px;border-radius:50%;background:var(--green);position:absolute;top:-5px;left:var(--at);transform:translateX(-50%);transition:left .2s}
+#rivals .focal .point{background:var(--orange);border-radius:1px}
+#rivals .focal{color:var(--orange);font-weight:bold}
+#rivals .scale{display:flex;justify-content:space-between;font:13px var(--sans);color:var(--muted);margin:14px 54px 0 77px}
+#rivals output{display:block;font:17px/1.35 Georgia,serif;margin:14px 0}
+#rivals b{text-align:right;font-variant-numeric:tabular-nums}
+@media(min-width:950px){.dark{position:sticky;top:0;z-index:3}}
+@media(max-width:950px){
+.grid{grid-template-columns:1fr 1fr}.grid .item,.grid .bigwhy{grid-column:span 2}.grid .item{padding:12px 0}.item b,.item a{display:inline;margin-right:8px;font-size:16px}.item small{margin-bottom:0}
+.grid>div{padding:12px}.grid .bigwhy{padding-left:0}.grid .orange:before{display:block;content:attr(data-caption);font:650 13px/1.25 var(--sans);margin-bottom:7px;color:var(--orange)}
+.same .orange:before{color:var(--green)}.grid.dark{display:none}.wide{max-width:740px}.role{font-size:13px}.tools button{margin-left:0}
+}
+@media(max-width:630px){body{font-size:18px}main{width:calc(100% - 34px)}header{margin-top:22px;font-size:12px}h1{margin-top:1.55rem;font-size:2.5rem}.grid>div{padding:10px 9px}.orange{font-size:15px;line-height:1.42}.tools,.tools label,.tools select{width:100%}.look{padding-left:7px;padding-right:7px}.wide{margin:1.4rem auto}.readout{font-size:19px}.bigwhy{font-size:17px}.sheet table{font-size:14px}.sheet td,.sheet th{padding:.45em}.entry summary{font-size:16px}.entry[open]{padding-left:9px}.entry p{font-size:16px}.note main>p:last-child{font:inherit}}
+@media(max-width:354px){.grid{display:block}.orange+.orange{border-left:0;border-top:1px solid #e8cdbb}.grid.dark{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{font-size:12pt;background:white}main{width:100%}header,.tools,button{display:none!important}.grid.dark{position:static}.grid{break-inside:avoid}.wide{border:0}.grid .orange{color:#222}.look:not([open]){display:none}#rivals .point{print-color-adjust:exact}a{text-decoration:none;color:inherit}}
+[data-case]{scroll-margin-top:65px}.partial .orange{background:#f0f3ef}.partial .role,.partial .orange:before{color:var(--muted)!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.note:not(.essay) h1{font-size:clamp(2rem,4vw,3rem)}
+</style><meta content="noindex, nofollow, noarchive" name="robots"/></head>
+<body class="note"><main><header><span><a href="../../../../index.html">Read the essay</a></span><span><a href="../../studies.html">Study records</a></span></header><h1>A pair of genes that stood out even after we removed the jerboa</h1>
+<p>The lesser Egyptian jerboa is a small, long-legged rodent. <a href="https://conjectures.claude.com/c/14">Anthropic’s researchers</a> describe a survey of 157 mammal genomes in which the jerboa alone lacked a set of genes used by certain immune cells. A gap in the genome assembly could also explain the absence. The researchers checked the space between two genes on either side of the usual location. In the jerboa the space measured just 18,764 DNA letters, with no gap in the assembly there. The team reports a median of 149,615 in 113 mammals. A wider search and separate biological evidence came into the argument as well. The account doesn’t date the first thought about the immune cells.</p>
+<p>We recovered that <strong>18,764</strong> from <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_020740685.1/">the same jerboa reference</a>. Of 145 mammals with measurements in our comparison, the jerboa had the smallest distance between these two genes, <em>AMPH</em> and <em>STARD3NL</em>. We were interested in what we would have noticed if we’d started with thousands of such distances.</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>Gene pairs included</th>
+<th style="text-align:right">Rank of <em>AMPH</em> and <em>STARD3NL</em> on three rotated axes</th>
+<th>First choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11,910 pairs measured in at least 80% of 167 mammals</td>
+<td style="text-align:right">192</td>
+<td><em>ARL5B</em> and <em>NSUN6</em></td>
+</tr>
+<tr>
+<td>11,959 measured in at least 80% of the 145 mammals with a value for the published pair</td>
+<td style="text-align:right">133</td>
+<td><em>ARL5B</em> and <em>NSUN6</em></td>
+</tr>
+<tr>
+<td>522 pairs with measurements in all 145</td>
+<td style="text-align:right">1</td>
+<td><em>AMPH</em> and <em>STARD3NL</em></td>
+</tr>
+<tr>
+<td>Same 522 pairs, recalculating the axes without the jerboa</td>
+<td style="text-align:right">1</td>
+<td><em>AMPH</em> and <em>STARD3NL</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>The published pair can come first for a reason that has little to do with the jerboa. For 26 of these mammals, including cattle and sheep, the annotated endpoints are over two million letters apart. That is a large difference even among the other mammals. In a separate calculation we excluded distances over two million for every pair, leaving 521 pairs with at least two observations each. The published pair fell to 98th. Large distances can reflect changes in the arrangement of genes, differences in how the boundaries were annotated, or both. The animals share ancestry, so each extreme distance needn’t represent a separate event.</p>
+<p>The first choice in the broader comparison, <em>ARL5B</em> and <em>NSUN6</em>, spans <strong>17,382 letters</strong> in the jerboa. That’s about as short as the distance in the published account, but the median in the other animals is only 6,693. The gap in the jerboa is unusually long for this pair. The question Anthropic asked about <em>AMPH</em> and <em>STARD3NL</em> goes in the opposite direction. Ordinary PCA gave the same winners in all four rows.</p>
+<p>If we ask which pair is shortest in the jerboa relative to the other animals, <em>ROPN1L</em> and <em>EXOC3</em> lead. The jerboa span is 2,820 letters. In the other mammals with records the median is over eight million. Such large gaps can place the genes in very different neighborhoods. In contrast the published pair’s 18,764 compares with a median of 174,798 in the other 144 mammals. The ratio to the geometric mean places it 115th among the 11,910 pairs. After seeing the results, we also looked at the 120 pairs where the jerboa was the shortest of all the animals with readings. Among these 120 it placed first using the original rotated scores.</p>
+<p>This example concerns a check the researchers made after noticing that some genes appeared absent. They explicitly caution that much of the shortening predates the apparent loss. We haven’t reproduced the search for missing genes or established what kinds of cells the jerboa has.</p>
+<h2>The measurements</h2>
+<p>We used <a href="https://ftp.ncbi.nlm.nih.gov/genomes/refseq/vertebrate_mammalian/assembly_summary.txt">NCBI’s public RefSeq mammal list</a>, taking one NCBI-annotated chromosome-level or complete genome per species taxon. We kept the three assembly versions specifically named in <a href="https://conjectures.claude.com/data/c/14/v7/page.json">the first survey</a>, including the older reference of the <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036562045.2/">bat</a> and the named <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_011762595.2/">dolphin</a>. Anthropic doesn’t give the full list of 157 assemblies. We can’t say how many of the remaining 164 assemblies were in the original comparison.</p>
+<p>We took the published boundaries of uniquely named protein-coding genes on the primary assembly, omitting placeholder names beginning with LOC. In the jerboa we ordered them along each sequence. Where two consecutive named genes didn’t overlap, we measured the difference between their nearest endpoint coordinates. This is the convention that reproduces the published 18,764. We looked up the same two names in other mammals and measured between them in either order if both lay on one sequence without overlap. Other genes can lie between them in those mammals. We found a usable measurement in 145 animals for the published pair. Our median was 174,660. The exploratory restriction to two million letters gave 149,615, exactly the published median, but on 119 records rather than 113. That coincidence cannot recover the missing list.</p>
+<p>For each pair we subtracted the mean log distance over mammals with usable measurements. We put zero in the remaining places, effectively substituting the mean log distance. We centered columns and looked for the greatest absolute coordinate on any one of three equal-length axes. The rank for the featured pair was 207 with ordinary PCA and 192 after rotation. Keeping two, five and ten rotated axes gave 127, 154 and 114. When we split the other species into alternating halves by the saved column order, <em>ARL5B</em> and <em>NSUN6</em> came first after rotation in both halves. The published pair placed 308th and 128th. We had read the conjecture before selecting these measurements. Even in the calculation that drops the jerboa, the choice of pairs still comes from the original jerboa map.</p>
+<p><a href="focal.csv">Mammals and measured distances</a> · <a href="alternatives.csv">Other leading pairs</a> · <a href="sensitivity.json">Checks with other choices</a> · <a href="results.json">Full results</a></p>
+<p><a href="measurements.csv">checksums</a></p>
+<h2>Evidence for the earlier observation</h2>
+<p>We also checked the public names for four families of immune genes across the 167 assemblies. The jerboa had no label for a variable gamma gene. Neither did 61 other mammals, including the bat and dolphin used in the original survey. Both of those species had evidence for such genes in the team's search. The public names therefore fail a comparison we can check.</p>
+<p>To see what the labels would suggest we counted distinct gene identifiers with each name, took log of one plus the count and centered the four columns. The jerboa ranked 43rd with three rotated axes and 47th before rotation. Limiting the comparison to 158 mammals with both alpha and beta labels still left 55 with no gamma label. We use these numbers to explain why simply substituting a name search would be misleading. The distance comparison above is separate. Run labels.py on <a href="labels.csv">the four counts</a> to see <a href="label_ranks_all.csv">all ranks</a>.</p>
+</main></body></html>

@@ -1,0 +1,330 @@
+{
+  "source": {
+    "account": "https://conjectures.claude.com/data/c/75/v3/page.json",
+    "version": 3,
+    "date": "2026-12-17T16:19:36Z",
+    "sha256": "f2a7f41cd57627eed437cfebd4cf720198e40f251677a868952f4ce96f97022b",
+    "blocks": [
+      "sum",
+      "ev-crossovers",
+      "ev-microc",
+      "ev-molecules"
+    ]
+  },
+  "methods": {
+    "direct": {
+      "firstAndNext": [
+        {
+          "row": 12,
+          "places": [
+            1,
+            1
+          ],
+          "score": 2.6830232933425817,
+          "group": "meiotic_4",
+          "total": 425,
+          "observed": 44,
+          "expected": 99.31194217222011,
+          "byRun": [
+            {
+              "type": "meiotic_4",
+              "run": "SRR24886407",
+              "n": "156",
+              "sites": "75",
+              "cells": "110",
+              "both": "11",
+              "expect": "32.85259986646543"
+            },
+            {
+              "type": "meiotic_4",
+              "run": "SRR24886411",
+              "n": "269",
+              "sites": "146",
+              "cells": "107",
+              "both": "33",
+              "expect": "66.45934230575467"
+            }
+          ],
+          "sixColumns": [
+            -1.7496082362292016,
+            0.1136855109972437,
+            -0.8140806303599618,
+            -2.0400521054771983,
+            -0.6652643435427072,
+            -0.5626516586841905
+          ]
+        },
+        {
+          "row": 8,
+          "places": [
+            2,
+            2
+          ],
+          "score": 1.2767879622121616,
+          "group": "lipophil",
+          "total": 4426,
+          "observed": 1292,
+          "expected": 1376.942391519142,
+          "byRun": [
+            {
+              "type": "lipophil",
+              "run": "SRR24886407",
+              "n": "1918",
+              "sites": "251",
+              "cells": "800",
+              "both": "548",
+              "expect": "589.4393001239226"
+            },
+            {
+              "type": "lipophil",
+              "run": "SRR24886411",
+              "n": "2508",
+              "sites": "359",
+              "cells": "499",
+              "both": "744",
+              "expect": "787.5030913952193"
+            }
+          ],
+          "sixColumns": [
+            -0.9462112569804721,
+            0.20470774839883532,
+            0.1879608081602427,
+            -0.8686730611325989,
+            0.31930405201923195,
+            -0.4463920516550379
+          ]
+        }
+      ],
+      "size": 38
+    },
+    "PCA3": {
+      "firstAndNext": [
+        {
+          "row": 12,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.5375202101531552,
+          "group": "meiotic_4",
+          "total": 425,
+          "observed": 44,
+          "expected": 99.31194217222011,
+          "byRun": [
+            {
+              "type": "meiotic_4",
+              "run": "SRR24886407",
+              "n": "156",
+              "sites": "75",
+              "cells": "110",
+              "both": "11",
+              "expect": "32.85259986646543"
+            },
+            {
+              "type": "meiotic_4",
+              "run": "SRR24886411",
+              "n": "269",
+              "sites": "146",
+              "cells": "107",
+              "both": "33",
+              "expect": "66.45934230575467"
+            }
+          ],
+          "sixColumns": [
+            -1.7496082362292016,
+            0.1136855109972437,
+            -0.8140806303599618,
+            -2.0400521054771983,
+            -0.6652643435427072,
+            -0.5626516586841905
+          ]
+        },
+        {
+          "row": 37,
+          "places": [
+            2,
+            2
+          ],
+          "score": 0.4417043937543252,
+          "group": "trans_lipophil_1_gland",
+          "total": 681,
+          "observed": 257,
+          "expected": 219.24763755810392,
+          "byRun": [
+            {
+              "type": "trans_lipophil_1_gland",
+              "run": "SRR24886407",
+              "n": "208",
+              "sites": "85",
+              "cells": "41",
+              "both": "69",
+              "expect": "65.23096393663073"
+            },
+            {
+              "type": "trans_lipophil_1_gland",
+              "run": "SRR24886411",
+              "n": "473",
+              "sites": "196",
+              "cells": "45",
+              "both": "188",
+              "expect": "154.0166736214732"
+            }
+          ],
+          "sixColumns": [
+            0.2613356304913625,
+            1.1778934999418023,
+            -0.3948752184237523,
+            1.562555011631659,
+            1.3011803624243554,
+            1.1566531488915095
+          ]
+        }
+      ],
+      "size": 38
+    },
+    "varimax3": {
+      "firstAndNext": [
+        {
+          "row": 12,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.6151105199069797,
+          "group": "meiotic_4",
+          "total": 425,
+          "observed": 44,
+          "expected": 99.31194217222011,
+          "byRun": [
+            {
+              "type": "meiotic_4",
+              "run": "SRR24886407",
+              "n": "156",
+              "sites": "75",
+              "cells": "110",
+              "both": "11",
+              "expect": "32.85259986646543"
+            },
+            {
+              "type": "meiotic_4",
+              "run": "SRR24886411",
+              "n": "269",
+              "sites": "146",
+              "cells": "107",
+              "both": "33",
+              "expect": "66.45934230575467"
+            }
+          ],
+          "sixColumns": [
+            -1.7496082362292016,
+            0.1136855109972437,
+            -0.8140806303599618,
+            -2.0400521054771983,
+            -0.6652643435427072,
+            -0.5626516586841905
+          ]
+        },
+        {
+          "row": 37,
+          "places": [
+            2,
+            2
+          ],
+          "score": 0.5922955530522634,
+          "group": "trans_lipophil_1_gland",
+          "total": 681,
+          "observed": 257,
+          "expected": 219.24763755810392,
+          "byRun": [
+            {
+              "type": "trans_lipophil_1_gland",
+              "run": "SRR24886407",
+              "n": "208",
+              "sites": "85",
+              "cells": "41",
+              "both": "69",
+              "expect": "65.23096393663073"
+            },
+            {
+              "type": "trans_lipophil_1_gland",
+              "run": "SRR24886411",
+              "n": "473",
+              "sites": "196",
+              "cells": "45",
+              "both": "188",
+              "expect": "154.0166736214732"
+            }
+          ],
+          "sixColumns": [
+            0.2613356304913625,
+            1.1778934999418023,
+            -0.3948752184237523,
+            1.562555011631659,
+            1.3011803624243554,
+            1.1566531488915095
+          ]
+        }
+      ],
+      "size": 38
+    }
+  },
+  "retained": 0.8483930789284688,
+  "overlap": {
+    "meiotic_4250000": [
+      0,
+      0
+    ],
+    "all_meiotic250000": [
+      0,
+      0
+    ],
+    "all250000": [
+      13,
+      1
+    ],
+    "meiotic_4500000": [
+      2,
+      0
+    ],
+    "all_meiotic500000": [
+      5,
+      0
+    ],
+    "all500000": [
+      45,
+      1
+    ]
+  },
+  "usingMeans": {
+    "es": 0.8001000992658638,
+    "first": [
+      "peptidergic_omicron",
+      "peptidergic_alpha",
+      "peptidergic_theta",
+      "peptidergic_nu",
+      "trans_fibre_epithelia"
+    ],
+    "ranks": {
+      "meiotic_1": [
+        28,
+        28
+      ],
+      "meiotic_2": [
+        17,
+        17
+      ],
+      "meiotic_3": [
+        21,
+        21
+      ],
+      "meiotic_4": [
+        6,
+        6
+      ],
+      "peptidergic_iota": [
+        36,
+        36
+      ]
+    }
+  }
+}

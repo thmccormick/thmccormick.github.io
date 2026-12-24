@@ -1,0 +1,64 @@
+file_column,tissue,library,study_accession,sample_accession,run_accession,sample_title
+3,embryo stage 26,P180_07_1,PRJDB6260,SAMD00098980,DRR111771,cloudy catshark stage 26 whole embryo No39
+4,embryo stage 26,P180_08_1,PRJDB6260,SAMD00098981,DRR111772,cloudy catshark stage 26 whole embryo No40
+5,embryo stage 26,P180_09_1,PRJDB6260,SAMD00098982,DRR111773,cloudy catshark stage 26 whole embryo No41
+6,gill,P246_01_1,PRJDB6260,SAMD00098986,DRR111777,cloudy catshark adult gill No3
+7,telencephalon,P246_02_1,PRJDB6260,SAMD00098987,DRR111778,cloudy catshark adult telencephalon No4
+8,metencephalon,P246_03_1,PRJDB6260,SAMD00098988,DRR111779,cloudy catshark adult metencephalon No5
+9,mesencephalon+Diencephalon,P246_04_1,,,,
+10,medulla oblongata,P246_05_1,PRJDB6260,SAMD00098989,DRR111780,cloudy catshark adult medulla oblongata No7
+11,atrium of the heart,P246_06_1,PRJDB6260,SAMD00098990,DRR111781,cloudy catshark adult atrium of the heart No9
+12,stomach,P246_07_1,PRJDB6260,SAMD00098991,DRR111782,cloudy catshark adult stomach No10
+13,pancreas,P246_08_1,PRJDB6260,SAMD00098992,DRR111783,cloudy catshark adult pancreas No11
+14,spleen,P246_09_1,PRJDB6260,SAMD00098993,DRR111784,cloudy catshark adult spleen No12
+15,ovary,P246_10_1,PRJDB6260,SAMD00098994,DRR111785,cloudy catshark adult ovary No13
+16,intestine,P246_11_1,PRJDB6260,SAMD00098995,DRR111786,cloudy catshark adult intestine No14
+17,rectum,P246_12_1,PRJDB6260,SAMD00098996,DRR111787,cloudy catshark adult rectum No15
+18,liver,P246_13_1,PRJDB6260,SAMD00098997,DRR111788,cloudy catshark adult liver No16
+19,kidney,P246_31_1,PRJDB6260,SAMD00098998,DRR111789,cloudy catshark adult kidney No42
+20,optic tectum,P246_32_1,PRJDB6260,SAMD00098999,DRR111790,cloudy catshark adult optic tectum No50
+21,pituitary without ventral lobe,P246_33_1,PRJDB6260,SAMD00099000,DRR111791,cloudy catshark adult pituitary without ventral lobe No52
+22,hypothalamus,P246_34_1,PRJDB6260,SAMD00099001,DRR111792,cloudy catshark adult hypothalamus No53
+23,olfactory sac,P246_35_1,PRJDB6260,SAMD00099002,DRR111793,cloudy catshark adult olfactory sac No54
+24,gallbladder,P246_36_1,PRJDB6260,SAMD00099003,DRR111794,cloudy catshark adult gallbladder No57
+25,eye,P246_37_1,PRJDB6260,SAMD00099004,DRR111795,cloudy catshark adult eye No66
+26,ampullae of lorenzini,P246_38_1,PRJDB6260,SAMD00099005,DRR111796,cloudy catshark adult ampullae of lorenzini No72
+27,testis,P246_39_1,PRJDB6260,SAMD00099006,DRR111797,cloudy catshark adult testis No73
+28,kidney,P246_40_1,PRJDB6260,SAMD00099007,DRR111798,cloudy catshark adult kidney No74
+29,leydig organ,P246_41_1,PRJDB6260,SAMD00099008,DRR111799,cloudy catshark adult leydig organ No75
+30,epididymis,P246_42_1,PRJDB6260,SAMD00099009,DRR111800,cloudy catshark adult epididymis No76
+31,telencephalon,P246_43_1,PRJDB6260,SAMD00099010,DRR111801,cloudy catshark adult telencephalon No85
+32,hypothalamus,P246_44_1,PRJDB6260,SAMD00099011,DRR111802,cloudy catshark adult hypothalamus No86
+33,"diencephalon except the hypothalamus, pituitary gland, saccus vasculosus",P246_45_1,PRJDB6260,SAMD00099012,DRR111803,cloudy catshark adult diencephalon part No87
+34,saccus vasculosus,P246_46_1,PRJDB6260,SAMD00099013,DRR111804,cloudy catshark adult saccus vasculosus No88
+35,optic tectum,P246_47_1,PRJDB6260,SAMD00099014,DRR111805,cloudy catshark adult optic tectum No89
+36,metencephalon,P246_48_1,PRJDB6260,SAMD00099015,DRR111806,cloudy catshark adult metencephalon No90
+37,medulla oblongata,P246_49_1,PRJDB6260,SAMD00099016,DRR111807,cloudy catshark adult medulla oblongata No91
+38,spinal cord,P246_50_1,PRJDB6260,SAMD00099017,DRR111808,cloudy catshark adult spinal cord No92
+39,pituitary without ventral lobe of hypophysis,P246_51_1,PRJDB6260,SAMD00099018,DRR111809,cloudy catshark adult pituitary part No93
+40,ventral lobe of hypophysis,P246_52_1,PRJDB6260,SAMD00099019,DRR111810,cloudy catshark adult hypophysis ventral lobe No94
+41,gallbladder,P246_53_1,PRJDB6260,SAMD00099020,DRR111811,cloudy catshark adult gallbladder No95
+42,rectal gland,P246_54_1,PRJDB6260,SAMD00099021,DRR111812,cloudy catshark adult rectal gland No96
+43,interrenal gland,P246_55_1,PRJDB6260,SAMD00099022,DRR111813,cloudy catshark adult interrenal gland No97
+44,epigonal organ,P246_56_1,PRJDB6260,SAMD00099023,DRR111814,cloudy catshark adult epigonal organ No98
+45,rectum,P246_57_1,PRJDB6260,SAMD00099024,DRR111815,cloudy catshark adult rectum No99
+46,olfactory bulb,P246_58_1,PRJDB6260,SAMD00099025,DRR111816,cloudy catshark adult olfactory bulb No114
+47,eye,P246_59_1,PRJDB6260,SAMD00099026,DRR111817,cloudy catshark adult eye No115
+48,atrium of the heart,P246_60_1,PRJDB6260,SAMD00099027,DRR111818,cloudy catshark adult atrium of the heart No116
+49,ventricle of the heart,P246_61_1,PRJDB6260,SAMD00099028,DRR111819,cloudy catshark adult ventricle of the heart No117
+50,liver,P246_62_1,PRJDB6260,SAMD00099029,DRR111820,cloudy catshark adult liver No118
+51,stomach,P246_63_1,PRJDB6260,SAMD00099030,DRR111821,cloudy catshark adult stomach No119
+52,intestine,P246_64_1,PRJDB6260,SAMD00099031,DRR111822,cloudy catshark adult intestine No120
+53,pancreas,P246_65_1,PRJDB6260,SAMD00099032,DRR111823,cloudy catshark adult pancreas No121
+54,spleen,P246_66_1,PRJDB6260,SAMD00099033,DRR111824,cloudy catshark adult spleen No122
+55,kidney,P246_67_1,PRJDB6260,SAMD00099034,DRR111825,cloudy catshark adult kidney No123
+56,skeletal muscle,P246_68_1,PRJDB6260,SAMD00099035,DRR111826,cloudy catshark adult skeletal muscle No124
+57,testis,P246_69_1,PRJDB6260,SAMD00099036,DRR111827,cloudy catshark adult testis No125
+58,epididymis,P246_70_1,PRJDB6260,SAMD00099037,DRR111828,cloudy catshark adult epididymis No126
+59,epididymis-tubular,P246_71_1,,,,
+60,leydig organ,P246_72_1,PRJDB6260,SAMD00099038,DRR111829,cloudy catshark adult leydig organ No128
+61,gill,P246_73_1,PRJDB6260,SAMD00099039,DRR111830,cloudy catshark adult gill No129
+62,olfactory epithelium,P246_74_1,PRJDB6260,SAMD00099040,DRR111831,cloudy catshark adult olfactory epithelium No68
+63,tongue epithelium,P246_75_1,PRJDB6260,SAMD00099041,DRR111832,cloudy catshark adult tongue epithelium No70
+64,oral epithelium,P246_76_1,PRJDB6260,SAMD00099042,DRR111833,cloudy catshark adult oral epithelium No71
+65,skin epithelium,P246_77_1,PRJDB6260,SAMD00099043,DRR111834,cloudy catshark adult skin epithelium No77

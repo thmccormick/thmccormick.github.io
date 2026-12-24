@@ -1,0 +1,64 @@
+#14. Distance between genes, measured in bases
+even-toed mammals, including cetaceans measured/total 43 44 min, median, max 1297319.0 12360464.0 54358607.0
+others measured/total 119 123 min, median, max 18.0 5602.0 54784.0
+all 11910 separated by any gap 4 by 1Mb 2
+80% measured in each group 11004 separated by any gap 3 by 1Mb 1
+Other pairs with the same 1Mb split among measured genomes [('ARL5B', 'NSUN6'), ('POLM', 'PGAM2')]
+
+#273. Loss calls relative to the mouse reference
+Tmprss11b Tmem198b 2700097O09Rik Dynap Slc23a4 Tmprss11c
+        L        L             L     L       L         L
+6 monkeys and apes 4 or more called lost / informative 71 71
+6 other primates 4 or more called lost / informative 0 16
+6 nonprimates 4 or more called lost / informative 0 134
+4 monkeys and apes 4 or more called lost / informative 75 75
+4 other primates 4 or more called lost / informative 0 21
+4 nonprimates 4 or more called lost / informative 0 152
+
+#289. Missing one-to-one matches
+percomorphs both missing / total 18 18
+cod family both missing / total 2 2
+other fish both missing / total 0 23
+
+#22. Read counts in the shark tissue comparison
+              olfactory sac  olfactory epithelium  ovary
+gene                                                    
+LOC140399162            0.0                   0.0  166.0
+LOC140403202           33.0                   0.0    7.0
+PCA 885 {'nuclear receptor subfamily 5 group a member 2': [1, 1]}
+varimax 885 {'nuclear receptor subfamily 5 group a member 2': [1, 1]}
+PCA 886 {'LOC140399162': [7, 7], 'LOC140403202': [4, 4]}
+varimax 886 {'LOC140399162': [40, 40], 'LOC140403202': [12, 12]}
+PCA 1193 {'LOC140399162': [30, 30], 'LOC140403202': [8, 8]}
+varimax 1193 {'LOC140399162': [177, 177], 'LOC140403202': [91, 91]}
+
+#152. Shared regions and sensitivity to the short arm of chromosome 21
+3 axes, columns [5, 14] both/list 24 308 first 11Mb 22 whole region in repeat 20 remaining both/list 2 159
+3 axes, columns [3, 4] both/list 1 308 first 11Mb 1 whole region in repeat 0 remaining both/list 0 159
+7 axes, columns [5, 14] both/list 1 308 first 11Mb 0 whole region in repeat 0 remaining both/list 1 284
+7 axes, columns [3, 4] both/list 15 308 first 11Mb 0 whole region in repeat 0 remaining both/list 15 284
+from kb 0 3 axes, ranks among 378 pairs [([5, 14], [1, 1]), ([3, 4], [138, 150])]
+from kb 0 7 axes, ranks among 378 pairs [([5, 14], [3, 3]), ([3, 4], [1, 1])]
+from kb 11000 3 axes, ranks among 378 pairs [([5, 14], [223, 234]), ([3, 4], [53, 57])]
+from kb 11000 7 axes, ranks among 378 pairs [([5, 14], [115, 121]), ([3, 4], [1, 1])]
+Reference ('Cattle', 'Bos taurus', 'Artiodactyla', 'Female', 'ARS-UCD1.2/bosTau9', 'GenBank: GCA_002263795.2', 'UCSC Genome Browser')
+Number of breakpoint regions on this branch 35
+Chromosome 13 [(109, (13, 20089920, 20312235)), (111, (13, 27785850, 27794415)), (113, (13, 32983612, 33081882))]
+Transcript span, 1-based inclusive ARL5B 20313230 20340720 distance to breakpoint region (approx. bases) 995
+Transcript span, 1-based inclusive NSUN6 32973126 33078077 distance to breakpoint region (approx. bases) 0
+Top pair of 11910
+{'pair': 'ARL5B / NSUN6', 'pca3_from': '1', 'varimax3_from': '1', 'direct_from': '1243'}
+
+December 19 catalog. Names mentioned in the bodies of 270 pages, ignoring case
+ARL5B []
+NSUN6 []
+slc25a27 []
+ch73-314g15.3 []
+LOC140399162 []
+LOC140403202 []
+Slc23a4 []
+Tmprss11c []
+Tmprss11b []
+Tmem198b []
+2700097O09Rik []
+Dynap []

@@ -1,0 +1,368 @@
+{
+ "Crocidura indochinensis": [
+  "Crocidura_indochinensis"
+ ],
+ "Tonatia saurophila": [
+  "Tonatia_saurophila"
+ ],
+ "Neophocaena asiaeorientalis": [
+  "Neophocaena_asiaeorientalis"
+ ],
+ "Papio ursinus": [
+  "Papio_ursinus"
+ ],
+ "Papio kindae": [
+  "Papio_kindae"
+ ],
+ "Papio cynocephalus": [
+  "Papio_cynocephalus"
+ ],
+ "Cercocebus lunulatus": [
+  "Cercocebus_lunulatus"
+ ],
+ "Cercocebus torquatus": [
+  "Cercocebus_torquatus"
+ ],
+ "Cercocebus chrysogaster": [
+  "Cercocebus_chrysogaster"
+ ],
+ "Macaca leonina": [
+  "Macaca_leonina"
+ ],
+ "Macaca siberu": [
+  "Macaca_siberu"
+ ],
+ "Macaca maura": [
+  "Macaca_maura"
+ ],
+ "Macaca tonkeana": [
+  "Macaca_tonkeana"
+ ],
+ "Macaca radiata": [
+  "Macaca_radiata"
+ ],
+ "Cercopithecus nictitans": [
+  "Cercopithecus_nictitans"
+ ],
+ "Cercopithecus ascanius": [
+  "Cercopithecus_ascanius"
+ ],
+ "Cercopithecus cephus": [
+  "Cercopithecus_cephus"
+ ],
+ "Cercopithecus petaurista": [
+  "Cercopithecus_petaurista"
+ ],
+ "Cercopithecus lowei": [
+  "Cercopithecus_lowei"
+ ],
+ "Cercopithecus pogonias": [
+  "Cercopithecus_pogonias"
+ ],
+ "Cercopithecus diana": [
+  "Cercopithecus_diana"
+ ],
+ "Cercopithecus roloway": [
+  "Cercopithecus_roloway"
+ ],
+ "Cercopithecus hamlyni": [
+  "Cercopithecus_hamlyni"
+ ],
+ "Miopithecus ogouensis": [
+  "Miopithecus_ogouensis"
+ ],
+ "Allochrocebus preussi": [
+  "Allochrocebus_preussi"
+ ],
+ "Allochrocebus lhoesti": [
+  "Allochrocebus_lhoesti"
+ ],
+ "Allochrocebus solatus": [
+  "Allochrocebus_solatus"
+ ],
+ "Chlorocebus pygerythrus": [
+  "Chlorocebus_pygerythrus"
+ ],
+ "Trachypithecus obscurus": [
+  "Trachypithecus_obscurus"
+ ],
+ "Trachypithecus melamera": [
+  "Trachypithecus_melamera"
+ ],
+ "Trachypithecus auratus": [
+  "Trachypithecus_auratus"
+ ],
+ "Trachypithecus cristatus": [
+  "Trachypithecus_cristatus"
+ ],
+ "Trachypithecus leucocephalus": [
+  "Trachypithecus_leucocephalus"
+ ],
+ "Trachypithecus laotum": [
+  "Trachypithecus_laotum"
+ ],
+ "Trachypithecus hatinhensis": [
+  "Trachypithecus_hatinhensis"
+ ],
+ "Trachypithecus geei": [
+  "Trachypithecus_geei"
+ ],
+ "Trachypithecus pileatus": [
+  "Trachypithecus_pileatus"
+ ],
+ "Semnopithecus hypoleucos": [
+  "Semnopithecus_hypoleucos"
+ ],
+ "Semnopithecus priam": [
+  "Semnopithecus_priam"
+ ],
+ "Semnopithecus schistaceus": [
+  "Semnopithecus_schistaceus"
+ ],
+ "Semnopithecus johnii": [
+  "Semnopithecus_johnii"
+ ],
+ "Semnopithecus vetulus": [
+  "Semnopithecus_vetulus"
+ ],
+ "Pygathrix cinerea": [
+  "Pygathrix_cinerea"
+ ],
+ "Presbytis mitrata": [
+  "Presbytis_mitrata"
+ ],
+ "Presbytis comata": [
+  "Presbytis_comata"
+ ],
+ "Colobus polykomos": [
+  "Colobus_polykomos"
+ ],
+ "Piliocolobus gordonorum": [
+  "Piliocolobus_gordonorum"
+ ],
+ "Piliocolobus kirkii": [
+  "Piliocolobus_kirkii"
+ ],
+ "Piliocolobus badius": [
+  "Piliocolobus_badius"
+ ],
+ "Hylobates abbotti": [
+  "Hylobates_abbotti"
+ ],
+ "Hylobates muelleri": [
+  "Hylobates_muelleri"
+ ],
+ "Hylobates klossii": [
+  "Hylobates_klossii"
+ ],
+ "Nomascus gabriellae": [
+  "Nomascus_gabriellae"
+ ],
+ "Nomascus annamensis": [
+  "Nomascus_annamensis"
+ ],
+ "Nomascus concolor": [
+  "Nomascus_concolor"
+ ],
+ "Mico schneideri": [
+  "Mico_schneideri"
+ ],
+ "Mico argentatus": [
+  "Mico_argentatus"
+ ],
+ "Mico humeralifer": [
+  "Mico_humeralifer"
+ ],
+ "Callibella humilis": [
+  "Callibella_humilis"
+ ],
+ "Cebuella niveiventris": [
+  "Cebuella_niveiventris"
+ ],
+ "Callithrix kuhlii": [
+  "Callithrix_kuhlii"
+ ],
+ "Callithrix geoffroyi": [
+  "Callithrix_geoffroyi"
+ ],
+ "Saguinus bicolor": [
+  "Saguinus_bicolor"
+ ],
+ "Saguinus geoffroyi": [
+  "Saguinus_geoffroyi"
+ ],
+ "Saguinus mystax": [
+  "Saguinus_mystax"
+ ],
+ "Saguinus inustus": [
+  "Saguinus_inustus"
+ ],
+ "Leontocebus illigeri": [
+  "Leontocebus_illigeri"
+ ],
+ "Leontocebus nigricollis": [
+  "Leontocebus_nigricollis"
+ ],
+ "Aotus vociferans": [
+  "Aotus_vociferans"
+ ],
+ "Aotus griseimembra": [
+  "Aotus_griseimembra"
+ ],
+ "Aotus azarae": [
+  "Aotus_azarae"
+ ],
+ "Aotus trivirgatus": [
+  "Aotus_trivirgatus"
+ ],
+ "Cebus olivaceus": [
+  "Cebus_olivaceus"
+ ],
+ "Cebus unicolor": [
+  "Cebus_unicolor"
+ ],
+ "Sapajus macrocephalus": [
+  "Sapajus_macrocephalus"
+ ],
+ "Saimiri oerstedii": [
+  "Saimiri_oerstedii"
+ ],
+ "Saimiri ustus": [
+  "Saimiri_ustus"
+ ],
+ "Saimiri cassiquiarensis": [
+  "Saimiri_cassiquiarensis"
+ ],
+ "Saimiri macrodon": [
+  "Saimiri_macrodon"
+ ],
+ "Alouatta seniculus": [
+  "Alouatta_seniculus"
+ ],
+ "Alouatta juara": [
+  "Alouatta_juara"
+ ],
+ "Alouatta puruensis": [
+  "Alouatta_puruensis"
+ ],
+ "Alouatta nigerrima": [
+  "Alouatta_nigerrima"
+ ],
+ "Alouatta belzebul": [
+  "Alouatta_belzebul"
+ ],
+ "Lagothrix lagothricha": [
+  "Lagothrix_lagothricha"
+ ],
+ "Chiropotes albinasus": [
+  "Chiropotes_albinasus"
+ ],
+ "Pithecia albicans": [
+  "Pithecia_albicans"
+ ],
+ "Pithecia pissinattii": [
+  "Pithecia_pissinattii"
+ ],
+ "Pithecia hirsuta": [
+  "Pithecia_hirsuta"
+ ],
+ "Pithecia chrysocephala": [
+  "Pithecia_chrysocephala"
+ ],
+ "Tarsius lariang": [
+  "Tarsius_lariang"
+ ],
+ "Tarsius wallacei": [
+  "Tarsius_wallacei"
+ ],
+ "Eulemur rufus": [
+  "Eulemur_rufus"
+ ],
+ "Eulemur albifrons": [
+  "Eulemur_albifrons"
+ ],
+ "Eulemur sanfordi": [
+  "Eulemur_sanfordi"
+ ],
+ "Hapalemur griseus": [
+  "Hapalemur_griseus"
+ ],
+ "Hapalemur meridionalis": [
+  "Hapalemur_meridionalis"
+ ],
+ "Hapalemur gilberti": [
+  "Hapalemur_gilberti"
+ ],
+ "Hapalemur occidentalis": [
+  "Hapalemur_occidentalis"
+ ],
+ "Varecia rubra": [
+  "Varecia_rubra"
+ ],
+ "Propithecus coquerelli": [
+  "Propithecus_coquerelli"
+ ],
+ "Propithecus verreauxi": [
+  "Propithecus_verreauxi"
+ ],
+ "Propithecus tattersalli": [
+  "Propithecus_tattersalli"
+ ],
+ "Propithecus coronatus": [
+  "Propithecus_coronatus"
+ ],
+ "Propithecus diadema": [
+  "Propithecus_diadema"
+ ],
+ "Propithecus perrieri": [
+  "Propithecus_perrieri"
+ ],
+ "Propithecus edwardsi": [
+  "Propithecus_edwardsi"
+ ],
+ "Avahi laniger": [
+  "Avahi_laniger"
+ ],
+ "Avahi peyrierasi": [
+  "Avahi_peyrierasi"
+ ],
+ "Cheirogaleus major": [
+  "Cheirogaleus_major"
+ ],
+ "Lepilemur septentrionalis": [
+  "Lepilemur_septentrionalis"
+ ],
+ "Lepilemur ankaranensis": [
+  "Lepilemur_ankaranensis"
+ ],
+ "Lepilemur dorsalis": [
+  "Lepilemur_dorsalis"
+ ],
+ "Lepilemur ruficaudatus": [
+  "Lepilemur_ruficaudatus"
+ ],
+ "Loris lydekkerianus": [
+  "Loris_lydekkerianus"
+ ],
+ "Perodicticus ibeanus": [
+  "Perodicticus_ibeanus"
+ ],
+ "Perodicticus potto": [
+  "Perodicticus_potto"
+ ],
+ "Arctocebus calabarensis": [
+  "Arctocebus_calabarensis"
+ ],
+ "Galagoides demidoff": [
+  "Galagoides_demidoff"
+ ],
+ "Cuniculus paca": [
+  "Cuniculus_paca"
+ ],
+ "Capromys pilorides": [
+  "Capromys_pilorides"
+ ],
+ "Chaetophractus vellerosus": [
+  "Chaetophractus_vellerosus"
+ ]
+}

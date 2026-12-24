@@ -1,0 +1,595 @@
+{
+  "source": {
+    "account": "https://conjectures.claude.com/data/c/152/v4/page.json",
+    "version": 4,
+    "date": "2026-12-17T16:42:06Z",
+    "sha256": "88a44c9868d4141f6ebe0c74feb4cd72ba8d3e1cda3ac70a2c83a2669d4252d4",
+    "blocks": [
+      "sum",
+      "ev-map",
+      "ev-pileup",
+      "ev-parents",
+      "ev-korea"
+    ]
+  },
+  "methods": {
+    "direct": {
+      "firstAndNext": [
+        {
+          "row": 277,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.5748665314465917,
+          "pair": [
+            "4 other insertion",
+            "8 other insertion"
+          ],
+          "fitted": [
+            7560,
+            3887
+          ],
+          "withheld": [
+            1077,
+            434
+          ],
+          "fitCorrelation": 0.5748665314465917,
+          "heldCorrelation": 0.18887462524099918
+        },
+        {
+          "row": 244,
+          "places": [
+            2,
+            2
+          ],
+          "score": 0.5045584525618081,
+          "pair": [
+            "2 other insertion",
+            "4 other insertion"
+          ],
+          "fitted": [
+            13108,
+            7560
+          ],
+          "withheld": [
+            1895,
+            1077
+          ],
+          "fitCorrelation": 0.5045584525618081,
+          "heldCorrelation": 0.13372612868439945
+        }
+      ],
+      "size": 378,
+      "featured": {
+        "row": 79,
+        "places": [
+          85,
+          85
+        ],
+        "score": 0.26940078717766774,
+        "pair": [
+          "3 copy",
+          "4 copy"
+        ],
+        "fitted": [
+          6932,
+          8242
+        ],
+        "withheld": [
+          937,
+          1179
+        ],
+        "fitCorrelation": 0.26940078717766774,
+        "heldCorrelation": 0.039594830717777016
+      },
+      "counts": [
+        0,
+        1,
+        1,
+        376
+      ]
+    },
+    "PCA3": {
+      "firstAndNext": [
+        {
+          "row": 134,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.43313035699291247,
+          "pair": [
+            "5 copy",
+            "5 other insertion"
+          ],
+          "fitted": [
+            3758,
+            4466
+          ],
+          "withheld": [
+            449,
+            543
+          ],
+          "fitCorrelation": 0.39370024614668386,
+          "heldCorrelation": 0.07375497383753617
+        },
+        {
+          "row": 143,
+          "places": [
+            2,
+            3
+          ],
+          "score": 0.39194700650867303,
+          "pair": [
+            "5 copy",
+            "5 deletion"
+          ],
+          "fitted": [
+            3758,
+            16651
+          ],
+          "withheld": [
+            449,
+            2175
+          ],
+          "fitCorrelation": 0.29671415048274113,
+          "heldCorrelation": 0.03344253414495006
+        },
+        {
+          "row": 296,
+          "places": [
+            2,
+            3
+          ],
+          "score": 0.39194700650867303,
+          "pair": [
+            "5 other insertion",
+            "5 deletion"
+          ],
+          "fitted": [
+            4466,
+            16651
+          ],
+          "withheld": [
+            543,
+            2175
+          ],
+          "fitCorrelation": 0.3223359953532831,
+          "heldCorrelation": 0.06278787384563868
+        }
+      ],
+      "size": 378,
+      "featured": {
+        "row": 79,
+        "places": [
+          244,
+          264
+        ],
+        "score": 0.12365647987343213,
+        "pair": [
+          "3 copy",
+          "4 copy"
+        ],
+        "fitted": [
+          6932,
+          8242
+        ],
+        "withheld": [
+          937,
+          1179
+        ],
+        "fitCorrelation": 0.26940078717766774,
+        "heldCorrelation": 0.039594830717777016
+      },
+      "counts": [
+        0,
+        1,
+        1,
+        376
+      ]
+    },
+    "varimax3": {
+      "firstAndNext": [
+        {
+          "row": 134,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.49181350910068045,
+          "pair": [
+            "5 copy",
+            "5 other insertion"
+          ],
+          "fitted": [
+            3758,
+            4466
+          ],
+          "withheld": [
+            449,
+            543
+          ],
+          "fitCorrelation": 0.39370024614668386,
+          "heldCorrelation": 0.07375497383753617
+        },
+        {
+          "row": 143,
+          "places": [
+            2,
+            3
+          ],
+          "score": 0.40452496195884885,
+          "pair": [
+            "5 copy",
+            "5 deletion"
+          ],
+          "fitted": [
+            3758,
+            16651
+          ],
+          "withheld": [
+            449,
+            2175
+          ],
+          "fitCorrelation": 0.29671415048274113,
+          "heldCorrelation": 0.03344253414495006
+        },
+        {
+          "row": 296,
+          "places": [
+            2,
+            3
+          ],
+          "score": 0.40452496195884885,
+          "pair": [
+            "5 other insertion",
+            "5 deletion"
+          ],
+          "fitted": [
+            4466,
+            16651
+          ],
+          "withheld": [
+            543,
+            2175
+          ],
+          "fitCorrelation": 0.3223359953532831,
+          "heldCorrelation": 0.06278787384563868
+        }
+      ],
+      "size": 378,
+      "featured": {
+        "row": 79,
+        "places": [
+          138,
+          150
+        ],
+        "score": 0.14903027673975378,
+        "pair": [
+          "3 copy",
+          "4 copy"
+        ],
+        "fitted": [
+          6932,
+          8242
+        ],
+        "withheld": [
+          937,
+          1179
+        ],
+        "fitCorrelation": 0.26940078717766774,
+        "heldCorrelation": 0.039594830717777016
+      },
+      "counts": [
+        0,
+        1,
+        1,
+        376
+      ]
+    },
+    "PCA7": {
+      "firstAndNext": [
+        {
+          "row": 79,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.4648922556855293,
+          "pair": [
+            "3 copy",
+            "4 copy"
+          ],
+          "fitted": [
+            6932,
+            8242
+          ],
+          "withheld": [
+            937,
+            1179
+          ],
+          "fitCorrelation": 0.26940078717766774,
+          "heldCorrelation": 0.039594830717777016
+        },
+        {
+          "row": 134,
+          "places": [
+            2,
+            2
+          ],
+          "score": 0.43313035699291247,
+          "pair": [
+            "5 copy",
+            "5 other insertion"
+          ],
+          "fitted": [
+            3758,
+            4466
+          ],
+          "withheld": [
+            449,
+            543
+          ],
+          "fitCorrelation": 0.39370024614668386,
+          "heldCorrelation": 0.07375497383753617
+        }
+      ],
+      "size": 378,
+      "featured": {
+        "row": 79,
+        "places": [
+          1,
+          1
+        ],
+        "score": 0.4648922556855293,
+        "pair": [
+          "3 copy",
+          "4 copy"
+        ],
+        "fitted": [
+          6932,
+          8242
+        ],
+        "withheld": [
+          937,
+          1179
+        ],
+        "fitCorrelation": 0.26940078717766774,
+        "heldCorrelation": 0.039594830717777016
+      },
+      "counts": [
+        1,
+        0,
+        0,
+        377
+      ]
+    },
+    "varimax7": {
+      "firstAndNext": [
+        {
+          "row": 79,
+          "places": [
+            1,
+            1
+          ],
+          "score": 0.6441395353534897,
+          "pair": [
+            "3 copy",
+            "4 copy"
+          ],
+          "fitted": [
+            6932,
+            8242
+          ],
+          "withheld": [
+            937,
+            1179
+          ],
+          "fitCorrelation": 0.26940078717766774,
+          "heldCorrelation": 0.039594830717777016
+        },
+        {
+          "row": 169,
+          "places": [
+            2,
+            2
+          ],
+          "score": 0.5327093728533056,
+          "pair": [
+            "7 copy",
+            "8 copy"
+          ],
+          "fitted": [
+            2235,
+            2731
+          ],
+          "withheld": [
+            241,
+            321
+          ],
+          "fitCorrelation": 0.1664066377671532,
+          "heldCorrelation": 0.006445683984790675
+        }
+      ],
+      "size": 378,
+      "featured": {
+        "row": 79,
+        "places": [
+          1,
+          1
+        ],
+        "score": 0.6441395353534897,
+        "pair": [
+          "3 copy",
+          "4 copy"
+        ],
+        "fitted": [
+          6932,
+          8242
+        ],
+        "withheld": [
+          937,
+          1179
+        ],
+        "fitCorrelation": 0.26940078717766774,
+        "heldCorrelation": 0.039594830717777016
+      },
+      "counts": [
+        1,
+        0,
+        0,
+        377
+      ]
+    }
+  },
+  "retained": {
+    "3": 0.3491909346272263,
+    "7": 0.517684676898017
+  },
+  "withheld": {
+    "varimax3": {
+      "dup34": {
+        "inside": [
+          63,
+          7979
+        ],
+        "outside": [
+          2053,
+          806004
+        ],
+        "ratio": 3.0998475235193306,
+        "correlationRank": [
+          143,
+          143
+        ]
+      },
+      "ins5": {
+        "inside": [
+          209,
+          7979
+        ],
+        "outside": [
+          783,
+          806004
+        ],
+        "ratio": 26.963313179855742,
+        "correlationRank": [
+          52,
+          52
+        ]
+      }
+    },
+    "varimax7": {
+      "dup34": {
+        "inside": [
+          174,
+          8100
+        ],
+        "outside": [
+          1942,
+          805883
+        ],
+        "ratio": 8.914294923141473,
+        "correlationRank": [
+          143,
+          143
+        ]
+      },
+      "ins5": {
+        "inside": [
+          50,
+          8100
+        ],
+        "outside": [
+          942,
+          805883
+        ],
+        "ratio": 5.280877303347226,
+        "correlationRank": [
+          52,
+          52
+        ]
+      }
+    }
+  },
+  "inBoth": 50,
+  "exclusive": {
+    "varimax3": {
+      "size": 308,
+      "single": 6955,
+      "megabaseBlocks": 39,
+      "dup34": {
+        "both": 1,
+        "classCounts": [
+          18,
+          15
+        ],
+        "blockCounts": {
+          "10": 1
+        },
+        "afterDroppingDensestBlock": 0
+      },
+      "ins5": {
+        "both": 24,
+        "classCounts": [
+          58,
+          131
+        ],
+        "blockCounts": {
+          "7": 7,
+          "9": 1,
+          "10": 14,
+          "20": 1,
+          "37": 1
+        },
+        "afterDroppingDensestBlock": 10
+      }
+    },
+    "varimax7": {
+      "size": 308,
+      "single": 7076,
+      "megabaseBlocks": 38,
+      "dup34": {
+        "both": 15,
+        "classCounts": [
+          65,
+          79
+        ],
+        "blockCounts": {
+          "15": 1,
+          "17": 1,
+          "18": 5,
+          "19": 1,
+          "21": 1,
+          "27": 5,
+          "33": 1
+        },
+        "afterDroppingDensestBlock": 10
+      },
+      "ins5": {
+        "both": 1,
+        "classCounts": [
+          12,
+          18
+        ],
+        "blockCounts": {
+          "40": 1
+        },
+        "afterDroppingDensestBlock": 0
+      }
+    }
+  },
+  "omissions": {
+    "3": {
+      "dup34": 0,
+      "ins5": 40,
+      "total": 41
+    },
+    "7": {
+      "dup34": 40,
+      "ins5": 1,
+      "total": 41
+    }
+  }
+}

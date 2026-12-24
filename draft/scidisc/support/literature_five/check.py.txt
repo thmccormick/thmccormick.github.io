@@ -1,0 +1,98 @@
+"""Recheck the five alternatives, using saved data and public annotations.
+From literature_five, run python3 -B check.py. All follow-up contrasts are exploratory."""
+import sys,json
+sys.dont_write_bytecode=True
+from sources import a,b,D,V,ET,pd
+from annotations import r,annotations
+import numpy as np
+P=D.parent/'comparisons_v15'
+sys.path[:0]=[str(V),str(P)]
+from projection import fit,contributions,places
+from rank import rotate,std,rank
+
+def lineage(key,tab):
+    m={int(t.findtext('TaxId')):t.findtext('Lineage').split('; ') for p in D.glob(key+'*.xml') for t in ET.parse(p).getroot().findall('Taxon')}
+    return [m[x] for x in tab.species_taxid]
+
+print('#14. Distance between genes, measured in bases')
+tax=lineage('mammals',a)
+branch=np.array(['Artiodactyla' in x for x in tax])
+g=pd.read_csv(V/'analyses/jerboa/gaps.csv.gz',index_col=[0,1])[a.accession]
+g=g[g.gt(0).mean(axis=1)>=.8]
+g=g.where(g>0)
+gap=g.loc['ARL5B','NSUN6'].to_numpy()
+for label,sel in [('even-toed mammals, including cetaceans',branch),('others',~branch)]:
+    z=gap[sel&np.isfinite(gap)]
+    print(label,'measured/total',len(z),sel.sum(),'min, median, max',np.min(z),np.median(z),np.max(z))
+i,j=g.loc[:,branch],g.loc[:,~branch]
+for qual,ok in [('all',np.ones(len(g),bool)),('80% measured in each group',((i.notna().mean(1)>=.8)&(j.notna().mean(1)>=.8)).values)]:
+    print(qual,ok.sum(),'separated by any gap',sum(ok&(i.min(1)>j.max(1))),'by 1Mb',sum(ok&(i.min(1)>1e6)&(j.max(1)<1e6)))
+print('Other pairs with the same 1Mb split among measured genomes',list(g[(i.min(1)>1e6)&(j.max(1)<1e6)].index)[:15])
+
+print('\n#273. Loss calls relative to the mouse reference')
+d=pd.read_csv(P/'hearing/comparison.tsv',sep='\t')
+sim=d.family.isin('Aotidae Atelidae Cebidae Cercopithecidae Hominidae Hylobatidae Pitheciidae'.split())
+assert d.primate[sim].eq(1).all()
+w=d.iloc[:,-6:]
+print(d.loc[d.species=='Homo sapiens',w.columns].to_string(index=False))
+for u in [w,w.drop(columns=['Tmprss11b','Dynap'])]:
+    usable=u.isin(['I','FI','L']).all(axis=1)
+    lost=u.eq('L').sum(axis=1).ge(4)
+    for name,q in [('monkeys and apes',sim),('other primates',~sim&d.primate.eq(1)),('nonprimates',d.primate.eq(0))]:
+        print(u.shape[1],name,'4 or more called lost / informative',sum(usable&q&lost),sum(usable&q))
+
+print('\n#289. Missing one-to-one matches')
+fish=b[b.fish!='barracudina']
+tax=lineage('fish',fish)
+links=pd.read_csv(V/'analyses/fish/links.csv.gz',index_col='Symbol').loc[['slc25a27','si:ch73-314g15.3'],fish.organism_name.tolist()].to_numpy()
+assert np.array_equal(links[0]==0,links[1]==0)
+f=np.array(['Percomorphaceae' in x for x in tax])
+c=np.array(['Gadidae' in x for x in tax])
+for label,q in [('percomorphs',f),('cod family',c),('other fish',~(f|c))]:print(label,'both missing / total',sum((links[0]==0)&q),q.sum())
+
+print('\n#22. Read counts in the shark tissue comparison')
+genes=pd.read_csv(V/'shark/gene_table.csv',index_col=0)
+p=pd.read_csv(V/'shark/receptor_table.csv',index_col=0)
+name='nuclear receptor subfamily 5 group a member 2'
+names=['LOC140399162','LOC140403202']
+assert np.allclose(p.loc[name],genes.loc[names].sum(0))
+print(genes.loc[names,['olfactory sac','olfactory epithelium','ovary']].to_string())
+for s,idx in [(p,[name]),(pd.concat([p.drop(name),genes.loc[names]]),names),(genes,names)]:
+    t=s.drop(columns='olfactory epithelium')
+    t=t.loc[t.max(axis=1)>0]
+    X=np.log1p(t.to_numpy())
+    fits=fit(X-X.mean(1,keepdims=True),3)[0]
+    for method,uv in fits.items():
+        score=contributions(uv)[:,t.columns.get_loc('olfactory sac')]
+        print(method,len(t),{i:places(score,t.index.get_loc(i)) for i in idx})
+
+print('\n#152. Shared regions and sensitivity to the short arm of chromosome 21')
+w,A,B=[r[k] for k in ('window','fitted','withheld')]
+anns=[]
+for file,url in annotations():
+    dat=json.loads((D/file).read_text())
+    anns.extend(dat['rmsk'])
+rep={'(TCCATTCCAT)n','(TTCCA)n','(TCCAT)n','(ATTCCATTCC)n','(CATTC)n','(TGGAA)n','(AATGG)n'}
+def covered(window):
+    cover=np.zeros(1000,bool)
+    for row in anns:
+        if row['repName'] in rep:
+            lo=max(0,row['genoStart']-1000*window)
+            hi=min(1000,row['genoEnd']-1000*window)
+            if hi>lo:cover[lo:hi]=True
+    return cover.all()
+for k,l in [(3,7),(7,3)]:
+    sel=r['varimax'+str(k)]&~r['varimax'+str(l)]
+    for pair in [[5,14],[3,4]]:
+        hit=sel&(B[:,pair]>0).all(1)
+        print(k,'axes, columns',pair,'both/list',hit.sum(),sel.sum(),'first 11Mb',sum(w[hit]<11000),'whole region in repeat',sum(map(covered,w[hit])),'remaining both/list',sum(hit&(w>=11000)),sum(sel&(w>=11000)))
+I,J=np.triu_indices(28,1)
+for cut in [0,11000]:
+    X=std(A[w>=cut].astype(float))
+    T=X.T@X/len(X)
+    e,Q=np.linalg.eigh(T)
+    for k in [3,7]:
+        R=rotate(Q[:,::-1][:,:k])
+        R=np.hstack([R,-R])
+        scores=np.maximum(0,np.minimum(R[I],R[J])).max(1)
+        print('from kb',cut,k,'axes, ranks among',len(I),'pairs',[(p,rank(scores,np.flatnonzero((I==p[0])&(J==p[1]))[0])) for p in [[5,14],[3,4]]])

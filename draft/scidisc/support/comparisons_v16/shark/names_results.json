@@ -1,0 +1,2882 @@
+{
+  "base": {
+    "rows": 885,
+    "cols": 37,
+    "fits": {
+      "direct": {
+        "all": [
+          12365,
+          12365
+        ],
+        "within": [
+          313,
+          313
+        ],
+        "first": [
+          [
+            "angiotensin ii receptor, type 1a",
+            "interrenal gland",
+            5.457869705747498,
+            506.0,
+            3.0,
+            1
+          ],
+          [
+            "aryl hydrocarbon receptor interacting protein-like 1",
+            "eye",
+            5.292672782022404,
+            263.0,
+            0.0,
+            1
+          ],
+          [
+            "macrophage mannose receptor 1",
+            "epididymis",
+            5.231348949868235,
+            256.0,
+            0.0,
+            1
+          ],
+          [
+            "mannose receptor, c type 1a",
+            "gill",
+            5.178296009839159,
+            459.5,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "leucine-rich repeat containing g protein-coupled receptor 6",
+            "olfactory sac",
+            3.1887942507500737,
+            102.0,
+            2.0,
+            1
+          ],
+          [
+            "scavenger receptor cysteine-rich domain-containing protein dmbt1",
+            "olfactory sac",
+            2.9409295736156293,
+            195.0,
+            6.0,
+            19
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            2.8443669183265134,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            2.6449693594941586,
+            42.0,
+            27.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            2.624095898354657,
+            175.0,
+            38.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.10222656611562231,
+          12.0,
+          260.0,
+          169
+        ]
+      },
+      "PCA3": {
+        "all": [
+          17075,
+          17075
+        ],
+        "within": [
+          544,
+          544
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.682661322789308,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.6447061941293866,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5609548556833475,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.524254087447276,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.4769079811334573,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.1708680395048456,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            1.0518159325627183,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            1.0203817962526904,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 4",
+            "olfactory sac",
+            0.9530186641670317,
+            54.0,
+            4.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.10485353515088353,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.5516439877051249
+      },
+      "varimax3": {
+        "all": [
+          18383,
+          18383
+        ],
+        "within": [
+          592,
+          592
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.8708331890853254,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.8045862439462077,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.6591887707088437,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "telencephalon",
+            3.5965639904857243,
+            191.5,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.1132009734579034,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            0.8816537267457013,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            0.8098459289147762,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.786652623065689,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "gdnf family receptor alpha-4",
+            "olfactory sac",
+            0.7682455592496265,
+            6.0,
+            20.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.08211801015109661,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.5516439877051249
+      },
+      "PCA2": {
+        "all": [
+          19601,
+          19601
+        ],
+        "within": [
+          586,
+          586
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.682661322789308,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.6447061941293866,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5609548556833475,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.524254087447276,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory sac",
+            0.6218580535956236,
+            19.0,
+            39.0,
+            3
+          ],
+          [
+            "receptor-interacting serine-threonine kinase 4",
+            "olfactory sac",
+            0.4679616956927675,
+            16.0,
+            23.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            0.44598748296293506,
+            175.0,
+            38.0,
+            1
+          ],
+          [
+            "lipolysis stimulated lipoprotein receptor",
+            "olfactory sac",
+            0.4297564862466725,
+            18.0,
+            13.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            0.42449201296207995,
+            42.0,
+            27.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.022200322443248093,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.4993529174437354
+      },
+      "varimax2": {
+        "all": [
+          19628,
+          19628
+        ],
+        "within": [
+          586,
+          586
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.680902985179196,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.6431411266710554,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.558763385720506,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.5222545399354854,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory sac",
+            0.6246611241318943,
+            19.0,
+            39.0,
+            3
+          ],
+          [
+            "receptor-interacting serine-threonine kinase 4",
+            "olfactory sac",
+            0.4660827548567966,
+            16.0,
+            23.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            0.44815299855987645,
+            175.0,
+            38.0,
+            1
+          ],
+          [
+            "lipolysis stimulated lipoprotein receptor",
+            "olfactory sac",
+            0.42802256591670224,
+            18.0,
+            13.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            0.42653090556653644,
+            42.0,
+            27.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.022152935120720703,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.4993529174437354
+      },
+      "PCA5": {
+        "all": [
+          20869,
+          20869
+        ],
+        "within": [
+          606,
+          606
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.682661322789308,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.6447061941293866,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5609548556833475,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.524254087447276,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.4769079811334573,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.1708680395048456,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            1.0518159325627183,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            1.0203817962526904,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 4",
+            "olfactory sac",
+            0.9530186641670317,
+            54.0,
+            4.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.10485353515088353,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.6332654582745822
+      },
+      "varimax5": {
+        "all": [
+          13490,
+          13490
+        ],
+        "within": [
+          277,
+          277
+        ],
+        "first": [
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            4.386111944211769,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "telencephalon",
+            4.234567977920168,
+            191.5,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "olfactory bulb",
+            4.154131396699526,
+            379.0,
+            2.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "telencephalon",
+            4.0106025592326455,
+            311.5,
+            2.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.4779804022182375,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.329406264092608,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 4",
+            "olfactory sac",
+            1.209265021044694,
+            54.0,
+            4.0,
+            1
+          ],
+          [
+            "gdnf family receptor alpha-4",
+            "olfactory sac",
+            1.1473587154271991,
+            6.0,
+            20.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            1.1377307216413504,
+            57.0,
+            9.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.23516925894031648,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.6332654582745822
+      },
+      "PCA8": {
+        "all": [
+          14817,
+          14817
+        ],
+        "within": [
+          312,
+          312
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.682661322789308,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.6447061941293866,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5609548556833475,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.524254087447276,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.4769079811334573,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.1708680395048456,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            1.0518159325627183,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            1.0203817962526904,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 4",
+            "olfactory sac",
+            0.9530186641670317,
+            54.0,
+            4.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.23657461131421678,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.7212636429581222
+      },
+      "varimax8": {
+        "all": [
+          13393,
+          13393
+        ],
+        "within": [
+          244,
+          244
+        ],
+        "first": [
+          [
+            "glutamate receptor",
+            "olfactory bulb",
+            4.924105757265515,
+            379.0,
+            2.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "telencephalon",
+            4.639736216649743,
+            311.5,
+            2.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            4.2866591059945875,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "optic tectum",
+            4.282427783450712,
+            175.5,
+            2.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "scavenger receptor cysteine-rich domain-containing protein dmbt1",
+            "olfactory sac",
+            2.3042243596466156,
+            195.0,
+            6.0,
+            19
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.7658985140235612,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 4",
+            "olfactory sac",
+            1.5218284265246327,
+            54.0,
+            4.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "olfactory sac",
+            1.5208253492779653,
+            53.0,
+            2.0,
+            1
+          ],
+          [
+            "polymeric immunoglobulin receptor",
+            "olfactory sac",
+            1.4200267632628598,
+            47.0,
+            2.0,
+            7
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.275457523792694,
+          12.0,
+          260.0,
+          169
+        ],
+        "variance": 0.7212636429581222
+      }
+    }
+  },
+  "a": {
+    "rows": 880,
+    "cols": 37,
+    "fits": {
+      "direct": {
+        "all": [
+          20018,
+          20026
+        ],
+        "within": [
+          537,
+          537
+        ],
+        "first": [
+          [
+            "angiotensin ii receptor, type 1a",
+            "interrenal gland",
+            4.921299292889763,
+            243.0,
+            3.0,
+            1
+          ],
+          [
+            "mannose receptor, c type 1a",
+            "gill",
+            4.70639339057989,
+            221.5,
+            0.0,
+            1
+          ],
+          [
+            "urokinase plasminogen activator surface receptor",
+            "gill",
+            4.63358588670096,
+            324.0,
+            23.0,
+            3
+          ],
+          [
+            "aryl hydrocarbon receptor interacting protein-like 1",
+            "eye",
+            4.631817638786537,
+            127.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "leucine-rich repeat containing g protein-coupled receptor 6",
+            "olfactory sac",
+            2.92965672466954,
+            55.0,
+            0.0,
+            1
+          ],
+          [
+            "scavenger receptor cysteine-rich domain-containing protein dmbt1",
+            "olfactory sac",
+            2.71354349752471,
+            92.0,
+            5.0,
+            19
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            2.5182424467913904,
+            41.0,
+            0.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            2.439275333716036,
+            80.0,
+            15.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            2.1777273944574045,
+            20.0,
+            15.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          -0.21324693167086206,
+          4.0,
+          137.0,
+          169
+        ]
+      },
+      "PCA3": {
+        "all": [
+          20483,
+          20483
+        ],
+        "within": [
+          629,
+          629
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.2688872624002334,
+            104.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.247730853867837,
+            86.0,
+            0.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.247448926552031,
+            110.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.2258266648217626,
+            80.0,
+            2.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.1290157415226947,
+            16.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.0018093348504666,
+            41.0,
+            0.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.999518921050411,
+            33.0,
+            3.0,
+            1
+          ],
+          [
+            "interleukin-11 receptor subunit alpha",
+            "olfactory sac",
+            0.7955552697211871,
+            55.0,
+            4.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            0.7830539850905653,
+            3.0,
+            2.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.0395199940795301,
+          4.0,
+          137.0,
+          169
+        ],
+        "variance": 0.5204834130733734
+      },
+      "varimax3": {
+        "all": [
+          20605,
+          20605
+        ],
+        "within": [
+          634,
+          634
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.4100390828334604,
+            104.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.335415959280094,
+            86.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.318695209018347,
+            88.0,
+            0.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.28643532704539,
+            110.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.0082117557192658,
+            16.0,
+            0.0,
+            2
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.8960656064218263,
+            33.0,
+            3.0,
+            1
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            0.8877309148954851,
+            41.0,
+            0.0,
+            1
+          ],
+          [
+            "interleukin-11 receptor subunit alpha",
+            "olfactory sac",
+            0.7235254501165685,
+            55.0,
+            4.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            0.6959943312980814,
+            3.0,
+            2.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.03868131220219844,
+          4.0,
+          137.0,
+          169
+        ],
+        "variance": 0.5204834130733734
+      }
+    }
+  },
+  "b": {
+    "rows": 876,
+    "cols": 37,
+    "fits": {
+      "direct": {
+        "all": [
+          8461,
+          8461
+        ],
+        "within": [
+          202,
+          202
+        ],
+        "first": [
+          [
+            "angiotensin ii receptor, type 1a",
+            "interrenal gland",
+            5.14565070286506,
+            263.0,
+            0.0,
+            1
+          ],
+          [
+            "mannose receptor, c type 1a",
+            "gill",
+            4.908168021388796,
+            238.0,
+            0.0,
+            1
+          ],
+          [
+            "aryl hydrocarbon receptor interacting protein-like 1",
+            "eye",
+            4.719848829189852,
+            136.0,
+            0.0,
+            1
+          ],
+          [
+            "urokinase plasminogen activator surface receptor",
+            "gill",
+            4.687683611079332,
+            350.5,
+            16.0,
+            3
+          ]
+        ],
+        "nose": [
+          [
+            "scavenger receptor cysteine-rich domain-containing protein dmbt1",
+            "olfactory sac",
+            2.8939152009405387,
+            103.0,
+            1.0,
+            19
+          ],
+          [
+            "leucine-rich repeat containing g protein-coupled receptor 6",
+            "olfactory sac",
+            2.8652404606258353,
+            47.0,
+            2.0,
+            1
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            2.663435918802458,
+            49.0,
+            1.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            2.5647181609193366,
+            95.0,
+            23.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            2.3296292202798146,
+            22.0,
+            12.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.32546053238015227,
+          8.0,
+          123.0,
+          169
+        ]
+      },
+      "PCA3": {
+        "all": [
+          15178,
+          15178
+        ],
+        "within": [
+          377,
+          377
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.319972600443354,
+            87.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.2899491254108426,
+            83.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.27840379050423,
+            100.0,
+            4.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.263285449604743,
+            98.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            0.5230632901772152,
+            17.0,
+            0.0,
+            2
+          ],
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory sac",
+            0.5084682602245796,
+            11.0,
+            16.0,
+            3
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.44933725891647447,
+            24.0,
+            6.0,
+            1
+          ],
+          [
+            "gdnf family receptor alpha-4",
+            "olfactory sac",
+            0.44256627599344883,
+            4.0,
+            9.0,
+            1
+          ],
+          [
+            "ret proto-oncogene receptor tyrosine kinase",
+            "olfactory sac",
+            0.4147972566754016,
+            0.0,
+            1.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.11030183876505205,
+          8.0,
+          123.0,
+          169
+        ],
+        "variance": 0.5182665466508191
+      },
+      "varimax3": {
+        "all": [
+          19391,
+          19391
+        ],
+        "within": [
+          484,
+          484
+        ],
+        "first": [
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.71781466382953,
+            116.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.611678023076332,
+            87.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "telencephalon",
+            3.604567200041699,
+            97.5,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.5016635621321335,
+            83.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            0.6171043269119847,
+            49.0,
+            1.0,
+            1
+          ],
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            0.5451652585720335,
+            17.0,
+            0.0,
+            2
+          ],
+          [
+            "growth hormone receptor",
+            "olfactory sac",
+            0.5449509486469879,
+            40.0,
+            9.0,
+            2
+          ],
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory sac",
+            0.5396433866875651,
+            11.0,
+            16.0,
+            3
+          ],
+          [
+            "receptor-interacting serine-threonine kinase 4",
+            "olfactory sac",
+            0.5044241758380278,
+            11.0,
+            13.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.06595537438499059,
+          8.0,
+          123.0,
+          169
+        ],
+        "variance": 0.5182665466508191
+      }
+    }
+  },
+  "mean": {
+    "rows": 885,
+    "cols": 37,
+    "fits": {
+      "direct": {
+        "all": [
+          14182,
+          14182
+        ],
+        "within": [
+          365,
+          365
+        ],
+        "first": [
+          [
+            "angiotensin ii receptor, type 1a",
+            "interrenal gland",
+            5.457869705747498,
+            506.0,
+            3.0,
+            1
+          ],
+          [
+            "aryl hydrocarbon receptor interacting protein-like 1",
+            "eye",
+            5.292672782022404,
+            263.0,
+            0.0,
+            1
+          ],
+          [
+            "macrophage mannose receptor 1",
+            "epididymis",
+            5.231348949868235,
+            256.0,
+            0.0,
+            1
+          ],
+          [
+            "mannose receptor, c type 1a",
+            "gill",
+            5.178296009839159,
+            459.5,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "leucine-rich repeat containing g protein-coupled receptor 6",
+            "olfactory sac",
+            3.1887942507500737,
+            102.0,
+            2.0,
+            1
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            2.8443669183265134,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            2.6449693594941586,
+            42.0,
+            27.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            2.624095898354657,
+            175.0,
+            38.0,
+            1
+          ],
+          [
+            "nuclear receptor subfamily 5, group a, member 2",
+            "olfactory sac",
+            2.3109007573764413,
+            29.0,
+            0.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          -0.017949229520524926,
+          0.07100591715976332,
+          1.5384615384615385,
+          169
+        ]
+      },
+      "PCA3": {
+        "all": [
+          26639,
+          26639
+        ],
+        "within": [
+          762,
+          762
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.677977710546753,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.655316902640403,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5518808880721697,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.5299969896787577,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.1389196719243655,
+            16.5,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.1131649573948674,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.9985313684604401,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            0.9959846366065018,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "gdnf family receptor alpha-4",
+            "olfactory sac",
+            0.9087546156566951,
+            6.0,
+            20.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.004991074847434639,
+          0.07100591715976332,
+          1.5384615384615385,
+          169
+        ],
+        "variance": 0.5545043932773059
+      },
+      "varimax3": {
+        "all": [
+          26854,
+          26854
+        ],
+        "within": [
+          779,
+          779
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.9112132164477447,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.850153437019807,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.7192652378389903,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "telencephalon",
+            3.661202048110178,
+            191.5,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            0.8605947653022706,
+            16.5,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            0.8358714797739651,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.7680394018530643,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            0.763999198897854,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "gdnf family receptor alpha-4",
+            "olfactory sac",
+            0.7581491487696835,
+            6.0,
+            20.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.0053823916766311325,
+          0.07100591715976332,
+          1.5384615384615385,
+          169
+        ],
+        "variance": 0.5545043932773059
+      }
+    }
+  },
+  "other": {
+    "rows": 886,
+    "cols": 37,
+    "fits": {
+      "direct": {
+        "all": [
+          163,
+          163
+        ],
+        "within": [
+          6,
+          6
+        ],
+        "first": [
+          [
+            "transient receptor potential cation channel subfamily c member 2b",
+            "olfactory epithelium",
+            5.853805831911353,
+            608.0,
+            0.0,
+            1
+          ],
+          [
+            "angiotensin ii receptor, type 1a",
+            "interrenal gland",
+            5.420402290582096,
+            506.0,
+            0.0,
+            1
+          ],
+          [
+            "aryl hydrocarbon receptor interacting protein-like 1",
+            "eye",
+            5.292672782022404,
+            263.0,
+            0.0,
+            1
+          ],
+          [
+            "macrophage mannose receptor 1",
+            "epididymis",
+            5.231348949868235,
+            256.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "transient receptor potential cation channel subfamily c member 2b",
+            "olfactory epithelium",
+            5.853805831911353,
+            608.0,
+            0.0,
+            1
+          ],
+          [
+            "transient receptor potential cation channel, subfamily m, member 2",
+            "olfactory epithelium",
+            3.4785767916138943,
+            46.0,
+            0.0,
+            1
+          ],
+          [
+            "single immunoglobulin and toll-interleukin 1 receptor (tir) domain",
+            "olfactory epithelium",
+            3.2592394877808415,
+            98.0,
+            5.0,
+            1
+          ],
+          [
+            "g-protein coupled receptor 82",
+            "olfactory epithelium",
+            3.1191940274838537,
+            38.0,
+            0.0,
+            2
+          ],
+          [
+            "nmda receptor synaptonuclear signaling and neuronal migration factor b",
+            "olfactory epithelium",
+            3.0979270382538364,
+            94.0,
+            0.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          3.020728128142694,
+          260.0,
+          12.0,
+          169
+        ]
+      },
+      "PCA3": {
+        "all": [
+          20002,
+          20002
+        ],
+        "within": [
+          598,
+          598
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.6996369048667592,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.661597847889191,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5235649541987324,
+            180.0,
+            1.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.511386805467997,
+            208.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory epithelium",
+            0.8881763925364277,
+            39.0,
+            19.0,
+            3
+          ],
+          [
+            "protein tyrosine phosphatase receptor type z1a",
+            "olfactory epithelium",
+            0.7202704083983869,
+            5.0,
+            1.0,
+            1
+          ],
+          [
+            "g-protein coupled receptor, class c, group 6, member a",
+            "olfactory epithelium",
+            0.6522289435787904,
+            11.0,
+            0.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory epithelium",
+            0.6176523185780832,
+            38.0,
+            175.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory epithelium",
+            0.6007863164004518,
+            27.0,
+            42.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          0.06230591206883835,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.54602463245685
+      },
+      "varimax3": {
+        "all": [
+          21963,
+          21963
+        ],
+        "within": [
+          503,
+          503
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            4.06206966562771,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.962470074078868,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.754495542466171,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "urokinase plasminogen activator surface receptor",
+            "skin epithelium",
+            3.7312515752813167,
+            446.0,
+            19.0,
+            3
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory epithelium",
+            1.7194088623744996,
+            39.0,
+            19.0,
+            3
+          ],
+          [
+            "g-protein coupled receptor, class c, group 6, member a",
+            "olfactory epithelium",
+            1.3183733344450825,
+            11.0,
+            0.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type z1a",
+            "olfactory epithelium",
+            1.1712214844339945,
+            5.0,
+            1.0,
+            1
+          ],
+          [
+            "leukotriene b4 receptor 1",
+            "olfactory epithelium",
+            1.1463026029036327,
+            4.0,
+            0.0,
+            3
+          ],
+          [
+            "cytokine receptor family member b16",
+            "olfactory epithelium",
+            1.0549278528723034,
+            4.0,
+            0.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          0.05261225517551846,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.54602463245685
+      },
+      "PCA2": {
+        "all": [
+          16330,
+          16330
+        ],
+        "within": [
+          522,
+          522
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.6996369048667592,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.661597847889191,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5235649541987324,
+            180.0,
+            1.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.511386805467997,
+            208.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory epithelium",
+            0.8881763925364277,
+            39.0,
+            19.0,
+            3
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory epithelium",
+            0.6176523185780832,
+            38.0,
+            175.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory epithelium",
+            0.6007863164004518,
+            27.0,
+            42.0,
+            1
+          ],
+          [
+            "integrin, alpha 2 (cd49b, alpha 2 subunit of vla-2 receptor), tandem duplicate 2",
+            "olfactory epithelium",
+            0.580992624871426,
+            26.0,
+            46.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 2",
+            "olfactory epithelium",
+            0.5709934485995984,
+            8.0,
+            20.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          0.06230591206883835,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.49543313228924335
+      },
+      "varimax2": {
+        "all": [
+          16333,
+          16333
+        ],
+        "within": [
+          522,
+          522
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.691711820309669,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.6545140568854277,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.514416989482004,
+            180.0,
+            1.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.5017557677580817,
+            208.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory epithelium",
+            0.8998378940193136,
+            39.0,
+            19.0,
+            3
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory epithelium",
+            0.6266230415522526,
+            38.0,
+            175.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory epithelium",
+            0.6093966009304685,
+            27.0,
+            42.0,
+            1
+          ],
+          [
+            "integrin, alpha 2 (cd49b, alpha 2 subunit of vla-2 receptor), tandem duplicate 2",
+            "olfactory epithelium",
+            0.5896996860176923,
+            26.0,
+            46.0,
+            1
+          ],
+          [
+            "purinergic receptor p2x, ligand-gated ion channel, 2",
+            "olfactory epithelium",
+            0.5784749442431444,
+            2.0,
+            0.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          0.062326748359641734,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.49543313228924335
+      },
+      "PCA5": {
+        "all": [
+          1069,
+          1069
+        ],
+        "within": [
+          1,
+          1
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.6996369048667592,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.661597847889191,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5235649541987324,
+            180.0,
+            1.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.511386805467997,
+            208.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "g-protein coupled receptor 139",
+            "olfactory epithelium",
+            1.2412979629753165,
+            260.0,
+            12.0,
+            169
+          ],
+          [
+            "transient receptor potential cation channel subfamily c member 2b",
+            "olfactory epithelium",
+            0.9659932291898554,
+            608.0,
+            0.0,
+            1
+          ],
+          [
+            "lamin b receptor",
+            "olfactory epithelium",
+            0.9300202045408041,
+            15.0,
+            6.0,
+            1
+          ],
+          [
+            "s-geranylgeranyl-glutathione receptor p2ry8",
+            "olfactory epithelium",
+            0.9074434120403998,
+            4.0,
+            0.0,
+            1
+          ],
+          [
+            "progesterone receptor",
+            "olfactory epithelium",
+            0.8909641879121644,
+            1.0,
+            4.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          1.2412979629753165,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.6281296506113352
+      },
+      "varimax5": {
+        "all": [
+          792,
+          792
+        ],
+        "within": [
+          2,
+          2
+        ],
+        "first": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "skin epithelium",
+            4.223174466315745,
+            446.0,
+            19.0,
+            3
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            4.0334319584497695,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.9346943060075383,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "urokinase plasminogen activator surface receptor",
+            "tongue epithelium",
+            3.9343646193898634,
+            109.0,
+            19.0,
+            3
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory epithelium",
+            1.7755814026508157,
+            39.0,
+            19.0,
+            3
+          ],
+          [
+            "g-protein coupled receptor 139",
+            "olfactory epithelium",
+            1.497475539063531,
+            260.0,
+            12.0,
+            169
+          ],
+          [
+            "transient receptor potential cation channel subfamily c member 2b",
+            "olfactory epithelium",
+            1.4513679985812065,
+            608.0,
+            0.0,
+            1
+          ],
+          [
+            "g-protein coupled receptor, class c, group 6, member a",
+            "olfactory epithelium",
+            1.2807475103820556,
+            11.0,
+            0.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory epithelium",
+            1.2190163783899248,
+            27.0,
+            42.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          1.497475539063531,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.6281296506113352
+      },
+      "PCA8": {
+        "all": [
+          1107,
+          1107
+        ],
+        "within": [
+          1,
+          1
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.6996369048667592,
+            191.0,
+            1.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.661597847889191,
+            171.0,
+            1.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5235649541987324,
+            180.0,
+            1.0,
+            1
+          ],
+          [
+            "neurotrophic tyrosine kinase, receptor, type 2a",
+            "olfactory bulb",
+            3.511386805467997,
+            208.0,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "g-protein coupled receptor 139",
+            "olfactory epithelium",
+            1.2412979629753165,
+            260.0,
+            12.0,
+            169
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory epithelium",
+            1.0300770286481817,
+            1.0,
+            90.0,
+            1
+          ],
+          [
+            "transient receptor potential cation channel subfamily c member 2b",
+            "olfactory epithelium",
+            0.9659932291898554,
+            608.0,
+            0.0,
+            1
+          ],
+          [
+            "lamin b receptor",
+            "olfactory epithelium",
+            0.9300202045408041,
+            15.0,
+            6.0,
+            1
+          ],
+          [
+            "s-geranylgeranyl-glutathione receptor p2ry8",
+            "olfactory epithelium",
+            0.9074434120403998,
+            4.0,
+            0.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          1.2412979629753165,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.7157875471377421
+      },
+      "varimax8": {
+        "all": [
+          3875,
+          3875
+        ],
+        "within": [
+          63,
+          63
+        ],
+        "first": [
+          [
+            "glutamate receptor",
+            "olfactory bulb",
+            4.7361007567920295,
+            379.0,
+            53.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "telencephalon",
+            4.485091867725435,
+            311.5,
+            53.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            4.325664291648409,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor",
+            "optic tectum",
+            4.1551926835927615,
+            175.5,
+            53.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "urokinase plasminogen activator surface receptor",
+            "olfactory epithelium",
+            2.1089825817096877,
+            39.0,
+            19.0,
+            3
+          ],
+          [
+            "receptor-interacting serine-threonine kinase 4",
+            "olfactory epithelium",
+            1.7066466626638734,
+            23.0,
+            16.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory epithelium",
+            1.575494037612225,
+            27.0,
+            42.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type fa",
+            "olfactory epithelium",
+            1.4854078181667032,
+            61.0,
+            39.0,
+            1
+          ],
+          [
+            "g-protein coupled receptor, class c, group 6, member a",
+            "olfactory epithelium",
+            1.4737657728762195,
+            11.0,
+            0.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory epithelium",
+          0.6966915280814089,
+          260.0,
+          12.0,
+          169
+        ],
+        "variance": 0.7157875471377421
+      }
+    }
+  },
+  "literal": {
+    "rows": 888,
+    "cols": 37,
+    "fits": {
+      "direct": {
+        "all": [
+          5265,
+          5265
+        ],
+        "within": [
+          97,
+          97
+        ],
+        "first": [
+          [
+            "angiotensin ii receptor, type 1a",
+            "interrenal gland",
+            5.457869705747498,
+            506.0,
+            3.0,
+            1
+          ],
+          [
+            "aryl hydrocarbon receptor interacting protein-like 1",
+            "eye",
+            5.292672782022404,
+            263.0,
+            0.0,
+            1
+          ],
+          [
+            "macrophage mannose receptor 1",
+            "epididymis",
+            5.231348949868235,
+            256.0,
+            0.0,
+            1
+          ],
+          [
+            "mannose receptor, c type 1a",
+            "gill",
+            5.178296009839159,
+            459.5,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "leucine-rich repeat containing g protein-coupled receptor 6",
+            "olfactory sac",
+            3.1887942507500737,
+            102.0,
+            2.0,
+            1
+          ],
+          [
+            "scavenger receptor cysteine-rich domain-containing protein dmbt1",
+            "olfactory sac",
+            2.9409295736156293,
+            195.0,
+            6.0,
+            19
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            2.8443669183265134,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "adhesion g-protein coupled receptor f1",
+            "olfactory sac",
+            2.6449693594941586,
+            42.0,
+            27.0,
+            1
+          ],
+          [
+            "protein tyrosine phosphatase receptor type ja",
+            "olfactory sac",
+            2.624095898354657,
+            175.0,
+            38.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.7041462066672544,
+          10.0,
+          248.0,
+          169
+        ]
+      },
+      "PCA3": {
+        "all": [
+          14823,
+          14823
+        ],
+        "within": [
+          455,
+          455
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.6805908968747194,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.647681154640147,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "olfactory bulb",
+            3.5567505585929795,
+            180.0,
+            6.0,
+            1
+          ],
+          [
+            "receptor-type tyrosine-protein phosphatase-like n",
+            "telencephalon",
+            3.524948125952243,
+            213.0,
+            6.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.466590880945085,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            1.1603071579328565,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            1.044289993086831,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            1.0134075805735452,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor 4",
+            "olfactory sac",
+            0.9405634849832623,
+            54.0,
+            4.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.1463937788488651,
+          10.0,
+          248.0,
+          169
+        ],
+        "variance": 0.5510056486673572
+      },
+      "varimax3": {
+        "all": [
+          17067,
+          17067
+        ],
+        "within": [
+          550,
+          550
+        ],
+        "first": [
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "olfactory bulb",
+            3.865853449231658,
+            191.0,
+            0.0,
+            1
+          ],
+          [
+            "glutamate receptor ionotropic, nmda 1",
+            "telencephalon",
+            3.8056723550673714,
+            171.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "olfactory bulb",
+            3.6545742713859464,
+            202.0,
+            0.0,
+            1
+          ],
+          [
+            "gamma-aminobutyric acid receptor subunit alpha-1",
+            "telencephalon",
+            3.597682234156659,
+            191.5,
+            0.0,
+            1
+          ]
+        ],
+        "nose": [
+          [
+            "nuclear receptor subfamily 5 group a member 2",
+            "olfactory sac",
+            1.0989403914196336,
+            33.0,
+            0.0,
+            2
+          ],
+          [
+            "zona pellucida sperm-binding protein 3 receptor",
+            "olfactory sac",
+            0.8689702204884228,
+            90.0,
+            1.0,
+            1
+          ],
+          [
+            "fibroblast growth factor receptor like 1a",
+            "olfactory sac",
+            0.7999226193958227,
+            7.0,
+            4.0,
+            1
+          ],
+          [
+            "signaling receptor and transporter of retinol stra6",
+            "olfactory sac",
+            0.7771565749687243,
+            57.0,
+            9.0,
+            1
+          ],
+          [
+            "gdnf family receptor alpha-4",
+            "olfactory sac",
+            0.7581128939753038,
+            6.0,
+            20.0,
+            1
+          ]
+        ],
+        "named": [
+          "g-protein coupled receptor 139",
+          "olfactory sac",
+          0.10313377060899385,
+          10.0,
+          248.0,
+          169
+        ],
+        "variance": 0.5510056486673572
+      }
+    }
+  }
+}

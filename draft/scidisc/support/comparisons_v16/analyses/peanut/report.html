@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><title>Changes in peanut leaves</title>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><style>:root{--ink:#172f39;--paper:#fcfbf7;--green:#06645b;--muted:#415d61;--line:#c8d4ce;--orange:#913810;--rust:#ffe8d7;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:20px/1.53 Georgia,serif;text-rendering:optimizeLegibility}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.14em;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+main{width:min(1120px,100% - 52px);margin:0 auto 6rem}
+main>p,main>h1,main>h2,main>h3,main>ul,main>ol,main>blockquote,main>details,.measure,header{width:min(100%,705px);margin-inline:auto}
+header{margin-top:42px;border-top:3px solid var(--ink);padding-top:10px;font:600 .86rem/1.5 var(--sans);color:var(--muted);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1,h2,h3{font-weight:500;line-height:1.13;text-wrap:balance;letter-spacing:-.03em}
+h1{font-size:clamp(2.4rem,5.1vw,3.8rem);margin-block:2.4rem 1.5rem}
+h2{font-size:clamp(1.75rem,3vw,2.1rem);margin-block:2.6rem 1rem}
+h3{font-size:1.5rem}
+main>p{margin-block:1.04em;text-wrap:pretty}main>p:last-child{font:500 15px/1.75 var(--sans);border-top:1px solid var(--line);padding-top:1.2rem;margin-top:3em}
+body.essay h1+p{font:italic 1.34em/1.34 Georgia,serif;margin-block:.6em 1.25em}
+::selection{background:#ffdfc6}
+summary{cursor:pointer;color:var(--green);font:650 15px/1.5 var(--sans);padding:.65rem 0}summary:hover{text-decoration:underline}
+select,button{color:var(--ink);font:550 16px/1.4 var(--sans);border:1px solid #6c8988;background:white;padding:.57rem .7rem;border-radius:4px;max-width:100%}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #b54914;outline-offset:3px}
+.measure,.wide{margin:2.3rem auto}
+.wide{font:16px/1.45 var(--sans);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:16px 0 22px}
+.tools{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.tools label{display:grid;min-width:0;gap:5px;font:600 14px/1.4 var(--sans);color:var(--muted)}
+.tools button{margin-left:auto}.readout{margin:1rem 0 1.2rem;max-width:910px;font:21px/1.36 Georgia,serif}
+.readout b{color:var(--green)}
+.grid{display:grid;grid-template-columns:16% 26% 26% 32%;border-top:1px solid #9db3b0;align-items:stretch}
+.grid>div{padding:14px 14px 16px;min-width:0;overflow-wrap:anywhere}
+.grid .item{padding-left:6px;line-height:1.3}
+.item b,.item a{display:block;font-size:16px}.item a{font-size:13px;font-weight:600;margin-bottom:5px}
+.item small{display:block;font-size:13px;color:var(--muted);margin:7px 0}
+.dark{color:var(--muted);font:640 14px/1.4 var(--sans);background:#e8efeb}.dark>div{padding-block:11px}
+.dark .orange{background:#f9d6bb;color:#772e0a}.different .orange{background:#fff0e4;color:#552708}
+.orange+.orange{border-left:1px solid #e7c7ae}
+.same .orange{background:#e3f1e9;color:#184d45}.same .orange+.orange{border-color:var(--line)}
+.bigwhy{font:18px/1.38 Georgia,serif}
+.role{display:block;font:660 13px/1.3 var(--sans);color:var(--orange);padding:0 0 6px}
+.same .role{color:var(--green)}
+.look{border-top:1px solid #e0e6df;padding:0 1rem .2rem;margin:0 0 .4rem}
+.look summary{font-size:14px}
+.look[open]{background:#f1f5f0;padding-bottom:1rem}
+.look p{max-width:860px;margin:9px 0}
+.mini{display:flex;gap:10px 24px;flex-wrap:wrap;margin:15px 0 10px}
+.mini span{font-size:13px;color:var(--muted)}.mini b{color:var(--ink);font:500 26px/1.15 Georgia,serif;display:block}
+small,.small,figcaption{font:14px/1.48 var(--sans);color:var(--muted)}
+[hidden]{display:none!important}
+#catalog{max-width:850px;margin-inline:auto}
+.entry{border-top:1px solid var(--line);margin:0}
+.entry[open]{border-left:3px solid #608b82;padding-left:16px}
+.entry summary{padding:13px 0 15px;font-size:17px}
+.entry summary small{display:block;padding-left:22px;font-size:13px;margin:4px 0}
+.entry p{max-width:750px;margin:10px 0 15px}
+.entry h3{margin:8px 0 16px}
+.small a{font-weight:600}
+.sheet{max-width:890px;margin:1.8rem auto;overflow:auto}
+.sheet table{width:100%;border-collapse:collapse;font:15px/1.42 var(--sans);font-variant-numeric:tabular-nums}
+.sheet td,.sheet th{border-bottom:1px solid var(--line);padding:.65em .8em;vertical-align:top}
+.sheet th{text-align:left;color:var(--muted);background:#edf1eb}
+.sheet tr:last-child td{border-bottom-color:#819893}
+.note main{max-width:890px;overflow-wrap:anywhere}
+code{font:15px/1.4 ui-monospace,monospace}
+#rivals{max-width:760px;margin:2.1rem auto 1.8rem;border-top:1px solid var(--ink);padding-top:1rem}
+#rivals h3{margin:0 0 .6rem}#rivals .small{margin:.5rem 0 1rem}
+#rivals .method{display:flex;gap:6px;flex-wrap:wrap}
+#rivals button{padding:7px 11px;font-size:14px}
+#rivals .rankrow{display:grid;grid-template-columns:75px 1fr 54px;gap:8px;align-items:center;font:500 16px/1.26 var(--sans);margin:.7rem 0}
+#rivals .track{height:3px;background:#ccd8d4;position:relative;margin:0 8px}#rivals .point{display:block;width:13px;height:13px;border-radius:50%;background:var(--green);position:absolute;top:-5px;left:var(--at);transform:translateX(-50%);transition:left .2s}
+#rivals .focal .point{background:var(--orange);border-radius:1px}
+#rivals .focal{color:var(--orange);font-weight:bold}
+#rivals .scale{display:flex;justify-content:space-between;font:13px var(--sans);color:var(--muted);margin:14px 54px 0 77px}
+#rivals output{display:block;font:17px/1.35 Georgia,serif;margin:14px 0}
+#rivals b{text-align:right;font-variant-numeric:tabular-nums}
+@media(min-width:950px){.dark{position:sticky;top:0;z-index:3}}
+@media(max-width:950px){
+.grid{grid-template-columns:1fr 1fr}.grid .item,.grid .bigwhy{grid-column:span 2}.grid .item{padding:12px 0}.item b,.item a{display:inline;margin-right:8px;font-size:16px}.item small{margin-bottom:0}
+.grid>div{padding:12px}.grid .bigwhy{padding-left:0}.grid .orange:before{display:block;content:attr(data-caption);font:650 13px/1.25 var(--sans);margin-bottom:7px;color:var(--orange)}
+.same .orange:before{color:var(--green)}.grid.dark{display:none}.wide{max-width:740px}.role{font-size:13px}.tools button{margin-left:0}
+}
+@media(max-width:630px){body{font-size:18px}main{width:calc(100% - 34px)}header{margin-top:22px;font-size:12px}h1{margin-top:1.55rem;font-size:2.5rem}.grid>div{padding:10px 9px}.orange{font-size:15px;line-height:1.42}.tools,.tools label,.tools select{width:100%}.look{padding-left:7px;padding-right:7px}.wide{margin:1.4rem auto}.readout{font-size:19px}.bigwhy{font-size:17px}.sheet table{font-size:14px}.sheet td,.sheet th{padding:.45em}.entry summary{font-size:16px}.entry[open]{padding-left:9px}.entry p{font-size:16px}.note main>p:last-child{font:inherit}}
+@media(max-width:354px){.grid{display:block}.orange+.orange{border-left:0;border-top:1px solid #e8cdbb}.grid.dark{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{font-size:12pt;background:white}main{width:100%}header,.tools,button{display:none!important}.grid.dark{position:static}.grid{break-inside:avoid}.wide{border:0}.grid .orange{color:#222}.look:not([open]){display:none}#rivals .point{print-color-adjust:exact}a{text-decoration:none;color:inherit}}
+[data-case]{scroll-margin-top:65px}.partial .orange{background:#f0f3ef}.partial .role,.partial .orange:before{color:var(--muted)!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.note:not(.essay) h1{font-size:clamp(2rem,4vw,3rem)}
+</style><meta content="noindex, nofollow, noarchive" name="robots"/></head>
+<body class="note"><main><header><span><a href="../../../../index.html">Read the essay</a></span><span><a href="../../studies.html">Study records</a></span></header><h1>Changes in peanut leaves</h1>
+<p><a href="https://conjectures.claude.com/c/232">Anthropic’s conjecture 232</a> asks whether some genes in an adult peanut plant are active almost exclusively on the copy inherited from its father. The researchers started this part of their analysis with 181 pairs of genes carrying a chemical mark called methylation on about half the DNA molecules. They could distinguish the two parents’ contributions to leaf RNA for 98 of those pairs in a hybrid. At 64, the mother’s copy supplied less than 10% of the RNA. For 63 of those 64, the same species supplied at least 20% in a related plant with twice as many sets of chromosomes. In those plants, copies from that species can pass through either parent.</p>
+<p>We went back to <a href="https://www.ebi.ac.uk/ena/browser/view/SRP102938">the same 15 public samples</a>. Our question was how far the RNA measurements alone would get us. We could distinguish the two parents’ contributions for <strong>9,291 pairs</strong>. Only 57 showed the change Anthropic described. Yet <strong>eight of the ten pairs that stood out most on a varimax axis showed it</strong>. Ordinary PCA also picked eight. When we looked for the same change with the parents reversed, 36 pairs qualified and none made either top ten.</p>
+<p>For the pair that both methods ranked first, just 1 of 107 readings in the hybrid came from the mother’s species. In the first-generation plant with a doubled set of chromosomes, the count was 104 of 111. In a separate ninth-generation line it was 57 of 103. The two lines were established separately. We cannot follow one plant’s descendants through these three columns.</p>
+<div class="sheet"><table>
+<thead>
+<tr>
+<th>Pair in our table</th>
+<th style="text-align:right">Hybrid</th>
+<th style="text-align:right">First generation</th>
+<th style="text-align:right">Ninth generation</th>
+<th style="text-align:right">Varimax rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4864</td>
+<td style="text-align:right">1/107</td>
+<td style="text-align:right">104/111</td>
+<td style="text-align:right">57/103</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>4898</td>
+<td style="text-align:right">4/134</td>
+<td style="text-align:right">167/193</td>
+<td style="text-align:right">53/61</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>7192</td>
+<td style="text-align:right">33/35</td>
+<td style="text-align:right">106/126</td>
+<td style="text-align:right">0/46</td>
+<td style="text-align:right">10</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each fraction gives the number of readings assigned to the mother’s species out of all those assigned to either parent. For pair 7192 the striking difference is between the independently established lines. The mother’s species contributes most of the RNA in the first and none of the readings in the ninth. We would have put it 42nd if we had simply compared the hybrid with the average of the other two. That direct comparison found ten examples of Anthropic’s pattern in its first ten, so the rotation was quite unnecessary to see the main change.</p>
+<p>Anthropic examined whether the mark predicts which genes change in that direction. The published account also reports that a prediction about the excess of paternal expression fell short when the team ignored the mark. We lack the names of the 181 pairs. We can recognize the pattern without knowing the mark, but cannot tell whether we chose any of the same genes. Nor can this cross alone separate a difference between the two species from a difference between mothers and fathers. Both questions matter for the proposed explanation.</p>
+<p>The RNA comparison is supporting evidence. The six sites Anthropic says came from an earlier exploration were in a <a href="https://www.ebi.ac.uk/ena/browser/view/PRJNA1140667">different plant genus</a>, <em>Stylosanthes</em>. The report does not name those six sites or say the peanut cross prompted the conjecture. We knew the published account when we chose the measurements.</p>
+<h2>How we made the comparison</h2>
+<p>We used the first 1.5 million RNA readings from each sample, 22.5 million in all. We paired genes using public reference transcripts for <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000816755.2/"><em>Arachis ipaensis</em>, the mother</a>, and <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000817695.3/"><em>A. duranensis</em>, the father</a>. Each pair had to be the other’s closest match by the number of distinct positions where the species differed and the twelve letters on either side matched uniquely. We required at least three such positions, dropped ties and counted a reading only when it pointed to a single pair and parent. That assigned 8,366,455 readings across 21,497 pairs. The counts depend on the references and which parts of each sample we used.</p>
+<p>Three samples came from each parent, three from the hybrid and three from each of the lines with four sets of chromosomes. We required ten assigned readings in each of those five groups and at least 90% correct assignments for each parent grown alone. Raising the minimum to 20 reduced the number of eligible pairs to 6,837. We found 44 changes in the reported direction and 14 in reverse. At 30 the counts were 35 and 9 among 5,153 pairs. The apparent excess depends on the minimum count.</p>
+<p>Anthropic required 20 readings for the hybrid and for the first generation. When we used that minimum for those two groups and kept ten for the other three, 7,967 pairs qualified. We saw 48 changes in the reported direction and 18 in reverse. For the team’s separate question about genes where <em>both</em> species contributed at least a quarter of the RNA in the first generation, the counts were 40 and 17. With a minimum of ten throughout, they were 48 and 33. Anthropic used different reference alignments and much more of each sample.</p>
+<p>The 9,291 rows of our matrix correspond to pairs of genes. Its nine columns give the maternal share in the individual hybrid and four-set samples. We added one reading per parent to stabilize each fraction and subtracted each row’s mean. For each pair we used its largest absolute coordinate on three equal-length axes, before and after varimax rotation. We used the original pooled counts to check the published cutoffs and to compare the hybrid with the average of the other two lines directly. All counts use IDs starting at one. The index in the rankings starts at zero. Each method records the first and last rank occupied by a tie.</p>
+<p>Pair 4864 came first under both methods with two, three or five axes, at each minimum count and in either half of the readings. We also <a href="holdout.json">left out one sample per group</a> for each of the three groups we compared, refit the three axes and checked the omitted samples. Across 27 overlapping choices, the pair came first under PCA every time, and first 21 times and second six times under varimax. The median number of the ten leading varimax pairs that met both cutoffs in the omitted samples was seven, with a range of five to eight. We required at least three readings in both omitted samples to count a match. The checks reuse the same plants.</p>
+<p><a href="results.json">full results</a></p>
+
+</main></body></html>

@@ -1,0 +1,15 @@
+GeneID,Symbol,description,unlinked_lanternfish,unlinked_comparators,missing_barracudina,direct_from,direct_to,pca3_from,pca3_to,varimax3_from,varimax3_to,varimax3_lantern_from,varimax3_lantern_to
+393115,apex2,apurinic/apyrimidinic endodeoxyribonuclease 2,6,0,0,1,9,234,242,243,251,88,96
+393512,snx27b,sorting nexin 27b,6,0,0,1,9,234,242,243,251,88,96
+402827,hao1,hydroxyacid oxidase 1,6,0,0,1,9,234,242,243,251,88,96
+403026,vtnb,vitronectin b,6,0,0,1,9,234,242,243,251,88,96
+447838,coasy,Coenzyme A synthase,6,0,0,1,9,234,242,243,251,88,96
+494079,iqcb1,IQ motif containing B1,6,0,0,1,9,234,242,243,251,88,96
+554099,polr2j,RNA polymerase II subunit J,6,0,0,1,9,234,242,243,251,88,96
+556625,btf3,basic transcription factor 3,6,0,0,1,9,234,242,243,251,88,96
+570582,vcpip1,valosin containing protein (p97)/p47 complex interacting protein 1,6,0,0,1,9,234,242,243,251,88,96
+797792,pargl,"poly (ADP-ribose) glycohydrolase, like",6,7,0,237,286,81,81,78,78,2,2
+402917,lhb,luteinizing hormone subunit beta,6,8,1,302,350,157,157,134,134,37,37
+565257,lrriq1,leucine-rich repeats and IQ motif containing 1,6,12,0,576,617,82,82,75,75,1,1
+368688,si:ch73-314g15.3,si:ch73-314g15.3,0,20,0,15004,15029,1,2,1,2,8113,8114
+393312,slc25a27,solute carrier family 25 member 27,0,20,0,15004,15029,1,2,1,2,8113,8114

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Alternative leads in two studies</title><style>:root{--ink:#172e37;--paper:#fdfbf6;--teal:#086562;--rust:#993b19;--mute:#425c62;--rule:#c7d3ce;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:20px/1.53 Georgia,serif;text-rendering:optimizeLegibility}
+main{width:min(1140px,100% - 54px);margin:0 auto 5rem}
+main>p,main>h1,main>h2,main>h3,main>ul,main>ol,main>blockquote,main>details,.measure,header{width:min(100%,713px);margin-inline:auto}
+a{color:var(--teal);text-underline-offset:.14em;text-decoration-thickness:1px;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+header{margin-top:33px;padding:12px 0 0;border-top:3px solid var(--ink);display:flex;justify-content:space-between;font:600 14px/1.35 var(--sans);color:var(--mute);gap:10px;flex-wrap:wrap}
+h1,h2,h3{font-weight:500;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.35rem,5vw,3.8rem);margin-block:2.2rem 1.4rem}
+h2{font-size:clamp(1.7rem,3vw,2.1rem);margin-block:2.4rem .8rem}
+h3{font-size:1.52rem}main>p{margin-block:1em;text-wrap:pretty}
+.essay h1+p{font:italic 1.3em/1.35 Georgia,serif;color:#304e54;margin-bottom:1.25em}
+main>p:last-child{font:500 15px/1.75 var(--sans);border-top:1px solid var(--rule);padding-top:1.2rem;margin-top:3em}
+::selection{background:#ffdfc6}
+summary{cursor:pointer;color:var(--teal);font:650 15px/1.5 var(--sans);padding:.64rem 0}summary:hover{text-decoration:underline}
+select,button{color:var(--ink);font:540 16px/1.35 var(--sans);border:1px solid #728982;background:#fffefa;padding:.55rem .68rem;border-radius:4px;max-width:100%;min-width:0}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid #c7652b;outline-offset:3px} [hidden]{display:none!important}
+figure,.wide{margin:2.15rem auto;border-block:1.5px solid var(--ink);padding:17px 0 19px;font:16px/1.43 var(--sans)}
+.over{font:500 1.65rem/1.2 Georgia,serif;letter-spacing:-.022em;margin-bottom:16px}
+.spread{max-width:825px}.buttons{display:grid;grid-template-columns:1fr 1fr;gap:6px}.buttons button{font-size:14px;line-height:1.26;padding:9px 5px}
+.buttons i{display:block;font:italic 1.25rem/1.2 Georgia,serif;margin-top:4px}
+.keys{display:flex;align-items:center;gap:5px 25px;flex-wrap:wrap;margin:15px 0 4px;font-size:14px}
+.key:before{content:'';display:inline-block;width:10px;height:10px;background:var(--teal);border-radius:100%;margin-right:6px}.key.red:before{background:#b95228}.key b{font-variant-numeric:tabular-nums}
+#swarm svg{max-width:100%;display:block}.spread circle[data-id]{cursor:pointer}.spread circle[data-id]:hover{stroke:#142737;stroke-width:1.5}
+.pick{display:flex;gap:10px;align-items:center;font-size:14px;flex-wrap:wrap;padding:6px 0 0}
+.pick select{flex:1;min-width:175px}.pick output{font-variant-numeric:tabular-nums;font-weight:650;font-size:16px;min-width:155px;text-align:right}
+.fact{font:20px/1.38 Georgia,serif;margin:15px 0 10px}
+figcaption,.caption,small{font:14px/1.45 var(--sans);color:var(--mute)}
+.filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.filters button{margin-left:auto}
+#verdict{max-width:845px;font:20px/1.4 Georgia,serif;margin-bottom:16px}
+.cols{display:grid;grid-template-columns:16% 26% 27% 31%;border-top:1px solid #9db3b0}
+.cols>div{padding:13px 15px;min-width:0;overflow-wrap:anywhere}
+.cols>div:first-child{padding-left:6px;line-height:1.26}
+.cols>div:first-child a,.cols small{display:block;font-size:13px;margin:0 0 5px}
+.cols small{margin:6px 0 0}
+.cols>div:last-child b{display:block;color:var(--teal);font:650 14px/1.3 var(--sans);margin-bottom:5px}
+.cols>div:nth-child(2),.cols>div:nth-child(3){background:#fff0e2;color:#532810}
+.cols>div:nth-child(3){border-left:1px solid #ebcdb5}
+.heads{font:650 14px/1.22 var(--sans);background:#e8efeb}
+.heads>div:nth-child(2),.heads>div:nth-child(3){background:#f9d9c0;color:#772e0a}
+article details{padding:0 12px;border-top:1px solid var(--rule)}article details[open]{background:#edf4ee;padding-bottom:8px}
+article details p{max-width:875px;margin:8px 0}article details summary{font-size:14px}
+.mini{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px}.mini b{display:block;font:25px/1.3 Georgia,serif}
+.wide .caption{margin-bottom:0;max-width:875px}
+.bars{display:grid;grid-template-columns:30% 35% 35%;font-size:15px;align-items:center;border-top:1px solid var(--rule)}
+.bars span{height:42px;display:flex;align-items:center;position:relative;font-variant-numeric:tabular-nums}
+.bars span:first-child{overflow-wrap:anywhere}.bars span+span{border-left:1px solid var(--rule);padding-left:8px}
+.bars em{position:absolute;background:#b9e0d9;height:72%;inset:14% auto 0 0}.bars span:last-child em{background:#f5c7a6}.bars b{position:relative;color:#12272e}
+.colhead{font-size:14px;color:var(--mute);font-weight:bold;border:0}
+.shark figcaption{margin-top:14px}.shark .over{margin-bottom:3px}
+.sheet{max-width:885px;overflow:auto;margin:1.5em auto}table{width:100%;border-collapse:collapse;font:15px/1.4 var(--sans);font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.6em;border-bottom:1px solid var(--rule)}th{background:#e8efeb}
+details.scroll{max-height:520px;overflow:auto;font:15px var(--sans)}details.scroll summary{position:sticky;top:0;background:var(--paper)}
+code{font-size:.82em;overflow-wrap:anywhere}
+@media(max-width:920px){.cols>div{padding:12px 9px}.cols{font-size:15px;grid-template-columns:17% 26% 27% 30%}}
+@media(max-width:760px){.filters button{margin:0}.heads{display:none}.cols{display:block;border-top:2px solid #95afa6;font-size:16px}
+.cols>div{padding:12px}.cols>div:first-child{padding:14px 0 10px;font-size:18px}.cols>div:first-child a{display:inline;padding-right:10px;font-size:15px}
+.cols small{margin-top:3px}.cols>div:nth-child(3){border:0;border-top:1px solid #ebcdb5}
+[data-title]:before{display:block;content:attr(data-title);font:650 14px/1.25 var(--sans);margin-bottom:5px;color:var(--rust)}
+.pick label{flex:1 0 100%;font-weight:600}.pick output{min-width:0}.pick select{min-width:0}.filters label{flex-basis:100%}.filters select{width:100%}
+}
+@media(max-width:600px){main{width:calc(100% - 34px)}header{margin-top:20px;font-size:13px}body{font-size:18px;line-height:1.49}.essay h1+p{font-size:1.2em}
+h1{margin-top:1.6rem}figure,.wide{margin:1.65rem auto}.buttons button{font-size:13px}.buttons i{font-size:16px}.over{font-size:1.44rem}.keys{font-size:13px}.pick output{font-size:14px}.fact,#verdict{font-size:18px}
+.bars{font-size:13px;grid-template-columns:35% 32.5% 32.5%}.bars span:first-child{font-size:12px}
+td,th{font-size:13px;padding:5px} }
+@media print{body{background:white;color:#111;font-size:12pt}header{margin-top:0}main{width:100%;margin:0}.filters,.pick,article details{display:none}.wide,figure{print-color-adjust:exact}article,figure{break-inside:avoid}.cols{font-size:11pt}#mammals .buttons button[aria-pressed=false]{display:none}.buttons{display:block}.buttons button{background:white!important;color:#111!important;border:0}a{color:inherit}.wide article[hidden]{display:block!important}#verdict{display:none}}
+.match,.axiscap{font:14px/1.45 var(--sans);color:var(--mute)}
+.match{display:flex;align-items:center;gap:6px;cursor:pointer;margin-top:12px}
+.match input{width:17px;height:17px;margin:0;accent-color:var(--teal);flex-shrink:0}
+.axiscap{text-align:center;margin:0 auto 12px;font-size:13px}
+.shark .bars:nth-last-child(2){border-top:2px solid #536e6c;font-weight:650}
+@media(max-width:600px){.match{font-size:13px}.axiscap{font-size:12px}}
+@media print{.match{display:none}}
+.rankpanel .choose{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-bottom:16px}
+.rankpanel label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px}
+.rankpanel td small{display:block;max-width:290px;margin-top:3px}
+.rankpanel td b{font:500 1.65rem/1.26 Georgia,serif;color:var(--teal);display:block}
+.rankpanel th:first-child{width:53%}
+.rankpanel :is(td,th):nth-child(n+2){text-align:center}
+.rankpanel figcaption{margin-top:12px}
+@media(max-width:500px){.rankpanel table,.rankpanel td small{font-size:13px}.rankpanel th:first-child{width:46%}.rankpanel :is(td,th){padding:8px 3px}.rankpanel td b{font-size:1.35rem}.rankpanel select{padding:7px}.rankpanel td:first-child a{font-size:14px}}
+</style><meta content="noindex, nofollow, noarchive" name="robots"/></head>
+<body class="note"><main><header><a href="index.html">Read the essay</a><a href="methods.html">Data and methods</a></header><h1>Alternative leads in two studies</h1>
+<h2 id="fish">Fish with missing gene matches</h2>
+<p>We used a public database that tries to match genes across species. A gap can mean a gene is absent. It can also mean there are several copies and the database can’t tell which one to match. We knew six of the lanternfishes in <a href="https://conjectures.claude.com/c/289">Anthropic’s study</a>. We added 37 other fish, counted the matches and chose three patterns to show you after seeing the results.</p>
+<figure aria-labelledby="fish289-title" id="fish289">
+<style>#fish289 {
+  --ink: #172f39;
+  --sea: #08675f;
+  --rust: #9d4214;
+  --muted: #435b60;
+  --rule: #c8d3ce;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  display: block;
+  width: 100%;
+  max-width: 940px;
+  min-width: 0;
+  padding: clamp(18px, 3vw, 29px) 0 20px;
+  margin: 2rem auto;
+  border-block: 1px solid var(--ink);
+  font: normal 17px/1.49 var(--serif);
+  color: var(--ink);
+  text-align: left;
+  box-sizing: border-box;
+  container: fish289 / inline-size;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+#fish289 * { box-sizing: border-box }
+#fish289 h3, #fish289 p, #fish289 summary, #fish289 details, #fish289 table, #fish289 label {
+  margin: 0; padding: 0; color: inherit; max-width: none; background: none;
+  border: 0; box-shadow: none; letter-spacing: normal; text-transform: none;
+}
+#fish289 h3 {
+  font: normal clamp(23px, 3.3vw, 32px)/1.16 var(--serif);
+  letter-spacing: -.025em; text-wrap: balance; margin-bottom: .45em;
+}
+#fish289 p { font: inherit; max-width: 76ch; text-wrap: pretty }
+#fish289 .f-key, #fish289 .f-choice, #fish289 .f-foot, #fish289 .f-tally,
+#fish289 .f-method, #fish289 details, #fish289 table, #fish289 .f-titles {
+  font: 14px/1.45 var(--sans);
+}
+#fish289 .f-key, #fish289 .f-foot, #fish289 .f-key span {
+  display: flex; align-items: center; flex-wrap: wrap;
+}
+#fish289 .f-key { gap: 6px 26px; margin: 16px 0 20px; font-weight: 500 }
+#fish289[data-phase="blind"] .f-tally { color: var(--muted); font-weight: 400 }
+#fish289 .f-key span { gap: .55em }
+#fish289 .f-dot {
+  display: inline-block; flex: none; width: 11px; height: 11px;
+  border: 1.7px solid var(--rust); border-radius: 100%;
+  background: transparent; vertical-align: middle;
+}
+#fish289 .f-dot.f-match { background: var(--sea); border-color: var(--sea) }
+#fish289 .f-choice, #fish289 .f-titles {
+  display: grid; align-items: center;
+  grid-template-columns: 61px minmax(0,6fr) minmax(0,37fr);
+  column-gap: 22px; padding-inline: 8px;
+}
+#fish289 .f-titles {
+  padding-bottom: 5px; font-size: 13px; font-weight: 600; color: var(--muted);
+}
+#fish289 .f-titles span { white-space: nowrap }
+#fish289 .f-choice {
+  position: relative; border-top: 1px solid var(--rule);
+  padding-block: 14px 10px; cursor: default;
+}
+#fish289 .f-grid { border-bottom: 1px solid var(--rule) }
+#fish289 .f-id { display: flex; justify-content: center; gap: 10px; align-items: center; font: 25px/1 var(--serif) }
+#fish289 .f-id input {
+  margin: 0; height: 18px; width: 18px; accent-color: var(--sea); cursor: pointer;
+}
+#fish289 .f-set { display: grid; gap: 6px; justify-items: start; min-width: 0 }
+#fish289 .f-strip { display: block; width: 100%; max-width: none; height: auto; margin: 0; overflow: visible }
+#fish289 .f-strip circle { fill: none; stroke: var(--rust); stroke-width: 1.9 }
+#fish289 .f-strip circle[data-match="1"] { fill: var(--sea); stroke: var(--sea) }
+#fish289 .f-count { padding-left: 2px; font-size: 13px; line-height: 1.3; color: var(--muted) }
+#fish289 .f-count b { font-size: 15px; font-weight: 650; color: var(--ink) }
+#fish289 .f-count .f-which, #fish289 .f-count .f-short { display: none }
+#fish289 .f-choice:has(:checked) {
+  background: #e6f1ec; box-shadow: inset 3px 0 var(--sea);
+}
+#fish289[data-phase="blind"] .f-choice { cursor: pointer }
+#fish289 .f-choice:has(input:focus-visible), #fish289 button:focus-visible,
+#fish289 summary:focus-visible, #fish289 .f-scroll:focus-visible { outline: 2px solid var(--sea); outline-offset: 3px }
+#fish289 .f-foot { gap: 10px 18px; padding: 18px 0 1px; color: var(--muted) }
+#fish289 .f-foot button {
+  appearance: none; border: 1px solid var(--sea); background: var(--sea);
+  border-radius: 5px; box-shadow: none; font: 600 15px/1.3 var(--sans);
+  letter-spacing: normal; color: white; padding: 11px 18px;
+  min-height: 44px; margin: 0; cursor: pointer; text-transform: none;
+}
+#fish289[data-phase="shown"] .f-foot button {
+  background: transparent; color: var(--sea); font-weight: 500;
+  border: none; padding: 0 3px; text-decoration: underline; text-underline-offset: 4px;
+}
+#fish289[data-phase="shown"] .f-foot { padding: 6px 0; justify-content: space-between; flex-direction: row-reverse }
+#fish289 .f-tally { color: var(--sea); font-weight: 650 }
+#fish289 .f-foot, #fish289 .f-id input, #fish289[data-phase="blind"] .f-results { display: none }
+#fish289[data-phase] .f-foot { display: flex }
+#fish289[data-phase="blind"] .f-id input { display: inline-block }
+#fish289 .f-results { padding-top: 18px }
+#fish289[data-phase="shown"] .f-results { padding-top: 0 }
+#fish289 .f-questions { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px }
+#fish289 .f-questions p { font-size: 16.5px; line-height: 1.43 }
+#fish289 .f-questions b { font: 650 14px/1.4 var(--sans); display: block; margin-bottom: 5px }
+#fish289 .f-questions b span { color: var(--sea); padding-right: .4em }
+#fish289 .f-questions i { overflow-wrap: anywhere }
+#fish289 table { border-collapse: collapse; display: table; width: 100%; line-height: 1.35; table-layout: fixed }
+#fish289 table thead { display: table-header-group }
+#fish289 table tbody { display: table-row-group }
+#fish289 table tr { display: table-row; background: none; border: 0 }
+#fish289 table th, #fish289 table td {
+  display: table-cell; background: none; padding: .56em .36em; font: inherit;
+  color: var(--ink); text-align: center; vertical-align: middle;
+  border: none; border-bottom: 1px solid var(--rule); white-space: normal;
+  text-transform: none; letter-spacing: 0;
+}
+#fish289 table th::before, #fish289 table td::before, #fish289 summary::after { content: none }
+#fish289 table th:first-child { padding-left: 0; width: 38%; text-align: left }
+#fish289 table thead th { font-weight: 650; border-color: var(--muted) }
+#fish289 table td strong { color: var(--sea); font-weight: 700 }
+#fish289 .f-ranks { margin: 17px 0 10px }
+#fish289 .f-ranks .f-check th, #fish289 .f-ranks .f-check td { border-top: 1px solid var(--muted) }
+#fish289 .f-check .f-dot { margin: 0 3px 2px 0; width: 10px; height: 10px }
+#fish289 .f-method { max-width: none; color: var(--muted); line-height: 1.5 }
+#fish289 .f-compare { margin: 15px 0 5px }
+#fish289 details { margin-top: 10px }
+#fish289 details summary {
+  display: list-item; width: fit-content; color: var(--sea); cursor: pointer;
+  font: 600 14px/1.45 var(--sans); padding: 10px 0;
+}
+#fish289 .f-scroll { max-height: 320px; overflow-y: auto; margin-top: 10px; overscroll-behavior: contain }
+#fish289 .f-records thead th { position: sticky; top: 0; background: #fcfbf7 }
+#fish289 .f-records th:first-child { width: 49%; overflow-wrap: anywhere }
+#fish289 .f-records .f-group { background: #e6f1ec; font-weight: 650; padding-left: .35em }
+#fish289 .f-note { color: var(--muted); margin-top: 12px }
+@media (hover: hover) {
+  #fish289[data-phase="blind"] .f-choice:hover { background-color: #edf4ef }
+  #fish289[data-phase="blind"] button:hover { background: #054b46 }
+}
+@container fish289 (max-width: 780px) {
+  #fish289 .f-choice, #fish289 .f-titles { grid-template-columns: 55px minmax(0,6fr) minmax(0,37fr); column-gap: 16px }
+  #fish289 .f-titles { font-size: 12px }
+  #fish289 .f-questions { gap: 15px }
+}
+@container fish289 (max-width: 680px) {
+  #fish289 .f-titles { display: none }
+  #fish289 .f-choice {
+    grid-template-columns: minmax(0,6fr) minmax(0,37fr); padding: 12px 4px 13px;
+    column-gap: 12px; row-gap: 10px;
+  }
+  #fish289 .f-id { grid-row: 1; grid-column: 1; font-size: 21px; gap: 7px; justify-content: start; padding-left: 4px }
+  #fish289 .f-id input { width: 16px; height: 16px }
+  #fish289 .f-set { display: contents }
+  #fish289 .f-strip { grid-row: 2 }
+  #fish289 .f-set:nth-child(2) .f-strip { grid-column: 1 }
+  #fish289 .f-count {
+    grid-column: 2; grid-row: 1; justify-self: start; padding: 0; font-size: clamp(12px,3.55cqw,14px);
+  }
+  #fish289 .f-count b { font-size: inherit; font-weight: 700 }
+  #fish289 .f-count .f-which { display: inline }
+  #fish289 .f-set:last-child .f-count { justify-self: end; padding-right: 2px }
+  #fish289 .f-strip circle { stroke-width: 2.45 }
+  #fish289 .f-questions { grid-template-columns: 1fr; gap: 15px }
+  #fish289 .f-questions p { font-size: 17px }
+  #fish289 .f-questions b { margin-bottom: 2px }
+  #fish289 .f-key { margin: 13px 0 15px; gap: 6px 18px; font-size: 13px }
+  #fish289 .f-foot { gap: 8px 14px }
+}
+@container fish289 (max-width: 505px) {
+  #fish289 .f-ranks th:first-child { width: 34% }
+  #fish289 table { font-size: 13px }
+  #fish289 .f-ranks td, #fish289 .f-ranks th { padding-inline: 2px }
+  #fish289 .f-method { font-size: 14px }
+  #fish289 .f-check .f-dot { width: 9px; height: 9px; margin-right: 1px }
+  #fish289 .f-strip circle { stroke-width: 2.8 }
+  #fish289 .f-foot { justify-content: center; flex-direction: column }
+  #fish289 .f-foot button { width: 100% }
+  #fish289[data-phase="shown"] .f-foot button { width: auto }
+  #fish289 .f-results .f-records th:first-child { width: 43% }
+}
+@container fish289 (max-width: 317px) {
+  #fish289 .f-id { gap: 5px; padding-left: 1px }
+  #fish289 .f-count, #fish289 table { font-size: 12px }
+  #fish289 .f-check .f-dot { display: none }
+  #fish289 .f-choice { column-gap: 10px }
+  #fish289 .f-count .f-long { display: none }
+  #fish289 .f-count .f-short { display: inline }
+  #fish289 .f-key { font-size: 12px; column-gap: 12px }
+  #fish289 .f-foot button { font-size: 14px; padding-inline: 8px }
+}
+@media print {
+  #fish289[data-phase="blind"] .f-results { display: block }
+  #fish289[data-phase] .f-foot, #fish289[data-phase] .f-id input, #fish289 details { display: none }
+  #fish289 .f-grid, #fish289 .f-results table, #fish289 .f-questions p { break-inside: avoid }
+  #fish289 .f-strip, #fish289 .f-dot { print-color-adjust: exact; -webkit-print-color-adjust: exact }
+}
+</style>
+<h3 id="fish289-title">Choose a group of genes</h3>
+<p>Each row shows the same 43 species, with the six lanternfishes first. A solid dot marks a recorded link to a zebrafish gene. A ring means we found no link, though the fish might still have the gene.</p>
+<div class="f-key"><span><span aria-hidden="true" class="f-dot f-match"></span>Recorded link</span><span><span aria-hidden="true" class="f-dot"></span>No recorded link</span></div>
+<div aria-labelledby="fish289-title" class="f-grid" role="group">
+<div class="f-titles"><span></span><span>Lanternfishes</span><span>Other fish</span></div>
+<label class="f-choice" data-letter="A">
+<span class="f-id"><input aria-label="Pattern A. Links in 0 of 6 lanternfishes and 37 of 37 other fish." autocomplete="off" name="fish289-choice" type="radio" value="A"/><span>A</span></span><span class="f-set">
+<svg aria-hidden="true" class="f-strip" focusable="false" viewbox="0 0 120 20"><circle cx="10" cy="10" data-match="0" r="6.3"><title>Electrona antarctica (no link)</title></circle><circle cx="30" cy="10" data-match="0" r="6.3"><title>Gymnoscopelus braueri (no link)</title></circle><circle cx="50" cy="10" data-match="0" r="6.3"><title>Gymnoscopelus microlampas (no link)</title></circle><circle cx="70" cy="10" data-match="0" r="6.3"><title>Nannobrachium achirus (no link)</title></circle><circle cx="90" cy="10" data-match="0" r="6.3"><title>Protomyctophum bolini (no link)</title></circle><circle cx="110" cy="10" data-match="0" r="6.3"><title>Protomyctophum parallelum (no link)</title></circle></svg>
+<span class="f-count"><b>0</b><span class="f-long"> of </span><span class="f-short">/</span>6<span class="f-which"> lanternfishes</span></span></span><span class="f-set">
+<svg aria-hidden="true" class="f-strip" focusable="false" viewbox="0 0 740 20"><circle cx="10" cy="10" data-match="1" r="6.3"><title>Abramis brama (link)</title></circle><circle cx="30" cy="10" data-match="1" r="6.3"><title>Ammodytes marinus (link)</title></circle><circle cx="50" cy="10" data-match="1" r="6.3"><title>Argentina silus (link)</title></circle><circle cx="70" cy="10" data-match="1" r="6.3"><title>Aulonocara stuartgranti (link)</title></circle><circle cx="90" cy="10" data-match="1" r="6.3"><title>Barbatula barbatula (link)</title></circle><circle cx="110" cy="10" data-match="1" r="6.3"><title>Barbus barbus (link)</title></circle><circle cx="130" cy="10" data-match="1" r="6.3"><title>Blennius ocellaris (link)</title></circle><circle cx="150" cy="10" data-match="1" r="6.3"><title>Borostomias antarcticus (link)</title></circle><circle cx="170" cy="10" data-match="1" r="6.3"><title>Chelon labrosus (link)</title></circle><circle cx="190" cy="10" data-match="1" r="6.3"><title>Coregonus lavaretus (link)</title></circle><circle cx="210" cy="10" data-match="1" r="6.3"><title>Echiichthys vipera (link)</title></circle><circle cx="230" cy="10" data-match="1" r="6.3"><title>Eutrigla gurnardus (link)</title></circle><circle cx="250" cy="10" data-match="1" r="6.3"><title>Gobio gobio (link)</title></circle><circle cx="270" cy="10" data-match="1" r="6.3"><title>Gobius niger (link)</title></circle><circle cx="290" cy="10" data-match="1" r="6.3"><title>Leuciscus leuciscus (link)</title></circle><circle cx="310" cy="10" data-match="1" r="6.3"><title>Lipophrys pholis (link)</title></circle><circle cx="330" cy="10" data-match="1" r="6.3"><title>Melanostigma gelatinosum (link)</title></circle><circle cx="350" cy="10" data-match="1" r="6.3"><title>Microchirus variegatus (link)</title></circle><circle cx="370" cy="10" data-match="1" r="6.3"><title>Micromesistius poutassou (link)</title></circle><circle cx="390" cy="10" data-match="1" r="6.3"><title>Nansenia antarctica (link)</title></circle><circle cx="410" cy="10" data-match="1" r="6.3"><title>Notothenia rossii (link)</title></circle><circle cx="430" cy="10" data-match="1" r="6.3"><title>Pagrus pagrus (link)</title></circle><circle cx="450" cy="10" data-match="1" r="6.3"><title>Pholis gunnellus (link)</title></circle><circle cx="470" cy="10" data-match="1" r="6.3"><title>Phoxinus phoxinus (link)</title></circle><circle cx="490" cy="10" data-match="1" r="6.3"><title>Pollachius pollachius (link)</title></circle><circle cx="510" cy="10" data-match="1" r="6.3"><title>Poromitra crassiceps (link)</title></circle><circle cx="530" cy="10" data-match="1" r="6.3"><title>Rhamphochromis sp. 'chilingali' (link)</title></circle><circle cx="550" cy="10" data-match="1" r="6.3"><title>Rutilus rutilus (link)</title></circle><circle cx="570" cy="10" data-match="1" r="6.3"><title>Scardinius erythrophthalmus (link)</title></circle><circle cx="590" cy="10" data-match="1" r="6.3"><title>Silurus aristotelis (link)</title></circle><circle cx="610" cy="10" data-match="1" r="6.3"><title>Sprattus sprattus (link)</title></circle><circle cx="630" cy="10" data-match="1" r="6.3"><title>Squalius cephalus (link)</title></circle><circle cx="650" cy="10" data-match="1" r="6.3"><title>Symphodus melops (link)</title></circle><circle cx="670" cy="10" data-match="1" r="6.3"><title>Taurulus bubalis (link)</title></circle><circle cx="690" cy="10" data-match="1" r="6.3"><title>Telmatherina bonti (link)</title></circle><circle cx="710" cy="10" data-match="1" r="6.3"><title>Trachurus trachurus (link)</title></circle><circle cx="730" cy="10" data-match="1" r="6.3"><title>Zeus faber (link)</title></circle></svg>
+<span class="f-count"><b>37</b><span class="f-long"> of </span><span class="f-short">/</span>37<span class="f-which"> other fish</span></span></span></label><label class="f-choice" data-letter="B">
+<span class="f-id"><input aria-label="Pattern B. Links in 0 of 6 lanternfishes and 29 of 37 other fish." autocomplete="off" name="fish289-choice" type="radio" value="B"/><span>B</span></span><span class="f-set">
+<svg aria-hidden="true" class="f-strip" focusable="false" viewbox="0 0 120 20"><circle cx="10" cy="10" data-match="0" r="6.3"><title>Electrona antarctica (no link)</title></circle><circle cx="30" cy="10" data-match="0" r="6.3"><title>Gymnoscopelus braueri (no link)</title></circle><circle cx="50" cy="10" data-match="0" r="6.3"><title>Gymnoscopelus microlampas (no link)</title></circle><circle cx="70" cy="10" data-match="0" r="6.3"><title>Nannobrachium achirus (no link)</title></circle><circle cx="90" cy="10" data-match="0" r="6.3"><title>Protomyctophum bolini (no link)</title></circle><circle cx="110" cy="10" data-match="0" r="6.3"><title>Protomyctophum parallelum (no link)</title></circle></svg>
+<span class="f-count"><b>0</b><span class="f-long"> of </span><span class="f-short">/</span>6<span class="f-which"> lanternfishes</span></span></span><span class="f-set">
+<svg aria-hidden="true" class="f-strip" focusable="false" viewbox="0 0 740 20"><circle cx="10" cy="10" data-match="1" r="6.3"><title>Abramis brama (link)</title></circle><circle cx="30" cy="10" data-match="0" r="6.3"><title>Ammodytes marinus (no link)</title></circle><circle cx="50" cy="10" data-match="1" r="6.3"><title>Argentina silus (link)</title></circle><circle cx="70" cy="10" data-match="1" r="6.3"><title>Aulonocara stuartgranti (link)</title></circle><circle cx="90" cy="10" data-match="1" r="6.3"><title>Barbatula barbatula (link)</title></circle><circle cx="110" cy="10" data-match="1" r="6.3"><title>Barbus barbus (link)</title></circle><circle cx="130" cy="10" data-match="1" r="6.3"><title>Blennius ocellaris (link)</title></circle><circle cx="150" cy="10" data-match="1" r="6.3"><title>Borostomias antarcticus (link)</title></circle><circle cx="170" cy="10" data-match="1" r="6.3"><title>Chelon labrosus (link)</title></circle><circle cx="190" cy="10" data-match="1" r="6.3"><title>Coregonus lavaretus (link)</title></circle><circle cx="210" cy="10" data-match="1" r="6.3"><title>Echiichthys vipera (link)</title></circle><circle cx="230" cy="10" data-match="1" r="6.3"><title>Eutrigla gurnardus (link)</title></circle><circle cx="250" cy="10" data-match="0" r="6.3"><title>Gobio gobio (no link)</title></circle><circle cx="270" cy="10" data-match="1" r="6.3"><title>Gobius niger (link)</title></circle><circle cx="290" cy="10" data-match="1" r="6.3"><title>Leuciscus leuciscus (link)</title></circle><circle cx="310" cy="10" data-match="0" r="6.3"><title>Lipophrys pholis (no link)</title></circle><circle cx="330" cy="10" data-match="1" r="6.3"><title>Melanostigma gelatinosum (link)</title></circle><circle cx="350" cy="10" data-match="1" r="6.3"><title>Microchirus variegatus (link)</title></circle><circle cx="370" cy="10" data-match="0" r="6.3"><title>Micromesistius poutassou (no link)</title></circle><circle cx="390" cy="10" data-match="1" r="6.3"><title>Nansenia antarctica (link)</title></circle><circle cx="410" cy="10" data-match="1" r="6.3"><title>Notothenia rossii (link)</title></circle><circle cx="430" cy="10" data-match="1" r="6.3"><title>Pagrus pagrus (link)</title></circle><circle cx="450" cy="10" data-match="1" r="6.3"><title>Pholis gunnellus (link)</title></circle><circle cx="470" cy="10" data-match="1" r="6.3"><title>Phoxinus phoxinus (link)</title></circle><circle cx="490" cy="10" data-match="0" r="6.3"><title>Pollachius pollachius (no link)</title></circle><circle cx="510" cy="10" data-match="0" r="6.3"><title>Poromitra crassiceps (no link)</title></circle><circle cx="530" cy="10" data-match="1" r="6.3"><title>Rhamphochromis sp. 'chilingali' (link)</title></circle><circle cx="550" cy="10" data-match="1" r="6.3"><title>Rutilus rutilus (link)</title></circle><circle cx="570" cy="10" data-match="1" r="6.3"><title>Scardinius erythrophthalmus (link)</title></circle><circle cx="590" cy="10" data-match="1" r="6.3"><title>Silurus aristotelis (link)</title></circle><circle cx="610" cy="10" data-match="1" r="6.3"><title>Sprattus sprattus (link)</title></circle><circle cx="630" cy="10" data-match="1" r="6.3"><title>Squalius cephalus (link)</title></circle><circle cx="650" cy="10" data-match="1" r="6.3"><title>Symphodus melops (link)</title></circle><circle cx="670" cy="10" data-match="1" r="6.3"><title>Taurulus bubalis (link)</title></circle><circle cx="690" cy="10" data-match="1" r="6.3"><title>Telmatherina bonti (link)</title></circle><circle cx="710" cy="10" data-match="0" r="6.3"><title>Trachurus trachurus (no link)</title></circle><circle cx="730" cy="10" data-match="0" r="6.3"><title>Zeus faber (no link)</title></circle></svg>
+<span class="f-count"><b>29</b><span class="f-long"> of </span><span class="f-short">/</span>37<span class="f-which"> other fish</span></span></span></label><label class="f-choice" data-letter="C">
+<span class="f-id"><input aria-label="Pattern C. Links in 6 of 6 lanternfishes and 17 of 37 other fish." autocomplete="off" name="fish289-choice" type="radio" value="C"/><span>C</span></span><span class="f-set">
+<svg aria-hidden="true" class="f-strip" focusable="false" viewbox="0 0 120 20"><circle cx="10" cy="10" data-match="1" r="6.3"><title>Electrona antarctica (link)</title></circle><circle cx="30" cy="10" data-match="1" r="6.3"><title>Gymnoscopelus braueri (link)</title></circle><circle cx="50" cy="10" data-match="1" r="6.3"><title>Gymnoscopelus microlampas (link)</title></circle><circle cx="70" cy="10" data-match="1" r="6.3"><title>Nannobrachium achirus (link)</title></circle><circle cx="90" cy="10" data-match="1" r="6.3"><title>Protomyctophum bolini (link)</title></circle><circle cx="110" cy="10" data-match="1" r="6.3"><title>Protomyctophum parallelum (link)</title></circle></svg>
+<span class="f-count"><b>6</b><span class="f-long"> of </span><span class="f-short">/</span>6<span class="f-which"> lanternfishes</span></span></span><span class="f-set">
+<svg aria-hidden="true" class="f-strip" focusable="false" viewbox="0 0 740 20"><circle cx="10" cy="10" data-match="1" r="6.3"><title>Abramis brama (link)</title></circle><circle cx="30" cy="10" data-match="0" r="6.3"><title>Ammodytes marinus (no link)</title></circle><circle cx="50" cy="10" data-match="1" r="6.3"><title>Argentina silus (link)</title></circle><circle cx="70" cy="10" data-match="0" r="6.3"><title>Aulonocara stuartgranti (no link)</title></circle><circle cx="90" cy="10" data-match="1" r="6.3"><title>Barbatula barbatula (link)</title></circle><circle cx="110" cy="10" data-match="1" r="6.3"><title>Barbus barbus (link)</title></circle><circle cx="130" cy="10" data-match="0" r="6.3"><title>Blennius ocellaris (no link)</title></circle><circle cx="150" cy="10" data-match="1" r="6.3"><title>Borostomias antarcticus (link)</title></circle><circle cx="170" cy="10" data-match="0" r="6.3"><title>Chelon labrosus (no link)</title></circle><circle cx="190" cy="10" data-match="1" r="6.3"><title>Coregonus lavaretus (link)</title></circle><circle cx="210" cy="10" data-match="0" r="6.3"><title>Echiichthys vipera (no link)</title></circle><circle cx="230" cy="10" data-match="0" r="6.3"><title>Eutrigla gurnardus (no link)</title></circle><circle cx="250" cy="10" data-match="1" r="6.3"><title>Gobio gobio (link)</title></circle><circle cx="270" cy="10" data-match="0" r="6.3"><title>Gobius niger (no link)</title></circle><circle cx="290" cy="10" data-match="1" r="6.3"><title>Leuciscus leuciscus (link)</title></circle><circle cx="310" cy="10" data-match="0" r="6.3"><title>Lipophrys pholis (no link)</title></circle><circle cx="330" cy="10" data-match="0" r="6.3"><title>Melanostigma gelatinosum (no link)</title></circle><circle cx="350" cy="10" data-match="0" r="6.3"><title>Microchirus variegatus (no link)</title></circle><circle cx="370" cy="10" data-match="0" r="6.3"><title>Micromesistius poutassou (no link)</title></circle><circle cx="390" cy="10" data-match="1" r="6.3"><title>Nansenia antarctica (link)</title></circle><circle cx="410" cy="10" data-match="0" r="6.3"><title>Notothenia rossii (no link)</title></circle><circle cx="430" cy="10" data-match="0" r="6.3"><title>Pagrus pagrus (no link)</title></circle><circle cx="450" cy="10" data-match="0" r="6.3"><title>Pholis gunnellus (no link)</title></circle><circle cx="470" cy="10" data-match="1" r="6.3"><title>Phoxinus phoxinus (link)</title></circle><circle cx="490" cy="10" data-match="0" r="6.3"><title>Pollachius pollachius (no link)</title></circle><circle cx="510" cy="10" data-match="1" r="6.3"><title>Poromitra crassiceps (link)</title></circle><circle cx="530" cy="10" data-match="0" r="6.3"><title>Rhamphochromis sp. 'chilingali' (no link)</title></circle><circle cx="550" cy="10" data-match="1" r="6.3"><title>Rutilus rutilus (link)</title></circle><circle cx="570" cy="10" data-match="1" r="6.3"><title>Scardinius erythrophthalmus (link)</title></circle><circle cx="590" cy="10" data-match="1" r="6.3"><title>Silurus aristotelis (link)</title></circle><circle cx="610" cy="10" data-match="1" r="6.3"><title>Sprattus sprattus (link)</title></circle><circle cx="630" cy="10" data-match="1" r="6.3"><title>Squalius cephalus (link)</title></circle><circle cx="650" cy="10" data-match="0" r="6.3"><title>Symphodus melops (no link)</title></circle><circle cx="670" cy="10" data-match="0" r="6.3"><title>Taurulus bubalis (no link)</title></circle><circle cx="690" cy="10" data-match="0" r="6.3"><title>Telmatherina bonti (no link)</title></circle><circle cx="710" cy="10" data-match="0" r="6.3"><title>Trachurus trachurus (no link)</title></circle><circle cx="730" cy="10" data-match="1" r="6.3"><title>Zeus faber (link)</title></circle></svg>
+<span class="f-count"><b>17</b><span class="f-long"> of </span><span class="f-short">/</span>37<span class="f-which"> other fish</span></span></span></label>
+</div>
+<div class="f-foot"><button aria-controls="fish289-results" aria-expanded="false" type="button">Show the genes and ranks</button>
+<span aria-live="polite" class="f-tally" role="status">You can skip the choice.</span></div>
+<div class="f-results" id="fish289-results">
+<div class="f-questions">
+<p><b><span>A</span> Nine genes</b>All 37 other fish have a link for each gene, including <i>apex2</i>. Only the lanternfishes lack matches.</p>
+<p><b><span>B</span> The published conjecture</b>Fish use <i>lhb</i> to make luteinizing hormone, the usual trigger for ovulation. Its apparent absence in lanternfishes leaves the trigger for egg release unexplained.</p>
+<p><b><span>C</span> Two genes</b>For <i>slc25a27</i> and one other gene, the same 20 species lack a link. Eighteen of them belong to one branch of the fish family tree.</p>
+</div>
+<table aria-label="Ranks from the 43 species and links in the fish left out of the rankings" class="f-ranks">
+<thead><tr><th scope="col">Rank among 15,052 genes</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead>
+<tbody><tr><th scope="row">Lanternfish gap</th><td><strong>1–<wbr/>9</strong></td><td>302–<wbr/>350</td><td>15,004–<wbr/>15,029</td></tr><tr><th scope="row">PCA</th><td>234–<wbr/>242</td><td>157</td><td><strong>1–<wbr/>2</strong></td></tr><tr><th scope="row">PCA with varimax</th><td>243–<wbr/>251</td><td>134</td><td><strong>1–<wbr/>2</strong></td></tr></tbody>
+<tbody><tr class="f-check"><th scope="row">Barracudina</th><td><span aria-hidden="true" class="f-dot f-match"></span> Link</td><td><span aria-hidden="true" class="f-dot"></span> None</td><td><span aria-hidden="true" class="f-dot f-match"></span> Link</td></tr></tbody>
+</table>
+<p class="f-method">The gap measures how much more often a link is missing in lanternfishes than in other fish. Both PCA rankings use three axes. Ranges show ties.</p>
+<p class="f-compare">We left one barracudina out of the rankings because Anthropic had also mentioned that group. Of these twelve genes, only <i>lhb</i> lacked a link in the barracudina. Across all 49 genes with the same counts as <i>lhb</i> in the first 43 fish, 25 shared that gap.</p>
+<details><summary>The twelve genes and all 44 species</summary>
+<p><strong>A</strong>  <i>apex2</i>, <i>snx27b</i>, <i>hao1</i>, <i>vtnb</i>, <i>coasy</i>, <i>iqcb1</i>, <i>polr2j</i>, <i>btf3</i>, <i>vcpip1</i></p><p><strong>B</strong>  <i>lhb</i></p><p><strong>C</strong>  <i>si:ch73-314g15.3</i>, <i>slc25a27</i></p>
+<p class="f-note">Within each group, the fish appear in alphabetical order from left to right. We counted a link when the NCBI records paired the genes one to one, either directly or through the same human gene.</p>
+<div aria-label="Gene links by species" class="f-scroll" role="region" tabindex="0">
+<table aria-label="Recorded links for each gene in a row" class="f-records">
+<thead><tr><th scope="col">Species</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead><tbody><tr><th class="f-group" colspan="4" scope="rowgroup">Lanternfishes</th></tr><tr><th scope="row"><i>Electrona antarctica</i></th><td>None</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Gymnoscopelus braueri</i></th><td>None</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Gymnoscopelus microlampas</i></th><td>None</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Nannobrachium achirus</i></th><td>None</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Protomyctophum bolini</i></th><td>None</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Protomyctophum parallelum</i></th><td>None</td><td>None</td><td>Link</td></tr></tbody><tbody><tr><th class="f-group" colspan="4" scope="rowgroup">Other fish</th></tr><tr><th scope="row"><i>Abramis brama</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Ammodytes marinus</i></th><td>Link</td><td>None</td><td>None</td></tr><tr><th scope="row"><i>Argentina silus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Aulonocara stuartgranti</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Barbatula barbatula</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Barbus barbus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Blennius ocellaris</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Borostomias antarcticus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Chelon labrosus</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Coregonus lavaretus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Echiichthys vipera</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Eutrigla gurnardus</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Gobio gobio</i></th><td>Link</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Gobius niger</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Leuciscus leuciscus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Lipophrys pholis</i></th><td>Link</td><td>None</td><td>None</td></tr><tr><th scope="row"><i>Melanostigma gelatinosum</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Microchirus variegatus</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Micromesistius poutassou</i></th><td>Link</td><td>None</td><td>None</td></tr><tr><th scope="row"><i>Nansenia antarctica</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Notothenia rossii</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Pagrus pagrus</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Pholis gunnellus</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Phoxinus phoxinus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Pollachius pollachius</i></th><td>Link</td><td>None</td><td>None</td></tr><tr><th scope="row"><i>Poromitra crassiceps</i></th><td>Link</td><td>None</td><td>Link</td></tr><tr><th scope="row"><i>Rhamphochromis sp. 'chilingali'</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Rutilus rutilus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Scardinius erythrophthalmus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Silurus aristotelis</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Sprattus sprattus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Squalius cephalus</i></th><td>Link</td><td>Link</td><td>Link</td></tr><tr><th scope="row"><i>Symphodus melops</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Taurulus bubalis</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Telmatherina bonti</i></th><td>Link</td><td>Link</td><td>None</td></tr><tr><th scope="row"><i>Trachurus trachurus</i></th><td>Link</td><td>None</td><td>None</td></tr><tr><th scope="row"><i>Zeus faber</i></th><td>Link</td><td>None</td><td>Link</td></tr></tbody><tbody><tr><th class="f-group" colspan="4" scope="rowgroup">Barracudina</th></tr><tr><th scope="row"><i>Notolepis coatsorum</i></th><td>Link</td><td>None</td><td>Link</td></tr></tbody></table></div>
+</details></div>
+<script>(() => {
+  const figure = document.currentScript.closest('figure');
+  const button = figure.querySelector('button');
+  const message = figure.querySelector('.f-tally');
+  const options = Array.from(figure.querySelectorAll('input'));
+  const initialMessage = message.textContent;
+  const initialLabel = button.textContent;
+  figure.dataset.phase = 'blind';
+  options.forEach(input => {
+    input.checked = false;
+    input.addEventListener('change', () => {
+      message.textContent = 'You chose ' + input.value + '.';
+    });
+  });
+  button.addEventListener('click', () => {
+    const reveal = figure.dataset.phase === 'blind';
+    const chosen = options.find(input => input.checked);
+    if (!reveal) {
+      options.forEach(input => { input.checked = false; });
+      figure.querySelector('details').open = false;
+    }
+    options.forEach(input => { input.disabled = reveal; });
+    message.textContent = reveal ? (chosen ? 'You chose ' + chosen.value + '. ' : '') +
+      'Anthropic featured B.' : initialMessage;
+    button.textContent = reveal ? 'Choose again' : initialLabel;
+    button.setAttribute('aria-expanded', String(reveal));
+    figure.dataset.phase = reveal ? 'shown' : 'blind';
+    if (!reveal) options[0].focus({preventScroll: true});
+  });
+})();
+</script></figure>
+<p>We went back to the public family tree. The 20 fish in group C included all 18 percomorphs in our sample and the two members of the cod family. The six lanternfishes had matches for both genes. The puzzle about ovulation in group B concerns a different set of fish. Anthropic <a href="https://conjectures.claude.com/c/289">searched the DNA in 22 lanternfish genera</a>. Our table only records whether the database found a match.</p>
+<h2 id="dna">Extra letters on human chromosome 21</h2>
+<p>For <a href="https://conjectures.claude.com/c/152">the human DNA conjecture</a>, we took measurements from the population database that Anthropic used, limited our search to chromosome 21 and approximated the team’s definition of a copy. We put the variants into two groups, using one to choose regions and the other to count how often the two changes occurred there together.</p>
+<figure aria-labelledby="chr152-intro" id="chr152">
+<style>#chr152 {
+  --c-ink:#172f39; --c-sea:#08675f; --c-rust:#9d4214;
+  --c-line:#ccd6d1; --c-paper:#fcfbf7; --c-muted:#3c585a;
+  --c-sans:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  --c-serif:Georgia,"Times New Roman",serif;
+  display:block; margin:1.15rem auto; padding:0; border:0; width:100%; min-width:0;
+  max-width:800px; background:var(--c-paper); color:var(--c-ink);
+  font:17px/1.44 var(--c-serif); text-align:left; container:chr152 / inline-size;
+  font-variant-numeric:lining-nums tabular-nums; box-sizing:border-box;
+}
+#chr152 * { box-sizing:border-box }
+#chr152 p, #chr152 figcaption {
+  max-width:none; color:inherit; font:inherit; margin:0; padding:0; text-align:left;
+  letter-spacing:normal; text-transform:none; text-wrap:pretty; background:none; border:0;
+}
+#chr152 .chr-tabs, #chr152 .chr-columns, #chr152 .chr-grids {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(12px,4cqw,38px);
+}
+#chr152 .chr-tabs { margin:16px 0 7px; gap:9px; padding:0 3px }
+#chr152 .chr-tabs button {
+  display:flex; flex-wrap:wrap; align-items:baseline; justify-content:center; gap:1px 9px;
+  min-height:46px; background:transparent; color:var(--c-ink); padding:9px 5px;
+  font:650 16px/1.3 var(--c-sans); letter-spacing:normal; text-transform:none;
+  appearance:none; border:1px solid #79908c; box-shadow:none; border-radius:4px;
+  text-align:center; cursor:default; margin:0; width:100%;
+}
+#chr152 button small { font:400 14px/1.4 var(--c-sans); color:inherit }
+#chr152[data-choice] .chr-tabs button { cursor:pointer }
+#chr152[data-choice] button[aria-pressed=true] {
+  background:var(--c-ink); border-color:var(--c-ink); color:#fff;
+}
+#chr152 .chr-tabs button:focus-visible { outline:2px solid var(--c-sea); outline-offset:2px }
+#chr152 .chr-band {
+  display:grid; width:100%; text-align:center; font:600 13px/1.5 var(--c-sans);
+}
+#chr152 .chr-band span { padding:3px 0; background:#f6e2d3; color:#78320f }
+#chr152 .chr-band span:nth-child(2) { background:#516568; color:white }
+#chr152 .chr-band span:nth-child(3) { background:#d8eae4; color:#07564f }
+#chr152 #chr152-question { margin:15px 0; display:grid }
+#chr152 #chr152-question p { font:14px/1.45 var(--c-sans); color:var(--c-muted) }
+#chr152 #chr152-question b { display:block; color:var(--c-ink); margin:0 0 5px; font:normal 21px/1.25 var(--c-serif); text-wrap:balance }
+#chr152[data-choice] #chr152-question p { grid-area:1/1 }
+#chr152[data-choice="3"] #chr152-question [data-axes="7"],
+#chr152[data-choice="7"] #chr152-question [data-axes="3"] { visibility:hidden }
+#chr152 .chr-intro { border-top:1px solid var(--c-line); padding-top:13px }
+#chr152 .chr-columns { margin:12px 0 6px; font:650 14px/1.3 var(--c-sans); text-align:center }
+#chr152 .chr-grids { margin:0 0 8px; position:relative }
+#chr152 .chr-grids::before {
+  content:""; position:absolute; border-left:1px solid var(--c-line);
+  width:0; left:50%; top:1px; bottom:1px;
+}
+#chr152 .chr-plot { display:block; width:100%; max-width:none; height:auto; padding:0; margin:0 }
+#chr152 .chr-values { border-top:1px solid var(--c-line) }
+#chr152 .chr-line {
+  display:grid; grid-template-columns:1fr minmax(0,52%) 1fr; gap:3px;
+  align-items:center; text-align:center; border-bottom:1px solid var(--c-line);
+  font:500 14px/1.35 var(--c-sans); padding:5px 0;
+}
+#chr152 .chr-line strong { font:650 22px/1.3 var(--c-sans); color:var(--c-rust) }
+#chr152 .chr-short strong { color:var(--c-sea) }
+#chr152 .chr-line i { display:inline-block; width:11px; height:11px; vertical-align:baseline; margin:0 8px 0 0; background:var(--c-rust); border-radius:100% }
+#chr152 .chr-short i { border-radius:0; background:var(--c-sea); transform:rotate(45deg); width:10px; height:10px }
+#chr152[data-choice="3"] .chr-five { background:#fbebdf }
+#chr152[data-choice="7"] .chr-short { background:#e5f1eb }
+#chr152 .chr-note { margin:12px 0 0; color:var(--c-muted); font:14px/1.45 var(--c-sans) }
+@media(hover:hover) {
+  #chr152[data-choice] .chr-tabs button[aria-pressed=false]:hover { background:#e5f1eb }
+}
+@container chr152 (max-width:530px) {
+  #chr152 .chr-tabs button { flex-direction:column; align-items:center; font-size:15px; padding:6px 3px }
+  #chr152 .chr-tabs button small, #chr152 .chr-columns { font-size:13px }
+  #chr152 .chr-band { font-size:12px }
+  #chr152 #chr152-question b { font-size:19px }
+  #chr152 .chr-line { grid-template-columns:1fr minmax(0,60%) 1fr; font-size:13px }
+  #chr152 .chr-line strong { font-size:21px }
+  #chr152 .chr-line i { width:9px; height:9px; margin-right:6px }
+  #chr152 .chr-short i { width:8px; height:8px }
+}
+@media print {
+  #chr152[data-choice] #chr152-question p[data-axes] { visibility:visible; grid-area:auto; padding-bottom:.5em }
+  #chr152[data-choice] .chr-tabs button[aria-pressed] { color:var(--c-ink); background:none; border:0 }
+  #chr152 .chr-grids, #chr152 .chr-values { break-inside:avoid }
+  #chr152 .chr-line, #chr152 .chr-line i, #chr152 .chr-band span { print-color-adjust:exact; -webkit-print-color-adjust:exact }
+}
+</style>
+<figcaption id="chr152-intro">Of 35,785 regions on chromosome 21, we took the 358 where the leading pair stood out most. The lists share 50 regions.</figcaption>
+<div aria-label="Choose how many axes to keep" class="chr-tabs" role="group"><button aria-controls="chr152-question" aria-pressed="true" data-axes="3" type="button"><span>Three axes</span><small>358 regions</small></button><button aria-controls="chr152-question" aria-pressed="false" data-axes="7" type="button"><span>Seven axes</span><small>358 regions</small></button></div>
+<div aria-label="308 regions on the first list alone, 50 on both, 308 on the second list alone" class="chr-band" style="grid-template-columns:308fr 50fr 308fr">
+<span>308 only here</span><span>50</span><span>308 only here</span></div>
+<div aria-atomic="true" aria-live="polite" id="chr152-question">
+<p data-axes="3"><b>Two kinds of five-letter insertion cluster in the same regions.</b>
+Three axes kept 35% of the variation. The two kinds of insertion led. Anthropic’s pair tied for places 138 to 150 after rotation.</p>
+<p data-axes="7"><b>Copies of three and four letters cluster in the same regions.</b>
+Seven axes kept 52% of the variation. Anthropic’s pair came first. We tried seven axes after seeing the earlier results.</p>
+</div>
+<p class="chr-intro">We removed the <strong>50 regions on both lists</strong>. Each mark is one remaining region, in chromosome order. Color shows where both changes in a pair appeared in records we held back.</p>
+<div class="chr-columns"><span>Three axes only</span><span>Seven axes only</span></div>
+<div class="chr-grids"><svg aria-label="Three axes. Of 308 regions, 24 had both kinds of insertion five letters long and 1 had copies of both three and four letters." class="chr-plot" role="img" viewbox="0 0 280 110">
+<path d="M5,5h.01M15,5h.01M25,5h.01M35,5h.01M45,5h.01M55,5h.01M65,5h.01M75,5h.01M95,5h.01M105,5h.01M115,5h.01M125,5h.01M135,5h.01M145,5h.01M155,5h.01M165,5h.01M175,5h.01M185,5h.01M195,5h.01M205,5h.01M215,5h.01M225,5h.01M235,5h.01M245,5h.01M255,5h.01M265,5h.01M55,15h.01M65,15h.01M75,15h.01M85,15h.01M95,15h.01M105,15h.01M115,15h.01M125,15h.01M135,15h.01M145,15h.01M155,15h.01M165,15h.01M175,15h.01M185,15h.01M195,15h.01M205,15h.01M215,15h.01M225,15h.01M235,15h.01M245,15h.01M265,15h.01M275,15h.01M5,25h.01M15,25h.01M25,25h.01M45,25h.01M55,25h.01M65,25h.01M75,25h.01M85,25h.01M95,25h.01M105,25h.01M115,25h.01M125,25h.01M135,25h.01M145,25h.01M165,25h.01M175,25h.01M185,25h.01M195,25h.01M215,25h.01M225,25h.01M235,25h.01M245,25h.01M255,25h.01M265,25h.01M275,25h.01M5,35h.01M15,35h.01M25,35h.01M35,35h.01M45,35h.01M55,35h.01M65,35h.01M75,35h.01M95,35h.01M105,35h.01M115,35h.01M145,35h.01M155,35h.01M165,35h.01M175,35h.01M185,35h.01M195,35h.01M205,35h.01M215,35h.01M225,35h.01M255,35h.01M5,45h.01M15,45h.01M25,45h.01M35,45h.01M45,45h.01M55,45h.01M65,45h.01M75,45h.01M85,45h.01M95,45h.01M105,45h.01M115,45h.01M125,45h.01M145,45h.01M155,45h.01M175,45h.01M185,45h.01M195,45h.01M205,45h.01M215,45h.01M225,45h.01M235,45h.01M245,45h.01M255,45h.01M265,45h.01M5,55h.01M25,55h.01M35,55h.01M45,55h.01M55,55h.01M75,55h.01M85,55h.01M95,55h.01M105,55h.01M115,55h.01M125,55h.01M135,55h.01M145,55h.01M155,55h.01M165,55h.01M175,55h.01M185,55h.01M195,55h.01M205,55h.01M215,55h.01M225,55h.01M235,55h.01M245,55h.01M255,55h.01M265,55h.01M275,55h.01M5,65h.01M15,65h.01M25,65h.01M35,65h.01M45,65h.01M55,65h.01M75,65h.01M85,65h.01M95,65h.01M105,65h.01M115,65h.01M125,65h.01M135,65h.01M145,65h.01M155,65h.01M165,65h.01M175,65h.01M185,65h.01M195,65h.01M205,65h.01M215,65h.01M225,65h.01M235,65h.01M245,65h.01M255,65h.01M265,65h.01M275,65h.01M5,75h.01M15,75h.01M25,75h.01M35,75h.01M45,75h.01M55,75h.01M65,75h.01M75,75h.01M85,75h.01M95,75h.01M105,75h.01M115,75h.01M125,75h.01M135,75h.01M145,75h.01M155,75h.01M165,75h.01M175,75h.01M185,75h.01M195,75h.01M205,75h.01M215,75h.01M225,75h.01M235,75h.01M245,75h.01M255,75h.01M265,75h.01M275,75h.01M5,85h.01M15,85h.01M25,85h.01M35,85h.01M45,85h.01M55,85h.01M65,85h.01M75,85h.01M85,85h.01M95,85h.01M105,85h.01M115,85h.01M125,85h.01M135,85h.01M145,85h.01M155,85h.01M165,85h.01M175,85h.01M185,85h.01M195,85h.01M205,85h.01M215,85h.01M235,85h.01M245,85h.01M255,85h.01M265,85h.01M275,85h.01M5,95h.01M15,95h.01M25,95h.01M35,95h.01M45,95h.01M55,95h.01M65,95h.01M75,95h.01M85,95h.01M95,95h.01M105,95h.01M115,95h.01M125,95h.01M135,95h.01M145,95h.01M155,95h.01M165,95h.01M175,95h.01M185,95h.01M195,95h.01M205,95h.01M215,95h.01M225,95h.01M235,95h.01M245,95h.01M255,95h.01M265,95h.01M275,95h.01M5,105h.01M15,105h.01M25,105h.01M35,105h.01M45,105h.01M55,105h.01M65,105h.01M75,105h.01M85,105h.01M95,105h.01M105,105h.01M115,105h.01M125,105h.01M135,105h.01M145,105h.01M155,105h.01M165,105h.01M175,105h.01M185,105h.01M195,105h.01M205,105h.01M215,105h.01M225,105h.01M235,105h.01M245,105h.01M255,105h.01M265,105h.01M275,105h.01" fill="none" stroke="#bdc9c5" stroke-linecap="round" stroke-width="4.6"></path>
+<circle cx="85" cy="5" fill="#9d4214" r="4.3"><title>Region 7,260,001 to 7,261,000. 1 copies and 2 other insertions of five letters.</title></circle><circle cx="275" cy="5" fill="#9d4214" r="4.3"><title>Region 7,944,001 to 7,945,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="5" cy="15" fill="#9d4214" r="4.3"><title>Region 7,945,001 to 7,946,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="15" cy="15" fill="#9d4214" r="4.3"><title>Region 7,947,001 to 7,948,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="25" cy="15" fill="#9d4214" r="4.3"><title>Region 7,948,001 to 7,949,000. 1 copies and 2 other insertions of five letters.</title></circle><circle cx="35" cy="15" fill="#9d4214" r="4.3"><title>Region 7,949,001 to 7,950,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="45" cy="15" fill="#9d4214" r="4.3"><title>Region 7,950,001 to 7,951,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="255" cy="15" fill="#9d4214" r="4.3"><title>Region 9,248,001 to 9,249,000. 2 copies and 1 other insertions of five letters.</title></circle><path d="M35 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 10,273,001 to 10,274,000. 1 copies of three letters and 1 of four.</title></path><circle cx="155" cy="25" fill="#9d4214" r="4.3"><title>Region 10,657,001 to 10,658,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="205" cy="25" fill="#9d4214" r="4.3"><title>Region 10,662,001 to 10,663,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="85" cy="35" fill="#9d4214" r="4.3"><title>Region 10,678,001 to 10,679,000. 1 copies and 6 other insertions of five letters.</title></circle><circle cx="125" cy="35" fill="#9d4214" r="4.3"><title>Region 10,683,001 to 10,684,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="135" cy="35" fill="#9d4214" r="4.3"><title>Region 10,684,001 to 10,685,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="235" cy="35" fill="#9d4214" r="4.3"><title>Region 10,694,001 to 10,695,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="245" cy="35" fill="#9d4214" r="4.3"><title>Region 10,696,001 to 10,697,000. 1 copies and 3 other insertions of five letters.</title></circle><circle cx="265" cy="35" fill="#9d4214" r="4.3"><title>Region 10,698,001 to 10,699,000. 4 copies and 1 other insertions of five letters.</title></circle><circle cx="275" cy="35" fill="#9d4214" r="4.3"><title>Region 10,699,001 to 10,700,000. 1 copies and 3 other insertions of five letters.</title></circle><circle cx="135" cy="45" fill="#9d4214" r="4.3"><title>Region 10,713,001 to 10,714,000. 1 copies and 2 other insertions of five letters.</title></circle><circle cx="165" cy="45" fill="#9d4214" r="4.3"><title>Region 10,716,001 to 10,717,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="275" cy="45" fill="#9d4214" r="4.3"><title>Region 10,727,001 to 10,728,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="15" cy="55" fill="#9d4214" r="4.3"><title>Region 10,730,001 to 10,731,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="65" cy="55" fill="#9d4214" r="4.3"><title>Region 10,735,001 to 10,736,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="65" cy="65" fill="#9d4214" r="4.3"><title>Region 20,288,001 to 20,289,000. 1 copies and 1 other insertions of five letters.</title></circle><circle cx="225" cy="85" fill="#9d4214" r="4.3"><title>Region 37,479,001 to 37,480,000. 1 copies and 1 other insertions of five letters.</title></circle></svg><svg aria-label="Seven axes. Of 308 regions, 1 had both kinds of insertion five letters long and 15 had copies of both three and four letters." class="chr-plot" role="img" viewbox="0 0 280 110">
+<path d="M5,5h.01M15,5h.01M25,5h.01M35,5h.01M45,5h.01M55,5h.01M65,5h.01M75,5h.01M85,5h.01M95,5h.01M105,5h.01M115,5h.01M125,5h.01M135,5h.01M145,5h.01M155,5h.01M165,5h.01M175,5h.01M185,5h.01M195,5h.01M205,5h.01M215,5h.01M225,5h.01M235,5h.01M245,5h.01M255,5h.01M265,5h.01M275,5h.01M5,15h.01M15,15h.01M25,15h.01M35,15h.01M45,15h.01M55,15h.01M65,15h.01M85,15h.01M95,15h.01M105,15h.01M115,15h.01M125,15h.01M135,15h.01M145,15h.01M155,15h.01M165,15h.01M175,15h.01M185,15h.01M195,15h.01M205,15h.01M215,15h.01M235,15h.01M245,15h.01M255,15h.01M265,15h.01M275,15h.01M5,25h.01M15,25h.01M25,25h.01M35,25h.01M75,25h.01M85,25h.01M115,25h.01M125,25h.01M135,25h.01M145,25h.01M155,25h.01M165,25h.01M175,25h.01M185,25h.01M195,25h.01M215,25h.01M225,25h.01M235,25h.01M245,25h.01M255,25h.01M265,25h.01M275,25h.01M5,35h.01M15,35h.01M25,35h.01M35,35h.01M45,35h.01M55,35h.01M65,35h.01M85,35h.01M95,35h.01M105,35h.01M115,35h.01M125,35h.01M135,35h.01M145,35h.01M155,35h.01M165,35h.01M175,35h.01M185,35h.01M195,35h.01M205,35h.01M215,35h.01M225,35h.01M235,35h.01M245,35h.01M255,35h.01M265,35h.01M275,35h.01M5,45h.01M15,45h.01M25,45h.01M35,45h.01M45,45h.01M55,45h.01M65,45h.01M75,45h.01M85,45h.01M95,45h.01M105,45h.01M115,45h.01M125,45h.01M135,45h.01M145,45h.01M155,45h.01M165,45h.01M175,45h.01M225,45h.01M235,45h.01M245,45h.01M255,45h.01M265,45h.01M275,45h.01M15,55h.01M25,55h.01M35,55h.01M45,55h.01M55,55h.01M65,55h.01M75,55h.01M85,55h.01M95,55h.01M105,55h.01M115,55h.01M125,55h.01M135,55h.01M145,55h.01M155,55h.01M165,55h.01M175,55h.01M185,55h.01M195,55h.01M205,55h.01M215,55h.01M225,55h.01M235,55h.01M245,55h.01M255,55h.01M265,55h.01M275,55h.01M5,65h.01M15,65h.01M25,65h.01M35,65h.01M45,65h.01M55,65h.01M65,65h.01M75,65h.01M85,65h.01M95,65h.01M105,65h.01M115,65h.01M125,65h.01M135,65h.01M145,65h.01M155,65h.01M165,65h.01M175,65h.01M185,65h.01M195,65h.01M205,65h.01M215,65h.01M225,65h.01M235,65h.01M245,65h.01M255,65h.01M265,65h.01M275,65h.01M5,75h.01M15,75h.01M25,75h.01M45,75h.01M55,75h.01M65,75h.01M75,75h.01M85,75h.01M95,75h.01M105,75h.01M115,75h.01M125,75h.01M135,75h.01M145,75h.01M155,75h.01M165,75h.01M175,75h.01M185,75h.01M195,75h.01M205,75h.01M215,75h.01M225,75h.01M235,75h.01M245,75h.01M255,75h.01M265,75h.01M275,75h.01M5,85h.01M15,85h.01M25,85h.01M35,85h.01M45,85h.01M55,85h.01M65,85h.01M75,85h.01M85,85h.01M95,85h.01M105,85h.01M115,85h.01M125,85h.01M135,85h.01M145,85h.01M155,85h.01M165,85h.01M175,85h.01M185,85h.01M195,85h.01M205,85h.01M215,85h.01M225,85h.01M235,85h.01M255,85h.01M265,85h.01M275,85h.01M5,95h.01M15,95h.01M25,95h.01M35,95h.01M45,95h.01M55,95h.01M65,95h.01M75,95h.01M85,95h.01M95,95h.01M105,95h.01M115,95h.01M125,95h.01M135,95h.01M145,95h.01M155,95h.01M165,95h.01M175,95h.01M185,95h.01M195,95h.01M205,95h.01M215,95h.01M225,95h.01M235,95h.01M245,95h.01M255,95h.01M265,95h.01M275,95h.01M5,105h.01M15,105h.01M25,105h.01M35,105h.01M45,105h.01M55,105h.01M65,105h.01M75,105h.01M85,105h.01M95,105h.01M105,105h.01M115,105h.01M125,105h.01M135,105h.01M145,105h.01M155,105h.01M165,105h.01M175,105h.01M185,105h.01M195,105h.01M205,105h.01M215,105h.01M225,105h.01M235,105h.01M245,105h.01M255,105h.01M265,105h.01M275,105h.01" fill="none" stroke="#bdc9c5" stroke-linecap="round" stroke-width="4.6"></path>
+<path d="M75 10.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 15,640,001 to 15,641,000. 1 copies of three letters and 1 of four.</title></path><path d="M225 10.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 17,591,001 to 17,592,000. 1 copies of three letters and 1 of four.</title></path><path d="M45 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 18,266,001 to 18,267,000. 2 copies of three letters and 1 of four.</title></path><path d="M55 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 18,267,001 to 18,268,000. 5 copies of three letters and 3 of four.</title></path><path d="M65 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 18,268,001 to 18,269,000. 5 copies of three letters and 2 of four.</title></path><path d="M95 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 18,271,001 to 18,272,000. 1 copies of three letters and 2 of four.</title></path><path d="M105 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 18,272,001 to 18,273,000. 1 copies of three letters and 2 of four.</title></path><path d="M205 20.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 19,937,001 to 19,938,000. 1 copies of three letters and 1 of four.</title></path><path d="M75 30.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 21,898,001 to 21,899,000. 1 copies of three letters and 1 of four.</title></path><path d="M185 40.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 27,139,001 to 27,140,000. 2 copies of three letters and 1 of four.</title></path><path d="M195 40.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 27,140,001 to 27,141,000. 2 copies of three letters and 2 of four.</title></path><path d="M205 40.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 27,142,001 to 27,143,000. 2 copies of three letters and 2 of four.</title></path><path d="M215 40.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 27,143,001 to 27,144,000. 1 copies of three letters and 1 of four.</title></path><path d="M5 50.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 27,159,001 to 27,160,000. 1 copies of three letters and 2 of four.</title></path><path d="M35 70.1l4.9 4.9-4.9 4.9-4.9-4.9Z" fill="#08675f"><title>Region 33,593,001 to 33,594,000. 1 copies of three letters and 1 of four.</title></path><circle cx="245" cy="85" fill="#9d4214" r="4.3"><title>Region 40,029,001 to 40,030,000. 1 copies and 1 other insertions of five letters.</title></circle></svg></div>
+<div class="chr-values"><div class="chr-line chr-five"><strong>24</strong>
+<span><i aria-hidden="true"></i>Both ways of adding five letters</span><strong>1</strong></div><div class="chr-line chr-short"><strong>1</strong>
+<span><i aria-hidden="true"></i>Copies of three and of four letters</span><strong>15</strong></div></div>
+<p class="chr-note">Each region spans 1,000 letters. On the left, 14 of the 24 orange marks fall in one stretch of a million letters. Nearby regions can share a cause. These records don’t tell us which parent contributed a change.</p>
+<script>(() => {
+  const figure = document.currentScript.closest('#chr152');
+  const buttons = [...figure.querySelectorAll('.chr-tabs button')];
+  function show(button) {
+    figure.dataset.choice = button.dataset.axes;
+    for (const other of buttons) other.setAttribute('aria-pressed', String(other === button));
+  }
+  for (const button of buttons) {
+    button.addEventListener('click', () => show(button));
+    button.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const other = buttons[event.key === 'Home' ? 0 : event.key === 'End' ? 1 : 1 - buttons.indexOf(button)];
+      show(other);
+      other.focus();
+    });
+  }
+  show(buttons[0]);
+})();
+</script>
+</figure>
+<p>Both groups of variants came from the same stretches of DNA. We looked at the regions that made the top 1% with three axes alone. In the records we’d set aside, 24 of those regions had both kinds of five-letter insertion. A known five-letter repeat covers 20 of them. <a href="evidence.html#human">See what happened when we left out this part of the chromosome.</a></p>
+<p><a href="index.html">Return to the essay</a> · <a href="methods.html">Data and methods</a></p>
+</main></body></html>

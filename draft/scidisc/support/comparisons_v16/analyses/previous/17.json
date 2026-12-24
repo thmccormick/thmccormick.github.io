@@ -1,0 +1,505 @@
+{
+  "source": {
+    "account": "https://conjectures.claude.com/data/c/17/v6/page.json",
+    "version": 6,
+    "date": "2026-12-17T16:18:52Z",
+    "sha256": "cb9c45b6b9295b3a2af9714d5d11a141b5ff4722aebddc4f1762ef15e85010ff",
+    "blocks": [
+      "sum",
+      "ev-starts",
+      "ev-joins"
+    ]
+  },
+  "runs": {
+    "ERR15381756": {
+      "direct": {
+        "firstAndNext": [
+          {
+            "row": 38735,
+            "places": [
+              1,
+              1
+            ],
+            "score": 95.58152421571431,
+            "observations": 3533,
+            "neighbors": [
+              595,
+              88
+            ],
+            "effective": [
+              429.6723937988281,
+              4.495349884033203
+            ],
+            "halves": [
+              [
+                350,
+                58
+              ],
+              [
+                356,
+                58
+              ]
+            ]
+          },
+          {
+            "row": 55315,
+            "places": [
+              2,
+              2
+            ],
+            "score": 92.50657404080076,
+            "observations": 3456,
+            "neighbors": [
+              495,
+              77
+            ],
+            "effective": [
+              334.55621337890625,
+              3.6165668964385986
+            ],
+            "halves": [
+              [
+                320,
+                54
+              ],
+              [
+                309,
+                45
+              ]
+            ]
+          }
+        ],
+        "size": 622568
+      },
+      "PCA3": {
+        "firstAndNext": [
+          {
+            "row": 38735,
+            "places": [
+              1,
+              1
+            ],
+            "score": 0.01616670267851594,
+            "observations": 3533,
+            "neighbors": [
+              595,
+              88
+            ],
+            "effective": [
+              429.6723937988281,
+              4.495349884033203
+            ],
+            "halves": [
+              [
+                350,
+                58
+              ],
+              [
+                356,
+                58
+              ]
+            ]
+          },
+          {
+            "row": 35934,
+            "places": [
+              2,
+              2
+            ],
+            "score": 0.015433222854922225,
+            "observations": 654,
+            "neighbors": [
+              120,
+              55
+            ],
+            "effective": [
+              93.06005859375,
+              20.020349502563477
+            ],
+            "halves": [
+              [
+                64,
+                33
+              ],
+              [
+                70,
+                41
+              ]
+            ]
+          }
+        ],
+        "size": 622568,
+        "directRank": [
+          1,
+          1
+        ]
+      },
+      "varimax3": {
+        "firstAndNext": [
+          {
+            "row": 38735,
+            "places": [
+              1,
+              1
+            ],
+            "score": 0.016883183795235266,
+            "observations": 3533,
+            "neighbors": [
+              595,
+              88
+            ],
+            "effective": [
+              429.6723937988281,
+              4.495349884033203
+            ],
+            "halves": [
+              [
+                350,
+                58
+              ],
+              [
+                356,
+                58
+              ]
+            ]
+          },
+          {
+            "row": 35934,
+            "places": [
+              2,
+              2
+            ],
+            "score": 0.01618714672907893,
+            "observations": 654,
+            "neighbors": [
+              120,
+              55
+            ],
+            "effective": [
+              93.06005859375,
+              20.020349502563477
+            ],
+            "halves": [
+              [
+                64,
+                33
+              ],
+              [
+                70,
+                41
+              ]
+            ]
+          }
+        ],
+        "size": 622568,
+        "directRank": [
+          1,
+          1
+        ]
+      },
+      "retained": 0.9195271462473322,
+      "directRankByAxes": {
+        "PCA2": [
+          1,
+          1
+        ],
+        "varimax2": [
+          13,
+          13
+        ],
+        "PCA3": [
+          1,
+          1
+        ],
+        "varimax3": [
+          1,
+          1
+        ],
+        "PCA5": [
+          1,
+          1
+        ],
+        "varimax5": [
+          1,
+          1
+        ]
+      },
+      "original": {
+        "retained": 628298,
+        "top10_adapter": 10,
+        "top10_shared": 10,
+        "first": 610640,
+        "known": "TruSeq_Universal_Adapter",
+        "shared": true,
+        "count": 5072,
+        "repeated": [
+          29,
+          1213
+        ],
+        "three": [
+          15,
+          671
+        ],
+        "effective": [
+          1.34,
+          1070.49
+        ],
+        "half": [
+          [
+            16,
+            594
+          ],
+          [
+            16,
+            579
+          ]
+        ]
+      }
+    },
+    "ERR12653962": {
+      "direct": {
+        "firstAndNext": [
+          {
+            "row": 116677,
+            "places": [
+              1,
+              1
+            ],
+            "score": 50.47469393333953,
+            "observations": 322,
+            "neighbors": [
+              3,
+              61
+            ],
+            "effective": [
+              1.1128840446472168,
+              56.172481536865234
+            ],
+            "halves": [
+              [
+                1,
+                25
+              ],
+              [
+                3,
+                19
+              ]
+            ]
+          },
+          {
+            "row": 154709,
+            "places": [
+              2,
+              2
+            ],
+            "score": 42.397141372397755,
+            "observations": 326,
+            "neighbors": [
+              3,
+              57
+            ],
+            "effective": [
+              1.111664056777954,
+              47.131378173828125
+            ],
+            "halves": [
+              [
+                1,
+                27
+              ],
+              [
+                3,
+                28
+              ]
+            ]
+          }
+        ],
+        "size": 681649
+      },
+      "PCA3": {
+        "firstAndNext": [
+          {
+            "row": 40928,
+            "places": [
+              1,
+              1
+            ],
+            "score": 0.014142204804621843,
+            "observations": 1265,
+            "neighbors": [
+              110,
+              213
+            ],
+            "effective": [
+              42.5495491027832,
+              127.01180267333984
+            ],
+            "halves": [
+              [
+                68,
+                117
+              ],
+              [
+                68,
+                111
+              ]
+            ]
+          },
+          {
+            "row": 19799,
+            "places": [
+              2,
+              2
+            ],
+            "score": 0.014092627637930833,
+            "observations": 1290,
+            "neighbors": [
+              105,
+              194
+            ],
+            "effective": [
+              46.95478820800781,
+              117.5792007446289
+            ],
+            "halves": [
+              [
+                73,
+                113
+              ],
+              [
+                66,
+                109
+              ]
+            ]
+          }
+        ],
+        "size": 681649,
+        "directRank": [
+          44,
+          44
+        ]
+      },
+      "varimax3": {
+        "firstAndNext": [
+          {
+            "row": 40928,
+            "places": [
+              1,
+              1
+            ],
+            "score": 0.013679191416541288,
+            "observations": 1265,
+            "neighbors": [
+              110,
+              213
+            ],
+            "effective": [
+              42.5495491027832,
+              127.01180267333984
+            ],
+            "halves": [
+              [
+                68,
+                117
+              ],
+              [
+                68,
+                111
+              ]
+            ]
+          },
+          {
+            "row": 19799,
+            "places": [
+              2,
+              2
+            ],
+            "score": 0.013666806473205577,
+            "observations": 1290,
+            "neighbors": [
+              105,
+              194
+            ],
+            "effective": [
+              46.95478820800781,
+              117.5792007446289
+            ],
+            "halves": [
+              [
+                73,
+                113
+              ],
+              [
+                66,
+                109
+              ]
+            ]
+          }
+        ],
+        "size": 681649,
+        "directRank": [
+          23,
+          23
+        ]
+      },
+      "retained": 0.9255593943701248,
+      "directRankByAxes": {
+        "PCA2": [
+          5826,
+          5826
+        ],
+        "varimax2": [
+          6816,
+          6816
+        ],
+        "PCA3": [
+          44,
+          44
+        ],
+        "varimax3": [
+          23,
+          23
+        ],
+        "PCA5": [
+          44,
+          44
+        ],
+        "varimax5": [
+          2182,
+          2182
+        ]
+      },
+      "original": {
+        "retained": 685675,
+        "top10_adapter": 10,
+        "top10_shared": 10,
+        "first": 664774,
+        "known": "TruSeq_Universal_Adapter",
+        "shared": true,
+        "count": 3112,
+        "repeated": [
+          13,
+          759
+        ],
+        "three": [
+          7,
+          324
+        ],
+        "effective": [
+          1.2,
+          709.91
+        ],
+        "half": [
+          [
+            7,
+            308
+          ],
+          [
+            8,
+            316
+          ]
+        ]
+      }
+    }
+  }
+}

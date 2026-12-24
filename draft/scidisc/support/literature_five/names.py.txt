@@ -1,0 +1,14 @@
+"""Check the December 19 archived catalog text. Use ../catalog/get_pages.py to restore the editions if needed."""
+from pathlib import Path
+import json,re,hashlib,sys
+D=Path(__file__).parent.resolve()
+cache=Path(sys.argv[1])if len(sys.argv)>1 else Path('catalog')
+pages={}
+for item in json.loads((D.parent/'catalog/editions.json').read_text()):
+    data=(cache/(str(item['id'])+'.json')).read_bytes()
+    assert hashlib.sha256(data).hexdigest()==item['sha256']
+    pages[str(item['id'])]=json.dumps(json.loads(data)['body'])
+assert len(pages)==270
+print('\nDecember 19 catalog. Names mentioned in the bodies of',len(pages),'pages, ignoring case')
+for sym in ['ARL5B','NSUN6','slc25a27','ch73-314g15.3','LOC140399162','LOC140403202','Slc23a4','Tmprss11c','Tmprss11b','Tmem198b','2700097O09Rik','Dynap']:
+    print(sym,[k for k,t in pages.items() if re.search(r'\b'+re.escape(sym)+r'\b',t,re.I)])

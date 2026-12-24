@@ -1,0 +1,528 @@
+{
+  "database": {
+    "url": "https://data.gtdb.ecogenomic.org/releases/release232/232.0/auxillary_files/sp_clusters_r232.tsv",
+    "file": "clusters.tsv",
+    "size": 51465830,
+    "sha256": "96414cdc04addaac0280593f3d32a7c8c30cbc2aa498a9fee81886e478ec9fc9"
+  },
+  "example": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022111.1&rettype=fasta&retmode=text",
+    "file": "period_reference.fasta",
+    "size": 1795801,
+    "sha256": "33b695571ccaaef7d02de7059f5c83c6ff4a7273ebc436daafe61de320584fcf"
+  },
+  "sample": [
+    {
+      "id": "GCA_947167935.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/947/167/935/GCA_947167935.1_SRR8387721_bin.72_metaWRAP_v1.3_MAG/GCA_947167935.1_SRR8387721_bin.72_metaWRAP_v1.3_MAG_genomic.fna.gz",
+      "file": "GCA_947167935.1.spectral.gz",
+      "size": 632315,
+      "sha256": "640f15cf51007e817ce6bd5cf53f25121df1ae64bf7b11941cdb5d479c601435"
+    },
+    {
+      "id": "GCA_017524385.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/524/385/GCA_017524385.1_ASM1752438v1/GCA_017524385.1_ASM1752438v1_genomic.fna.gz",
+      "file": "GCA_017524385.1.spectral.gz",
+      "size": 1510460,
+      "sha256": "63dafaec0bf94d970f3afa884d70be71d75d9df578115b35f594072b5562836f"
+    },
+    {
+      "id": "GCA_017940185.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/940/185/GCA_017940185.1_ASM1794018v1/GCA_017940185.1_ASM1794018v1_genomic.fna.gz",
+      "file": "GCA_017940185.1.spectral.gz",
+      "size": 624880,
+      "sha256": "5d9acddd3c9a337cedb7b497a938c9a2c48331aa1b57375c30695a95343230e2"
+    },
+    {
+      "id": "GCA_902782305.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/782/305/GCA_902782305.1_Rumen_uncultured_genome_RUG12758/GCA_902782305.1_Rumen_uncultured_genome_RUG12758_genomic.fna.gz",
+      "file": "GCA_902782305.1.spectral.gz",
+      "size": 887367,
+      "sha256": "f8edd6ff60c6e9c0eddaa234cafc35191bf5b35abd4dfa7acbab4ffb6e98f628"
+    },
+    {
+      "id": "GCF_000426585.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/426/585/GCF_000426585.1_ASM42658v1/GCF_000426585.1_ASM42658v1_genomic.fna.gz",
+      "file": "GCF_000426585.1.spectral.gz",
+      "size": 933267,
+      "sha256": "7296fe33048e4b536a2244350c768d9c23a1495ee791931f271762f6c01b2ad2"
+    },
+    {
+      "id": "GCA_902801425.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/801/425/GCA_902801425.1_Rumen_uncultured_genome_RUG14682/GCA_902801425.1_Rumen_uncultured_genome_RUG14682_genomic.fna.gz",
+      "file": "GCA_902801425.1.spectral.gz",
+      "size": 1181578,
+      "sha256": "685b4eed30cc61c6716c31d6bc955c66eb39327059595e9428c2212609f7a5e6"
+    },
+    {
+      "id": "GCA_946184025.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/946/184/025/GCA_946184025.1_SRR11784291_bin.63_metaWRAP_v1.3_MAG/GCA_946184025.1_SRR11784291_bin.63_metaWRAP_v1.3_MAG_genomic.fna.gz",
+      "file": "GCA_946184025.1.spectral.gz",
+      "size": 598153,
+      "sha256": "8c9aab83e622deb2e3be773318127f0746fb0491931f181feb9d865cec714da5"
+    },
+    {
+      "id": "GCA_902761605.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/761/605/GCA_902761605.1_Rumen_uncultured_genome_RUG10679/GCA_902761605.1_Rumen_uncultured_genome_RUG10679_genomic.fna.gz",
+      "file": "GCA_902761605.1.spectral.gz",
+      "size": 824619,
+      "sha256": "e4a3b85939d2a9bc9795df863572938b4e14c8e559b1701925f9d82843b564b7"
+    },
+    {
+      "id": "GCA_900315955.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/315/955/GCA_900315955.1_Rumen_uncultured_genome_RUG136/GCA_900315955.1_Rumen_uncultured_genome_RUG136_genomic.fna.gz",
+      "file": "GCA_900315955.1.spectral.gz",
+      "size": 970371,
+      "sha256": "8dc1d048d58ea4e9e34d50a558006d82647e00cf0955a3dd95ae8f2003515d27"
+    },
+    {
+      "id": "GCF_000702825.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/702/825/GCF_000702825.1_ASM70282v1/GCF_000702825.1_ASM70282v1_genomic.fna.gz",
+      "file": "GCF_000702825.1.spectral.gz",
+      "size": 1081641,
+      "sha256": "64ba052892ca71e7ef29a10caa273961c8f925478e0c2fc8125a611f88cc08b5"
+    },
+    {
+      "id": "GCA_944320105.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/944/320/105/GCA_944320105.1_BRZ_LE_bin5/GCA_944320105.1_BRZ_LE_bin5_genomic.fna.gz",
+      "file": "GCA_944320105.1.spectral.gz",
+      "size": 674810,
+      "sha256": "b191b0ec2257fc61efac57f17381aeb9f95760af0e4cac101ac4ba4561cb5d9d"
+    },
+    {
+      "id": "GCA_021531755.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/531/755/GCA_021531755.1_ASM2153175v1/GCA_021531755.1_ASM2153175v1_genomic.fna.gz",
+      "file": "GCA_021531755.1.spectral.gz",
+      "size": 988633,
+      "sha256": "244aed1d6176b9236f312dc751cca0d421d6b372dae83e1e9be2af12c001f451"
+    },
+    {
+      "id": "GCF_900115435.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/115/435/GCF_900115435.1_IMG-taxon_2623620458_annotated_assembly/GCF_900115435.1_IMG-taxon_2623620458_annotated_assembly_genomic.fna.gz",
+      "file": "GCF_900115435.1.spectral.gz",
+      "size": 1049757,
+      "sha256": "f107023b0f1e2d51aeabaee440aac5d350b1d10f081d1f6d8b1da9ea2b26a569"
+    },
+    {
+      "id": "GCA_902800585.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/800/585/GCA_902800585.1_Rumen_uncultured_genome_RUG14585/GCA_902800585.1_Rumen_uncultured_genome_RUG14585_genomic.fna.gz",
+      "file": "GCA_902800585.1.spectral.gz",
+      "size": 779001,
+      "sha256": "aa741663efc14f22143a909e613233b09c189cdc443b5d47dcb2bd3f7912186f"
+    },
+    {
+      "id": "GCA_946624005.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/946/624/005/GCA_946624005.1_SRR873600_bin.104_metaWRAP_v1.3_MAG/GCA_946624005.1_SRR873600_bin.104_metaWRAP_v1.3_MAG_genomic.fna.gz",
+      "file": "GCA_946624005.1.spectral.gz",
+      "size": 793387,
+      "sha256": "ded30f5a85b2671598e7317faa74376936c531aed73cc18a07610555ff4bd5b5"
+    },
+    {
+      "id": "GCA_017467705.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/467/705/GCA_017467705.1_ASM1746770v1/GCA_017467705.1_ASM1746770v1_genomic.fna.gz",
+      "file": "GCA_017467705.1.spectral.gz",
+      "size": 755708,
+      "sha256": "4695fa8fc7aba8dfdd58e1fd26ff2539ab5fc01ddedc243b3b7a26b28adc9e54"
+    },
+    {
+      "id": "GCA_963660455.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/660/455/GCA_963660455.1_H07658-L1_cleanbin_000004_GreatApes/GCA_963660455.1_H07658-L1_cleanbin_000004_GreatApes_genomic.fna.gz",
+      "file": "GCA_963660455.1.spectral.gz",
+      "size": 1010438,
+      "sha256": "d8ea4575b56e0ea52aecaec7e2f96a57451395c13c6158275481af69c790b9d0"
+    },
+    {
+      "id": "GCF_023217965.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/217/965/GCF_023217965.1_ASM2321796v1/GCF_023217965.1_ASM2321796v1_genomic.fna.gz",
+      "file": "GCF_023217965.1.spectral.gz",
+      "size": 1177143,
+      "sha256": "46a498fa47dbd3ed729fdd4f3ad1bcc586c92f96eaefd6d876f9a26a3dfddbeb"
+    },
+    {
+      "id": "GCA_002314055.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/314/055/GCA_002314055.1_ASM231405v1/GCA_002314055.1_ASM231405v1_genomic.fna.gz",
+      "file": "GCA_002314055.1.spectral.gz",
+      "size": 989471,
+      "sha256": "e82efd81cc5a9a57ba14e422adf2b9063413c077a3e76406121512fe3eadf752"
+    },
+    {
+      "id": "GCA_963644035.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/644/035/GCA_963644035.1_G02624-L1_cleanbin_000003_GreatApes/GCA_963644035.1_G02624-L1_cleanbin_000003_GreatApes_genomic.fna.gz",
+      "file": "GCA_963644035.1.spectral.gz",
+      "size": 835125,
+      "sha256": "b6a1d8efc974a531ea596fcb2e7817dc0095c6532def1ad13414052690f3e5dc"
+    },
+    {
+      "id": "GCA_902760345.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/760/345/GCA_902760345.1_Rumen_uncultured_genome_RUG10553/GCA_902760345.1_Rumen_uncultured_genome_RUG10553_genomic.fna.gz",
+      "file": "GCA_902760345.1.spectral.gz",
+      "size": 877055,
+      "sha256": "162747f0e4f8f2716c0133cb622a91703735d5d1c1a87af97cf95a81ed790585"
+    },
+    {
+      "id": "GCA_022511075.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/511/075/GCA_022511075.1_ASM2251107v1/GCA_022511075.1_ASM2251107v1_genomic.fna.gz",
+      "file": "GCA_022511075.1.spectral.gz",
+      "size": 857788,
+      "sha256": "ff02fa3af5f1352bdb322c55a0aed1f205ad86f12afe076752ef3b2cb3f470a0"
+    },
+    {
+      "id": "GCA_017423565.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/423/565/GCA_017423565.1_ASM1742356v1/GCA_017423565.1_ASM1742356v1_genomic.fna.gz",
+      "file": "GCA_017423565.1.spectral.gz",
+      "size": 511628,
+      "sha256": "98feb08751a90275f46eab54c7b140ae738e3301021fbb57c32758f2c4a36742"
+    },
+    {
+      "id": "GCA_963550695.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/550/695/GCA_963550695.1_SRR13061537_bin.17_MetaWRAP_v1.3_MAG/GCA_963550695.1_SRR13061537_bin.17_MetaWRAP_v1.3_MAG_genomic.fna.gz",
+      "file": "GCA_963550695.1.spectral.gz",
+      "size": 805718,
+      "sha256": "d684a2b3932e635e92db92c61fbbed12c1d6cd72ca843719c8d804b6186ba16c"
+    },
+    {
+      "id": "GCA_016291595.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/291/595/GCA_016291595.1_ASM1629159v1/GCA_016291595.1_ASM1629159v1_genomic.fna.gz",
+      "file": "GCA_016291595.1.spectral.gz",
+      "size": 970204,
+      "sha256": "d1eb2f744dd303d15a131f6d84ae31b62650dbb6a3a43464f2de1b608049e893"
+    },
+    {
+      "id": "GCA_021204905.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/204/905/GCA_021204905.1_ASM2120490v1/GCA_021204905.1_ASM2120490v1_genomic.fna.gz",
+      "file": "GCA_021204905.1.spectral.gz",
+      "size": 583373,
+      "sha256": "364d5190f131d6307f2de7c8d6c4bad385c9d8ec608a47b67f5a00a4cffb2436"
+    },
+    {
+      "id": "GCA_017847725.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/847/725/GCA_017847725.1_ASM1784772v1/GCA_017847725.1_ASM1784772v1_genomic.fna.gz",
+      "file": "GCA_017847725.1.spectral.gz",
+      "size": 716626,
+      "sha256": "ca86951b0dfef2048428ecae978cbc3c94bb87ef94ece47954b2725b87a4ffdd"
+    },
+    {
+      "id": "GCA_944320305.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/944/320/305/GCA_944320305.1_BRZ_KM_bin74/GCA_944320305.1_BRZ_KM_bin74_genomic.fna.gz",
+      "file": "GCA_944320305.1.spectral.gz",
+      "size": 808164,
+      "sha256": "20ce3ded7bbfca114a6b7937a2125f7a3923aeb9024725b5fbfb0644a3903414"
+    },
+    {
+      "id": "GCA_945637645.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/945/637/645/GCA_945637645.1_SRR14474049_bin.5_metaWRAP_v1.3_MAG/GCA_945637645.1_SRR14474049_bin.5_metaWRAP_v1.3_MAG_genomic.fna.gz",
+      "file": "GCA_945637645.1.spectral.gz",
+      "size": 531889,
+      "sha256": "a3b4b49fbacab4eb576325abbe5998d35631ccd0285a52cc548a5b3f67f29eee"
+    },
+    {
+      "id": "GCF_900107775.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/107/775/GCF_900107775.1_IMG-taxon_2654588193_annotated_assembly/GCF_900107775.1_IMG-taxon_2654588193_annotated_assembly_genomic.fna.gz",
+      "file": "GCF_900107775.1.spectral.gz",
+      "size": 1126370,
+      "sha256": "e675e046e5a2f0018a9484c2707a6fac24b495fb94f0bd097409c6a0676805fe"
+    },
+    {
+      "id": "GCA_900315695.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/315/695/GCA_900315695.1_Rumen_uncultured_genome_RUG116/GCA_900315695.1_Rumen_uncultured_genome_RUG116_genomic.fna.gz",
+      "file": "GCA_900315695.1.spectral.gz",
+      "size": 959574,
+      "sha256": "2328e8396ac6e88162063ff16e30546aaae21b265f37c49581df640b5fe56195"
+    },
+    {
+      "id": "GCA_022781445.1",
+      "in_named_group": true,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/781/445/GCA_022781445.1_ASM2278144v1/GCA_022781445.1_ASM2278144v1_genomic.fna.gz",
+      "file": "GCA_022781445.1.spectral.gz",
+      "size": 716257,
+      "sha256": "dd9e188806fdf9d5ca2270351afe6412d9f219a9bc592a05422003ea49a8cfd7"
+    },
+    {
+      "id": "GCA_037446395.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/037/446/395/GCA_037446395.1_ASM3744639v1/GCA_037446395.1_ASM3744639v1_genomic.fna.gz",
+      "file": "GCA_037446395.1.spectral.gz",
+      "size": 798576,
+      "sha256": "b691ba8cb40b976bfa4e71dc6128597e645e1d9f3edd216be31ca2698a97ecdb"
+    },
+    {
+      "id": "GCA_017471925.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/471/925/GCA_017471925.1_ASM1747192v1/GCA_017471925.1_ASM1747192v1_genomic.fna.gz",
+      "file": "GCA_017471925.1.spectral.gz",
+      "size": 859165,
+      "sha256": "70d98938b46933302cc3777a88def2944213b91de486bd3c857cfe4ef654491e"
+    },
+    {
+      "id": "GCA_016936665.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/936/665/GCA_016936665.1_ASM1693666v1/GCA_016936665.1_ASM1693666v1_genomic.fna.gz",
+      "file": "GCA_016936665.1.spectral.gz",
+      "size": 880289,
+      "sha256": "53f9ca47e6f3a2acaf0e2997bc926a64cfba1d6acfeb78cb057b13d13d6694cf"
+    },
+    {
+      "id": "GCA_964647405.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/647/405/GCA_964647405.1_SRP141132_co4_313/GCA_964647405.1_SRP141132_co4_313_genomic.fna.gz",
+      "file": "GCA_964647405.1.spectral.gz",
+      "size": 552932,
+      "sha256": "7332c627ef745d9082c7ca1ee6dcb94e9017784fc9ae053cf2cdedcd96bf469d"
+    },
+    {
+      "id": "GCA_041642235.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/041/642/235/GCA_041642235.1_ASM4164223v1/GCA_041642235.1_ASM4164223v1_genomic.fna.gz",
+      "file": "GCA_041642235.1.spectral.gz",
+      "size": 1046172,
+      "sha256": "916a0bc9841d7bacf0454a4c187c27e523c9dc75babe06555818e8632b2c0667"
+    },
+    {
+      "id": "GCA_007131245.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/007/131/245/GCA_007131245.1_ASM713124v1/GCA_007131245.1_ASM713124v1_genomic.fna.gz",
+      "file": "GCA_007131245.1.spectral.gz",
+      "size": 1162080,
+      "sha256": "5b6f5f8af924414cf4f3228ef0fc9b5357ed81b783b98779380bba673a780d16"
+    },
+    {
+      "id": "GCA_016303175.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/303/175/GCA_016303175.1_ASM1630317v1/GCA_016303175.1_ASM1630317v1_genomic.fna.gz",
+      "file": "GCA_016303175.1.spectral.gz",
+      "size": 522081,
+      "sha256": "85eb4380a16cb39bac73885941c6bc8f1e813d9a65b81731c61908404dc2736c"
+    },
+    {
+      "id": "GCA_047172325.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/047/172/325/GCA_047172325.1_ASM4717232v1/GCA_047172325.1_ASM4717232v1_genomic.fna.gz",
+      "file": "GCA_047172325.1.spectral.gz",
+      "size": 590189,
+      "sha256": "9df65b4fdf2080064605e273cb2e6bf9afa803f3cc93ea122c987b70aa6d20dd"
+    },
+    {
+      "id": "GCA_017694515.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/694/515/GCA_017694515.1_ASM1769451v1/GCA_017694515.1_ASM1769451v1_genomic.fna.gz",
+      "file": "GCA_017694515.1.spectral.gz",
+      "size": 733911,
+      "sha256": "799394d885ff140731ca81daf3fd76492d90a61ff7619bf58f81a9ac0c8aea6f"
+    },
+    {
+      "id": "GCF_025499625.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/499/625/GCF_025499625.1_ASM2549962v1/GCF_025499625.1_ASM2549962v1_genomic.fna.gz",
+      "file": "GCF_025499625.1.spectral.gz",
+      "size": 1671199,
+      "sha256": "3c385cfc7230e804358c88ddd9d104cc3f436cab78246a0ba8d426d30a472974"
+    },
+    {
+      "id": "GCA_031271465.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/031/271/465/GCA_031271465.1_ASM3127146v1/GCA_031271465.1_ASM3127146v1_genomic.fna.gz",
+      "file": "GCA_031271465.1.spectral.gz",
+      "size": 689714,
+      "sha256": "1fe93597e156688defab58d6847db49aea5fd57a347604809e73c749a280abd5"
+    },
+    {
+      "id": "GCA_000431015.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/431/015/GCA_000431015.1_MGS514/GCA_000431015.1_MGS514_genomic.fna.gz",
+      "file": "GCA_000431015.1.spectral.gz",
+      "size": 716313,
+      "sha256": "f573d2b00d75648a472ce453a75c1308fdb0b3230f1b81e8b2a53bc5f4465eb1"
+    },
+    {
+      "id": "GCA_947174515.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/947/174/515/GCA_947174515.1_SRR14411358_bin.3_metawrap_v1.3_MAG/GCA_947174515.1_SRR14411358_bin.3_metawrap_v1.3_MAG_genomic.fna.gz",
+      "file": "GCA_947174515.1.spectral.gz",
+      "size": 692842,
+      "sha256": "d92e8dbea96068534237ce135d35aef12d7b800d92ec0e835c9df9071510a509"
+    },
+    {
+      "id": "GCA_964642325.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/642/325/GCA_964642325.1_SRP155585_co2_236/GCA_964642325.1_SRP155585_co2_236_genomic.fna.gz",
+      "file": "GCA_964642325.1.spectral.gz",
+      "size": 1474193,
+      "sha256": "2a19390f0d6953bd2ed3736c78e11c92a500b8182ebcf7b9cb904ea4d2de0f8d"
+    },
+    {
+      "id": "GCA_964423665.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/423/665/GCA_964423665.1_SRP315200_co2_310/GCA_964423665.1_SRP315200_co2_310_genomic.fna.gz",
+      "file": "GCA_964423665.1.spectral.gz",
+      "size": 712505,
+      "sha256": "f4746d0c943d66e1e1bb95af433b88aa6df04e987c927c1ba7559242b9afb256"
+    },
+    {
+      "id": "GCA_902778855.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/778/855/GCA_902778855.1_Rumen_uncultured_genome_RUG12415/GCA_902778855.1_Rumen_uncultured_genome_RUG12415_genomic.fna.gz",
+      "file": "GCA_902778855.1.spectral.gz",
+      "size": 714520,
+      "sha256": "0cf6565039a0ccc145c6cf8338b0e55833099b348e7c88fbf7dcc41d1c7ec8d0"
+    },
+    {
+      "id": "GCA_028708845.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/028/708/845/GCA_028708845.1_ASM2870884v1/GCA_028708845.1_ASM2870884v1_genomic.fna.gz",
+      "file": "GCA_028708845.1.spectral.gz",
+      "size": 710886,
+      "sha256": "87298320a22aa1b150ee2878ba4b72388772ed2679b378273ae6361a71abf63e"
+    },
+    {
+      "id": "GCA_017650325.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/650/325/GCA_017650325.1_ASM1765032v1/GCA_017650325.1_ASM1765032v1_genomic.fna.gz",
+      "file": "GCA_017650325.1.spectral.gz",
+      "size": 965495,
+      "sha256": "e89a69f7cb8dac66c5c9f9a1ad05f855dc10b3921a132fab1a9ee6bd24df16c9"
+    },
+    {
+      "id": "GCA_021107975.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/107/975/GCA_021107975.1_ASM2110797v1/GCA_021107975.1_ASM2110797v1_genomic.fna.gz",
+      "file": "GCA_021107975.1.spectral.gz",
+      "size": 1143694,
+      "sha256": "4fc6103a839344a27b735ffe39c29af5e7595318345dc3e221cd35dacbf3b32f"
+    },
+    {
+      "id": "GCF_013618865.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/618/865/GCF_013618865.1_ASM1361886v1/GCF_013618865.1_ASM1361886v1_genomic.fna.gz",
+      "file": "GCF_013618865.1.spectral.gz",
+      "size": 1363261,
+      "sha256": "a08e567a886d0655cd6fe25b3f1cde0eb680e965f7a9ea7cda0df33cb17149c5"
+    },
+    {
+      "id": "GCA_963678025.2",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/678/025/GCA_963678025.2_piTriSpec1.Bacteroidales_2.2/GCA_963678025.2_piTriSpec1.Bacteroidales_2.2_genomic.fna.gz",
+      "file": "GCA_963678025.2.spectral.gz",
+      "size": 786234,
+      "sha256": "e0acb183d648552673e0a72f1a845655343d87cea47e4ed9d96697a1febd1b92"
+    },
+    {
+      "id": "GCA_015493215.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/493/215/GCA_015493215.1_ASM1549321v1/GCA_015493215.1_ASM1549321v1_genomic.fna.gz",
+      "file": "GCA_015493215.1.spectral.gz",
+      "size": 1160715,
+      "sha256": "04b4d3975c1e40cab9b111df57cedfa190be5baf287c18f14f3873eddcf2a2e7"
+    },
+    {
+      "id": "GCA_900316525.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/316/525/GCA_900316525.1_Rumen_uncultured_genome_RUG193/GCA_900316525.1_Rumen_uncultured_genome_RUG193_genomic.fna.gz",
+      "file": "GCA_900316525.1.spectral.gz",
+      "size": 904890,
+      "sha256": "1ce85b0897a851d5c6450ffd29ac5794262361bd7dab96ad1c0374b6b5d3c319"
+    },
+    {
+      "id": "GCA_017554135.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/554/135/GCA_017554135.1_ASM1755413v1/GCA_017554135.1_ASM1755413v1_genomic.fna.gz",
+      "file": "GCA_017554135.1.spectral.gz",
+      "size": 618709,
+      "sha256": "c07ba4c2f7d33be1e9825d6b128676f92847e723648d9b2cfd3e0f17c6729d24"
+    },
+    {
+      "id": "GCA_017452265.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/452/265/GCA_017452265.1_ASM1745226v1/GCA_017452265.1_ASM1745226v1_genomic.fna.gz",
+      "file": "GCA_017452265.1.spectral.gz",
+      "size": 768414,
+      "sha256": "20df0fc424d967d80b018baf545a3f67ea3bedb092e2fbe4fddb9bdec4a9720e"
+    },
+    {
+      "id": "GCA_021647685.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/647/685/GCA_021647685.1_ASM2164768v1/GCA_021647685.1_ASM2164768v1_genomic.fna.gz",
+      "file": "GCA_021647685.1.spectral.gz",
+      "size": 1248413,
+      "sha256": "9c70adc10c1c7e3739118154acb178f37d674287039b5d80f03647f7b9c07be2"
+    },
+    {
+      "id": "GCA_031259645.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/031/259/645/GCA_031259645.1_ASM3125964v1/GCA_031259645.1_ASM3125964v1_genomic.fna.gz",
+      "file": "GCA_031259645.1.spectral.gz",
+      "size": 338487,
+      "sha256": "e59bbb206eb96060c44ddab08a577835bef80e8227c1542819df0dfdd8170272"
+    },
+    {
+      "id": "GCA_900769345.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/769/345/GCA_900769345.1_SRS476193_84/GCA_900769345.1_SRS476193_84_genomic.fna.gz",
+      "file": "GCA_900769345.1.spectral.gz",
+      "size": 872101,
+      "sha256": "a00e2e508bf1e9d9e12548d18d0971e23590c543e20c55c714421027da6eae4c"
+    },
+    {
+      "id": "GCA_964527525.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/527/525/GCA_964527525.1_SRP315200_co1_540/GCA_964527525.1_SRP315200_co1_540_genomic.fna.gz",
+      "file": "GCA_964527525.1.spectral.gz",
+      "size": 600311,
+      "sha256": "8b99a7808564f036ff3b2232cfda21a99d265496ce45f6bb40dd9019955bfcb6"
+    },
+    {
+      "id": "GCF_900167225.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/167/225/GCF_900167225.1_IMG-taxon_2585428092_annotated_assembly/GCF_900167225.1_IMG-taxon_2585428092_annotated_assembly_genomic.fna.gz",
+      "file": "GCF_900167225.1.spectral.gz",
+      "size": 614810,
+      "sha256": "b8978ba7a685d560128da5037982b600f74bac61c442b0e0bba6ff1ce8cae2a9"
+    },
+    {
+      "id": "GCA_024400195.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/400/195/GCA_024400195.1_ASM2440019v1/GCA_024400195.1_ASM2440019v1_genomic.fna.gz",
+      "file": "GCA_024400195.1.spectral.gz",
+      "size": 550010,
+      "sha256": "51ef469f2027050b4e2ac97001cc8487f03dfac4f52d571fce6c5f6442de2ecf"
+    },
+    {
+      "id": "GCA_017555845.1",
+      "in_named_group": false,
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/555/845/GCA_017555845.1_ASM1755584v1/GCA_017555845.1_ASM1755584v1_genomic.fna.gz",
+      "file": "GCA_017555845.1.spectral.gz",
+      "size": 625244,
+      "sha256": "8343c5f4e2e0b28e5e12f16dcacef18aeb11a055001cc77910295d0493ad21fb"
+    }
+  ]
+}
